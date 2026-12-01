@@ -1,6 +1,6 @@
 # Pilot results summary (5 repositories)
 
-Generated from `output/<repo>/summary.txt` and `prs.csv`. Data collected 2026-11-23 (flightctl, hermes-agent) and 2026-12-01 (novu, formbricks, appsmith). Reviewer analysed: CodeRabbit (`coderabbitai`).
+Generated from `output/<repo>/summary.txt` and `prs.csv`. Data collected 2026-11-23 (flightctl, hermes-agent) and 2026-12-01 (UTC time) (novu, formbricks, appsmith). Reviewer analysed: CodeRabbit (`coderabbitai`).
 
 ## Data and filtering
 
@@ -35,9 +35,9 @@ CodeRabbit's last review was on 2026-06-23. Greptile appeared in May, both ran i
 
 **2. Design gap found by novu.** In 2025 novu used CodeRabbit on only 13–19% of PRs per quarter, then on 89–97% in early 2026, then stopped. Deliverable 2 places the windows at the *first* review only; with that rule novu would fall in the low-use 2025 period and be excluded for coverage below 50%, so the 2026 discontinuation would be missed. Next step: start the windows at the beginning of sustained use (coverage of at least 50%), or use several prediction points per pair.
 
-**3. Long-term continued use (formbricks, appsmith, flightctl).** CodeRabbit reviewed 93–100% of eligible PRs in every quarter for two years or more. In appsmith, PR volume fell from about 660 to 80–250 per quarter after mid-2025, but coverage stayed at 96–100%: lower project activity did not lead to discontinuation.
+**3. Long-term continued use (formbricks, appsmith, flightctl).** CodeRabbit reviewed 93–100% of eligible PRs in every full quarter after adoption, for two years or more. In appsmith, PR volume fell from 556–738 to 81–245 per quarter after mid-2025, but coverage stayed at 96–100%: lower project activity did not lead to discontinuation.
 
-**4. Greptile is the main competing reviewer.** It replaced CodeRabbit in novu and is the active reviewer in hermes-agent. Copilot code review appears in four of the five repositories, but only on 27–110 PRs each.
+**4. Greptile is the main competing reviewer.** It replaced CodeRabbit in novu and is the active reviewer in hermes-agent. Copilot code review appears in all five repositories, but only on 9–110 PRs each.
 
 **5. Filtering matters.** 27% of all downloaded PRs (5,412 of 20,344) were ineligible. In novu, 1,503 PRs were opened by bots. CodeRabbit's own skip notices (flightctl: non-default branch 317, draft 113, bot author 84) match the eligibility rules of Deliverable 2, Section 4.b.
 
