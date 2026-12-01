@@ -1,0 +1,17 @@
+Repository:        novuhq/novu
+Reviewer:          coderabbitai (CodeRabbit)
+Data cut-off:      2026-12-01
+PRs downloaded:    5000  (eligible: 3234)
+PRs reviewed:      1290
+
+LABEL:             Adoption not reached
+Reason:            The reviewer was already active on the oldest downloaded PRs, so its real adoption date is earlier. Rerun with a larger --max-prs.
+Switched:          None
+Adoption:          None
+Prediction point:  None
+Outcome window end: None
+
+Observation-window features (Section 4.c):
+
+Warnings:
+  - Download stopped at --max-prs; the real adoption date may be earlier. Rerun with a larger --max-prs.

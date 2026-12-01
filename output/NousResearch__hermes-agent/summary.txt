@@ -1,0 +1,17 @@
+Repository:        NousResearch/hermes-agent
+Reviewer:          coderabbitai (CodeRabbit)
+Data cut-off:      2026-11-23
+PRs downloaded:    1500  (eligible: 1415)
+PRs reviewed:      0
+
+LABEL:             No activity
+Reason:            The reviewer never reviewed a PR in the downloaded data.
+Switched:          None
+Adoption:          None
+Prediction point:  None
+Outcome window end: None
+
+Observation-window features (Section 4.c):
+
+Warnings:
+  - Download stopped at --max-prs; the real adoption date may be earlier. Rerun with a larger --max-prs.

@@ -1,0 +1,480 @@
+"""
+pilot.py - COIS-3060H pilot study (Deliverable 2, Section 3.e)
+
+For ONE GitHub repository this script:
+  1. downloads its pull requests (PRs) with their reviews and comments (GitHub GraphQL API)
+  2. finds AI reviewer activity using the rule in Section 3.c
+  3. marks eligible PRs using Section 4.b
+  4. applies the 90-day window labelling rules of Section 4.a
+  5. computes the observation-window features of Section 4.c that the pilot can measure
+  6. saves a table of PRs, a monthly coverage chart and a text summary
+
+Usage (Windows PowerShell):
+    $env:GITHUB_TOKEN = "ghp_your_token_here"
+    python pilot.py --repo owner/name
+    python pilot.py --repo owner/name --offline      # reuse the saved download, no internet
+
+Output goes to:  output/<owner>__<name>/
+    raw.json      the downloaded data (lets --offline work without internet;
+                  --offline also reads a gzip-compressed raw.json.gz)
+    prs.csv       one row per PR
+    coverage.png  monthly review coverage chart
+    summary.txt   label, window dates and features
+"""
+
+import argparse
+import gzip
+import json
+import os
+import re
+import sys
+import time
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+import pandas as pd
+import requests
+
+import matplotlib
+matplotlib.use("Agg")  # draw charts to files, no window needed
+import matplotlib.pyplot as plt
+
+
+# ---------------------------------------------------------------------------
+# Settings taken from Deliverable 2
+# ---------------------------------------------------------------------------
+WINDOW_DAYS = 90        # 4.a: observation window and outcome window are 90 days each
+FINAL_DAYS = 30         # 4.a: "final 30 days" of the outcome window
+MIN_ELIGIBLE_PRS = 10   # 4.a: both windows need at least 10 eligible PRs
+MIN_COVERAGE = 0.5      # 4.a: reviewer reviewed at least half of eligible PRs in the observation window
+
+# 3.c: known AI reviewer accounts, compared without the "[bot]" suffix.
+# Only the first two are named in Deliverable 2; the rest are candidates to verify in the pilot.
+KNOWN_AI_REVIEWERS = {
+    "coderabbitai": "CodeRabbit",
+    "copilot-pull-request-reviewer": "GitHub Copilot code review",
+    "gemini-code-assist": "Gemini Code Assist (candidate)",
+    "sourcery-ai": "Sourcery (candidate)",
+    "greptile-apps": "Greptile (candidate)",
+}
+
+# 4.a: a "skip notice" means the tool is installed but chose not to review.
+# These phrases are a first guess and must be checked against real CodeRabbit comments.
+SKIP_PATTERNS = [r"review skipped", r"rate limit exceeded"]
+
+GRAPHQL_URL = "https://api.github.com/graphql"
+PAGE_SIZE = 25  # PRs per request (small pages keep each request well under GitHub's limits)
+
+QUERY = """
+query($owner: String!, $name: String!, $cursor: String, $pageSize: Int!) {
+  repository(owner: $owner, name: $name) {
+    nameWithOwner
+    isFork
+    isArchived
+    defaultBranchRef { name }
+    pullRequests(first: $pageSize, after: $cursor, orderBy: {field: CREATED_AT, direction: DESC}) {
+      pageInfo { hasNextPage endCursor }
+      nodes {
+        number
+        createdAt
+        isDraft
+        baseRefName
+        author { login __typename }
+        reviews(first: 30) {
+          nodes { author { login __typename } submittedAt state comments { totalCount } }
+        }
+        comments(first: 40) {
+          nodes { author { login __typename } createdAt body }
+        }
+      }
+    }
+  }
+}
+"""
+
+
+# ---------------------------------------------------------------------------
+# Step 1: download
+# ---------------------------------------------------------------------------
+def fetch_repo(owner, name, token, max_prs):
+    """Download up to max_prs PRs (newest first) with their reviews and comments."""
+    headers = {"Authorization": f"bearer {token}"}
+    prs, cursor, repo_info, hit_cap = [], None, None, False
+
+    while True:
+        variables = {"owner": owner, "name": name, "cursor": cursor, "pageSize": PAGE_SIZE}
+        data = None
+        for attempt in range(3):  # GitHub sometimes returns a temporary 502; retry a few times
+            resp = requests.post(GRAPHQL_URL, json={"query": QUERY, "variables": variables},
+                                 headers=headers, timeout=60)
+            if resp.status_code == 200:
+                data = resp.json()
+                break
+            if resp.status_code == 401:
+                sys.exit("GitHub rejected the token (401). Check GITHUB_TOKEN.")
+            print(f"  GitHub returned {resp.status_code}, retrying ...")
+            time.sleep(5 * (attempt + 1))
+        if data is None:
+            sys.exit("Could not download data from GitHub after 3 attempts.")
+        if data.get("errors"):
+            sys.exit(f"GitHub API error: {data['errors'][0].get('message')}")
+
+        repo = data["data"]["repository"]
+        if repo is None:
+            sys.exit(f"Repository {owner}/{name} not found or not public.")
+        repo_info = {
+            "name_with_owner": repo["nameWithOwner"],
+            "is_fork": repo["isFork"],
+            "is_archived": repo["isArchived"],
+            "default_branch": (repo["defaultBranchRef"] or {}).get("name"),
+        }
+        conn = repo["pullRequests"]
+        prs.extend(conn["nodes"])
+        print(f"  downloaded {len(prs)} PRs ...")
+
+        if not conn["pageInfo"]["hasNextPage"]:
+            break
+        if len(prs) >= max_prs:
+            hit_cap = True
+            break
+        cursor = conn["pageInfo"]["endCursor"]
+
+    return {
+        "repo": repo_info,
+        "fetched_at": datetime.now(timezone.utc).isoformat(),
+        "hit_cap": hit_cap,
+        "pull_requests": prs[:max_prs],
+    }
+
+
+# ---------------------------------------------------------------------------
+# Step 2: find AI reviewer activity (Section 3.c)
+# ---------------------------------------------------------------------------
+def parse_time(text):
+    """GitHub times look like 2026-03-01T12:00:00Z; older Pythons need +00:00 instead of Z."""
+    return datetime.fromisoformat(text.replace("Z", "+00:00"))
+
+
+def account(author):
+    """Return (login without [bot], is_bot). Deleted accounts come back as None."""
+    if not author:
+        return None, False
+    login = author["login"].lower()
+    if login.endswith("[bot]"):
+        login = login[: -len("[bot]")]
+    return login, author.get("__typename") == "Bot"
+
+
+def ai_events(pr):
+    """All events on this PR that pass the 3.c rule: Bot account + known AI reviewer + review/comment."""
+    events = []
+    for review in pr["reviews"]["nodes"]:
+        login, is_bot = account(review["author"])
+        if is_bot and login in KNOWN_AI_REVIEWERS and review.get("submittedAt"):
+            events.append({"login": login, "time": parse_time(review["submittedAt"]),
+                           "skip": False, "comments": 1 + review["comments"]["totalCount"]})
+    for comment in pr["comments"]["nodes"]:
+        login, is_bot = account(comment["author"])
+        if is_bot and login in KNOWN_AI_REVIEWERS:
+            body = comment.get("body") or ""
+            skip = any(re.search(p, body, re.IGNORECASE) for p in SKIP_PATTERNS)
+            events.append({"login": login, "time": parse_time(comment["createdAt"]),
+                           "skip": skip, "comments": 0 if skip else 1})
+    return events
+
+
+# ---------------------------------------------------------------------------
+# Step 3: one row per PR, with eligibility (Section 4.b)
+# ---------------------------------------------------------------------------
+def build_pr_table(raw, reviewer):
+    default_branch = raw["repo"]["default_branch"]
+    rows = []
+    for pr in raw["pull_requests"]:
+        author, author_is_bot = account(pr["author"])
+        events = ai_events(pr)
+        real = [e for e in events if not e["skip"]]          # actual reviews/comments
+        target_real = [e for e in real if e["login"] == reviewer]
+        target_skip = [e for e in events if e["login"] == reviewer and e["skip"]]
+
+        reasons = []
+        if pr["isDraft"]:
+            reasons.append("draft")  # note: API only shows the current draft state
+        if author_is_bot:
+            reasons.append("bot author")
+        if pr["baseRefName"] != default_branch:
+            reasons.append("not default branch")
+
+        rows.append({
+            "number": pr["number"],
+            "created_at": parse_time(pr["createdAt"]),
+            "author": author,
+            "eligible": not reasons,
+            "ineligible_reason": ", ".join(reasons),
+            "reviewed": bool(target_real),
+            "skip_only": bool(target_skip) and not target_real,
+            "reviewer_comments": sum(e["comments"] for e in target_real),
+            "first_event": min((e["time"] for e in target_real), default=None),
+            "last_event": max((e["time"] for e in target_real), default=None),
+            "other_ai_reviewers": ";".join(sorted({e["login"] for e in real if e["login"] != reviewer})),
+            # (time, comments) of each review by the target reviewer; used so that features only
+            # count reviews that happened BEFORE the prediction point (no data leakage)
+            "_events": [(e["time"], e["comments"]) for e in target_real],
+        })
+    df = pd.DataFrame(rows)
+    if df.empty:
+        return df
+    return df.sort_values("created_at").reset_index(drop=True)
+
+
+# ---------------------------------------------------------------------------
+# Step 4: windows and label (Section 4.a)
+# ---------------------------------------------------------------------------
+def others_active(prs):
+    """Set of other AI reviewers active on these PRs."""
+    found = set()
+    for value in prs["other_ai_reviewers"]:
+        if value:
+            found.update(value.split(";"))
+    return found
+
+
+def reviewed_before(prs, when):
+    """True for each PR that the reviewer had reviewed before `when`."""
+    return prs["_events"].apply(lambda events: any(t < when for t, _ in events))
+
+
+def label_pair(df, cutoff, hit_cap=False):
+    """Apply the 4.a rules. Returns a dict with the label, the reason and the window dates.
+
+    PRs are placed in a window by their creation date (4.b: "opened within the window")."""
+    result = {"label": None, "reason": "", "adoption": None, "prediction_point": None,
+              "outcome_end": None, "switched": None}
+    if df.empty or not df["reviewed"].any():
+        result.update(label="No activity", reason="The reviewer never reviewed a PR in the downloaded data.")
+        return result
+
+    adoption = df["first_event"].dropna().min()           # first observed review in the repository
+
+    # If the download stopped early (--max-prs) and the reviewer was already active on the oldest
+    # downloaded PRs, the true adoption date is earlier than the data, so no label can be given.
+    if hit_cap and adoption - df["created_at"].min() < timedelta(days=14):
+        result.update(label="Adoption not reached",
+                      reason="The reviewer was already active on the oldest downloaded PRs, so its real "
+                             "adoption date is earlier. Rerun with a larger --max-prs.")
+        return result
+    prediction_point = adoption + timedelta(days=WINDOW_DAYS)
+    outcome_end = prediction_point + timedelta(days=WINDOW_DAYS)
+    final_start = outcome_end - timedelta(days=FINAL_DAYS)
+    result.update(adoption=adoption, prediction_point=prediction_point, outcome_end=outcome_end)
+
+    eligible = df[df["eligible"]]
+    obs = eligible[(eligible["created_at"] >= adoption) & (eligible["created_at"] < prediction_point)]
+    out = eligible[(eligible["created_at"] >= prediction_point) & (eligible["created_at"] < outcome_end)]
+    final = out[out["created_at"] >= final_start]
+
+    # Inclusion rules
+    if outcome_end > cutoff:
+        result.update(label="Not yet labelled",
+                      reason=f"Outcome window ends {outcome_end:%Y-%m-%d}, after the data cut-off {cutoff:%Y-%m-%d}.")
+        return result
+    if len(obs) < MIN_ELIGIBLE_PRS or len(out) < MIN_ELIGIBLE_PRS:
+        result.update(label="Not included",
+                      reason=f"Needs >= {MIN_ELIGIBLE_PRS} eligible PRs per window "
+                             f"(observation {len(obs)}, outcome {len(out)}).")
+        return result
+    coverage = reviewed_before(obs, prediction_point).mean()
+    if coverage < MIN_COVERAGE:
+        result.update(label="Not included",
+                      reason=f"Observation coverage {coverage:.0%} is below {MIN_COVERAGE:.0%}.")
+        return result
+
+    # Switching (separate attribute): another AI reviewer absent in observation but active in outcome
+    new_reviewers = others_active(out) - others_active(obs)
+    result["switched"] = int(bool(new_reviewers))
+
+    # Labels (Excluded is checked first so a pair cannot be both Excluded and Discontinued)
+    if final.empty:
+        result.update(label="Excluded", reason="No eligible PRs in the final 30 days of the outcome window.")
+    elif not out["reviewed"].any():
+        if out["skip_only"].any():
+            result.update(label="Not labelled",
+                          reason="Only skip notices in the outcome window: the tool is still installed.")
+        else:
+            result.update(label="Discontinued", reason="No reviews on any eligible PR in the outcome window.")
+    elif final["reviewed"].any():
+        result.update(label="Continued", reason="At least one review in the final 30 days.")
+    else:
+        result.update(label="Transitional", reason="Reviews early in the outcome window but none in the final 30 days.")
+    if new_reviewers:
+        result["reason"] += f" New AI reviewer(s) in the outcome window: {', '.join(sorted(new_reviewers))}."
+    return result
+
+
+# ---------------------------------------------------------------------------
+# Step 5: observation-window features (Section 4.c, the ones the pilot can measure)
+# ---------------------------------------------------------------------------
+def features(df, result):
+    if result["adoption"] is None:
+        return {}
+    adoption, pred = result["adoption"], result["prediction_point"]
+    mid = adoption + timedelta(days=WINDOW_DAYS / 2)
+    eligible = df[df["eligible"]]
+    obs = eligible[(eligible["created_at"] >= adoption) & (eligible["created_at"] < pred)].copy()
+    # Only reviews that happened before the prediction point count (no leakage from the future)
+    obs["events_before"] = obs["_events"].apply(lambda events: [(t, c) for t, c in events if t < pred])
+    obs["reviewed_before"] = obs["events_before"].apply(bool)
+    first, second = obs[obs["created_at"] < mid], obs[obs["created_at"] >= mid]
+    reviewed = obs[obs["reviewed_before"]]
+
+    def cov(part):
+        return round(part["reviewed_before"].mean(), 2) if len(part) else None
+
+    times = [t for events in reviewed["events_before"] for t, _ in events]
+    last = max(times) if times else None
+    comments = reviewed["events_before"].apply(lambda events: sum(c for _, c in events))
+    return {
+        "pr_count": len(obs),
+        "pr_trend": len(second) - len(first),
+        "review_coverage": cov(obs),
+        "coverage_first_half": cov(first),
+        "coverage_second_half": cov(second),
+        "coverage_trend": round(cov(second) - cov(first), 2) if len(first) and len(second) else None,
+        "comments_per_reviewed_pr": round(comments.mean(), 2) if len(reviewed) else None,
+        "skipped_review_rate": round(obs["skip_only"].mean(), 2) if len(obs) else None,
+        "days_since_last_review": round((pred - last).total_seconds() / 86400, 1) if last is not None else None,
+        "other_ai_reviewers": len(others_active(obs)),
+        "contributors": obs["author"].nunique(),
+        # Not measured in the pilot: human reply rate, configuration edits
+    }
+
+
+# ---------------------------------------------------------------------------
+# Step 6: outputs
+# ---------------------------------------------------------------------------
+def monthly_coverage(df):
+    eligible = df[df["eligible"]].copy()
+    eligible["month"] = eligible["created_at"].dt.tz_convert(None).dt.to_period("M")
+    table = eligible.groupby("month").agg(eligible_prs=("number", "count"), reviewed=("reviewed", "sum"))
+    table["coverage"] = table["reviewed"] / table["eligible_prs"]
+    return table
+
+
+def draw_chart(df, result, repo, reviewer, path):
+    table = monthly_coverage(df)
+    if table.empty:
+        return False
+    months = table.index.to_timestamp() + pd.Timedelta(days=14)  # draw each month at its middle
+    fig, ax_count = plt.subplots(figsize=(10, 4.5))
+    ax_count.bar(months, table["eligible_prs"], width=20, color="#d9d9d9", label="Eligible PRs")
+    ax_count.set_ylabel("Eligible PRs per month")
+    ax_cov = ax_count.twinx()
+    ax_cov.plot(months, table["coverage"], marker="o", color="#1f77b4", label="Review coverage")
+    ax_cov.set_ylim(0, 1.05)
+    ax_cov.set_ylabel(f"Share reviewed by {reviewer}")
+
+    if result["adoption"] is not None:
+        start = result["adoption"].replace(tzinfo=None)
+        pred = result["prediction_point"].replace(tzinfo=None)
+        end = result["outcome_end"].replace(tzinfo=None)
+        ax_cov.axvspan(start, pred, color="#2ca02c", alpha=0.15,
+                       label=f"Observation window (features)  {start:%Y-%m-%d} to {pred:%Y-%m-%d}")
+        ax_cov.axvspan(pred, end, color="#ff7f0e", alpha=0.15,
+                       label=f"Outcome window (label)  {pred:%Y-%m-%d} to {end:%Y-%m-%d}")
+
+    lines = ax_count.get_legend_handles_labels()
+    spans = ax_cov.get_legend_handles_labels()
+    ax_cov.legend(lines[0] + spans[0], lines[1] + spans[1], loc="lower right", fontsize=8)
+    ax_count.set_title(f"{reviewer} review coverage in {repo}  -  label: {result['label']}")
+    fig.autofmt_xdate()
+    fig.tight_layout()
+    fig.savefig(path, dpi=150)
+    plt.close(fig)
+    return True
+
+
+def write_summary(path, raw, df, result, feats, reviewer):
+    def fmt(value):
+        return value.strftime("%Y-%m-%d") if hasattr(value, "strftime") else value
+
+    lines = [
+        f"Repository:        {raw['repo']['name_with_owner']}",
+        f"Reviewer:          {reviewer} ({KNOWN_AI_REVIEWERS.get(reviewer, 'unknown')})",
+        f"Data cut-off:      {raw['fetched_at'][:10]}",
+        f"PRs downloaded:    {len(df)}  (eligible: {int(df['eligible'].sum()) if len(df) else 0})",
+        f"PRs reviewed:      {int(df['reviewed'].sum()) if len(df) else 0}",
+        "",
+        f"LABEL:             {result['label']}",
+        f"Reason:            {result['reason']}",
+        f"Switched:          {result['switched']}",
+        f"Adoption:          {fmt(result['adoption'])}",
+        f"Prediction point:  {fmt(result['prediction_point'])}",
+        f"Outcome window end:{' '}{fmt(result['outcome_end'])}",
+        "",
+        "Observation-window features (Section 4.c):",
+    ]
+    lines += [f"  {key:26s} {value}" for key, value in feats.items()]
+    warnings = []
+    if raw.get("hit_cap"):
+        warnings.append("Download stopped at --max-prs; the real adoption date may be earlier. "
+                        "Rerun with a larger --max-prs.")
+    if raw["repo"]["is_fork"] or raw["repo"]["is_archived"]:
+        warnings.append("Repository is a fork or archived; Section 4.b would exclude it.")
+    if warnings:
+        lines += ["", "Warnings:"] + [f"  - {w}" for w in warnings]
+    text = "\n".join(lines)
+    Path(path).write_text(text + "\n", encoding="utf-8")
+    return text
+
+
+# ---------------------------------------------------------------------------
+def main():
+    parser = argparse.ArgumentParser(description="COIS-3060H pilot: AI reviewer activity in one repository")
+    parser.add_argument("--repo", required=True, help="owner/name, e.g. NousResearch/hermes-agent")
+    parser.add_argument("--reviewer", default="coderabbitai", help="reviewer login without [bot]")
+    parser.add_argument("--max-prs", type=int, default=1500, help="maximum PRs to download (newest first)")
+    parser.add_argument("--offline", action="store_true", help="reuse output/<repo>/raw.json instead of downloading")
+    parser.add_argument("--out", default="output", help="output folder")
+    args = parser.parse_args()
+
+    if "/" not in args.repo:
+        sys.exit("--repo must look like owner/name")
+    owner, name = args.repo.split("/", 1)
+    reviewer = args.reviewer.lower().replace("[bot]", "")
+    out_dir = Path(args.out) / f"{owner}__{name}"
+    raw_path = out_dir / "raw.json"
+
+    if args.offline:
+        gz_path = out_dir / "raw.json.gz"   # compressed copy, as stored in the GitHub repository
+        if raw_path.exists():
+            raw = json.loads(raw_path.read_text(encoding="utf-8"))
+            print(f"Using saved data from {raw_path}")
+        elif gz_path.exists():
+            with gzip.open(gz_path, "rt", encoding="utf-8") as f:
+                raw = json.load(f)
+            print(f"Using saved data from {gz_path}")
+        else:
+            sys.exit(f"No saved data at {raw_path}. Run once without --offline first.")
+    else:
+        token = os.environ.get("GITHUB_TOKEN")
+        if not token:
+            sys.exit('Set a token first, e.g. in PowerShell:  $env:GITHUB_TOKEN = "ghp_..."')
+        print(f"Downloading PRs from {args.repo} ...")
+        raw = fetch_repo(owner, name, token, args.max_prs)
+        out_dir.mkdir(parents=True, exist_ok=True)
+        raw_path.write_text(json.dumps(raw), encoding="utf-8")
+
+    df = build_pr_table(raw, reviewer)
+    cutoff = parse_time(raw["fetched_at"])
+    result = label_pair(df, cutoff, raw.get("hit_cap", False))
+    feats = features(df, result)
+
+    if not df.empty:
+        df.drop(columns=["_events"]).to_csv(out_dir / "prs.csv", index=False)
+        draw_chart(df, result, raw["repo"]["name_with_owner"], reviewer, out_dir / "coverage.png")
+    print()
+    print(write_summary(out_dir / "summary.txt", raw, df, result, feats, reviewer))
+    print(f"\nFiles saved in {out_dir}")
+
+
+if __name__ == "__main__":
+    main()

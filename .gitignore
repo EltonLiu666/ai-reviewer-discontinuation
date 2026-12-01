@@ -1,0 +1,4 @@
+# uncompressed downloads are large; the repository keeps raw.json.gz instead
+output/*/raw.json
+__pycache__/
+*.pyc

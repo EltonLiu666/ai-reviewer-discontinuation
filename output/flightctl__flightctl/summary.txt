@@ -1,0 +1,25 @@
+Repository:        flightctl/flightctl
+Reviewer:          coderabbitai (CodeRabbit)
+Data cut-off:      2026-11-23
+PRs downloaded:    3844  (eligible: 3023)
+PRs reviewed:      2472
+
+LABEL:             Continued
+Reason:            At least one review in the final 30 days. New AI reviewer(s) in the outcome window: copilot-pull-request-reviewer.
+Switched:          1
+Adoption:          2024-12-25
+Prediction point:  2025-03-25
+Outcome window end: 2025-06-23
+
+Observation-window features (Section 4.c):
+  pr_count                   236
+  pr_trend                   -24
+  review_coverage            0.98
+  coverage_first_half        0.98
+  coverage_second_half       0.98
+  coverage_trend             0.0
+  comments_per_reviewed_pr   7.22
+  skipped_review_rate        0.02
+  days_since_last_review     0.0
+  other_ai_reviewers         1
+  contributors               25
