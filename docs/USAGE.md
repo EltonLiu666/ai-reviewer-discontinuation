@@ -28,6 +28,9 @@ Uses the saved data in `output/`; no GitHub token needed.
 ```
 python pilot.py --repo flightctl/flightctl --offline
 python pilot.py --repo NousResearch/hermes-agent --offline
+python pilot.py --repo novuhq/novu --offline
+python pilot.py --repo formbricks/formbricks --offline
+python pilot.py --repo appsmithorg/appsmith --offline
 python test_pilot.py
 ```
 
