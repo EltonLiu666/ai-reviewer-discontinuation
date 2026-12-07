@@ -37,7 +37,8 @@ WINDOW_DAYS = 90          # same as pilot.py
 MIN_PRS = 10              # same as pilot.py: eligible PRs needed in each window
 GONE_DAYS = 90            # no reviewer activity for this long = Discontinued candidate
 RECENT_DAYS = 30          # reviewer active in the last 30 days = still using
-SEARCH_INTERVAL = 3.0     # seconds between searches (GitHub allows 30 per minute, but bursts trigger a limit)
+SEARCH_INTERVAL = 3.0     # starting seconds between searches (GitHub allows 30 per minute) ...
+MAX_INTERVAL = 12.0       # ... slowed by 2 s after each burst-limit hit, up to this
 # Common bot authors left out of PR counts (approximation of the 4.b bot-author rule)
 BOT_AUTHORS = ["app/dependabot", "app/renovate", "app/github-actions", "app/pre-commit-ci"]
 
@@ -46,6 +47,7 @@ session.headers["Accept"] = "application/vnd.github+json"
 if os.environ.get("GITHUB_TOKEN"):
     session.headers["Authorization"] = f"bearer {os.environ['GITHUB_TOKEN']}"
 _last_search = [0.0]
+_interval = [SEARCH_INTERVAL]   # current pace; grows when GitHub's burst (secondary) limit is hit
 
 
 # ---------------------------------------------------------------------------
@@ -56,7 +58,7 @@ def get(path, params=None):
     rejects; stops the script on an access error (403 that is not a rate limit)."""
     for attempt in range(6):
         if path.startswith("/search"):            # pace searches to stay under 30 per minute
-            time.sleep(max(0.0, _last_search[0] + SEARCH_INTERVAL - time.time()))
+            time.sleep(max(0.0, _last_search[0] + _interval[0] - time.time()))
             _last_search[0] = time.time()
         resp = session.get(API + path, params=params, timeout=60)
         if resp.status_code == 200:
@@ -68,9 +70,10 @@ def get(path, params=None):
                 wait = int(resp.headers["retry-after"]) + 1
             elif resp.headers.get("x-ratelimit-remaining") == "0":
                 wait = max(int(resp.headers.get("x-ratelimit-reset", time.time() + 60)) - time.time(), 0) + 1
-            else:                                  # secondary (burst) limit without a reset time
-                wait = 60 * (attempt + 1)
-            print(f"  rate limited, waiting {wait:.0f}s ...")
+            else:                                  # secondary (burst) limit: wait once, then go slower
+                wait = 60
+                _interval[0] = min(_interval[0] + 2, MAX_INTERVAL)
+            print(f"  rate limited, waiting {wait:.0f}s (now {_interval[0]:.0f}s between searches) ...")
             time.sleep(wait)
             continue
         if resp.status_code == 401:
@@ -155,7 +158,6 @@ def screen(repo, reviewer, cutoff, info=None):
     if first_item is None or last_item is None:
         return {**row, "status": "no reviewer activity on human PRs"}
     first_seen, last_seen = created_date(first_item), created_date(last_item)
-    obs = f"created:{day(first_seen)}..{day(first_seen + timedelta(days=WINDOW_DAYS - 1))}"
     # Dates are PR CREATION dates: an old PR the reviewer commented on later makes first_reviewed_pr
     # earlier than the real first review (flightctl: July 2024 vs 25 Dec 2024). The error is always
     # early, so the script may download a little more than needed but never skips a usable repository.
@@ -164,11 +166,8 @@ def screen(repo, reviewer, cutoff, info=None):
         last_reviewed_pr=day(last_seen),
         # pilot.py downloads newest first: this many PRs reaches the first reviewed PR
         max_prs_needed=count(f"{base} created:>={day(first_seen)}"),
-        first90_prs=count(f"{eligible} {obs}"),
-        first90_reviewed=count(f"{eligible} {by_reviewer} {obs}"),
         last90_prs=count(f"{eligible} created:{day(cutoff - timedelta(days=WINDOW_DAYS))}..{day(cutoff)}"),
     )
-    row["first90_coverage"] = round(row["first90_reviewed"] / row["first90_prs"], 2) if row["first90_prs"] else None
     row["status"] = classify(row, cutoff)
     return row
 
@@ -219,7 +218,7 @@ def main():
     hits = discover(args.reviewer, start, end, args.samples, min(args.pages, 10))
     chosen = [r for r, n in hits.most_common() if n >= args.min_hits][: args.max_repos]
     print(f"{len(hits)} repositories found; screening the {len(chosen)} with >= {args.min_hits} sampled PRs "
-          f"(about {len(chosen) * 6 * SEARCH_INTERVAL / 60:.0f} minutes) ...")
+          f"(at least {len(chosen) * 4 * SEARCH_INTERVAL / 60:.0f} minutes) ...")
 
     rows = []
     for i, repo in enumerate(chosen, 1):
