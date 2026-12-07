@@ -1,0 +1,45 @@
+"""
+test_find_repos.py - checks find_repos.classify on SYNTHETIC (made-up) screening rows.
+No internet or token needed.  Run:  python test_find_repos.py
+"""
+from datetime import date
+
+import find_repos
+
+CUTOFF = date(2026, 12, 7)
+
+
+def row(first="2025-01-01", last="2026-12-01", reviewed=100, last90=50, fork=False, archived=False):
+    return {"fork": fork, "archived": archived, "first_reviewed_pr": first, "last_reviewed_pr": last,
+            "reviewed_prs": reviewed, "last90_prs": last90}
+
+
+def check(name, got, expected):
+    status = "PASS" if got == expected else "FAIL"
+    print(f"[{status}] {name}: expected {expected!r}, got {got!r}")
+    return got == expected
+
+
+def main():
+    ok = True
+    c = lambda r: find_repos.classify(r, CUTOFF)
+    ok &= check("fork", c(row(fork=True)), "skip: fork or archived")
+    ok &= check("archived", c(row(archived=True)), "skip: fork or archived")
+    # First seen 2026-07-01: 180 days of windows end after the cut-off
+    ok &= check("too recent", c(row(first="2026-07-01")), "skip: too recent")
+    ok &= check("too few reviewed PRs", c(row(reviewed=19)), "skip: too few reviewed PRs")
+    # Last reviewed PR 2026-06-23 (the novu case) and the repository is still active
+    ok &= check("discontinued candidate", c(row(last="2026-06-23")), "DISCONTINUED CANDIDATE")
+    ok &= check("stopped because the repository went quiet", c(row(last="2026-06-23", last90=3)),
+                "skip: repository inactive")
+    ok &= check("still using", c(row(last="2026-11-30")), "continued candidate")
+    # Last seen 60 days ago: neither clearly still using nor clearly gone
+    ok &= check("unclear", c(row(last="2026-10-08")), "unclear (check with pilot.py)")
+    # Boundary: exactly 90 days without the reviewer counts as gone
+    ok &= check("90-day boundary", c(row(last="2026-09-08")), "DISCONTINUED CANDIDATE")
+    print("\nALL TESTS PASSED" if ok else "\nSOME TESTS FAILED")
+    return ok
+
+
+if __name__ == "__main__":
+    raise SystemExit(0 if main() else 1)
