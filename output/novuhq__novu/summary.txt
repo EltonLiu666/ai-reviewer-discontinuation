@@ -4,14 +4,26 @@ Data cut-off:      2026-12-01
 PRs downloaded:    5000  (eligible: 3234)
 PRs reviewed:      1290
 
-LABEL:             Adoption not reached
-Reason:            The reviewer was already active on the oldest downloaded PRs, so its real adoption date is earlier. Rerun with a larger --max-prs.
-Switched:          None
-Adoption:          None
-Prediction point:  None
-Outcome window end: None
+LABEL:             Continued
+Reason:            At least one review in the final 30 days. New AI reviewer(s) in the outcome window: greptile-apps.
+Switched:          1
+First review:      2025-05-20
+Adoption:          2026-01-04  (start of sustained use)
+Prediction point:  2026-04-04
+Outcome window end: 2026-07-03
 
 Observation-window features (Section 4.c):
+  pr_count                   444
+  pr_trend                   68
+  review_coverage            0.97
+  coverage_first_half        0.96
+  coverage_second_half       0.97
+  coverage_trend             0.01
+  comments_per_reviewed_pr   3.49
+  skipped_review_rate        0.01
+  days_since_last_review     0.7
+  other_ai_reviewers         1
+  contributors               25
 
 Warnings:
-  - Download stopped at --max-prs; the real adoption date may be earlier. Rerun with a larger --max-prs.
+  - Download stopped at --max-prs; reviews on PRs older than the oldest downloaded PR are not seen, so 'First review' may be earlier. Rerun with a larger --max-prs.

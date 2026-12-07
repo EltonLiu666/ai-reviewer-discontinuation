@@ -1,0 +1,18 @@
+Repository:        NousResearch/hermes-agent
+Reviewer:          greptile-apps (Greptile (candidate))
+Data cut-off:      2026-11-23
+PRs downloaded:    1500  (eligible: 1415)
+PRs reviewed:      252
+
+LABEL:             Not included
+Reason:            The reviewer never reached sustained use (>= 50% of >= 5 eligible PRs in a calendar month).
+Switched:          None
+First review:      2026-11-17
+Adoption:          None
+Prediction point:  None
+Outcome window end: None
+
+Observation-window features (Section 4.c):
+
+Warnings:
+  - Download stopped at --max-prs; reviews on PRs older than the oldest downloaded PR are not seen, so 'First review' may be earlier. Rerun with a larger --max-prs.

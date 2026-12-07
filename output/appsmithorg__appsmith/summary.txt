@@ -5,8 +5,9 @@ PRs downloaded:    5000  (eligible: 3755)
 PRs reviewed:      3756
 
 LABEL:             Adoption not reached
-Reason:            The reviewer was already active on the oldest downloaded PRs, so its real adoption date is earlier. Rerun with a larger --max-prs.
+Reason:            Sustained use already holds in the oldest downloaded month, so it may have started earlier. Rerun with a larger --max-prs.
 Switched:          None
+First review:      2024-04-23
 Adoption:          None
 Prediction point:  None
 Outcome window end: None
@@ -14,4 +15,4 @@ Outcome window end: None
 Observation-window features (Section 4.c):
 
 Warnings:
-  - Download stopped at --max-prs; the real adoption date may be earlier. Rerun with a larger --max-prs.
+  - Download stopped at --max-prs; reviews on PRs older than the oldest downloaded PR are not seen, so 'First review' may be earlier. Rerun with a larger --max-prs.
