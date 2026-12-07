@@ -5,7 +5,8 @@ For ONE GitHub repository this script:
   1. downloads its pull requests (PRs) with their reviews and comments (GitHub GraphQL API)
   2. finds AI reviewer activity using the rule in Section 3.c
   3. marks eligible PRs using Section 4.b
-  4. applies the 90-day window labelling rules of Section 4.a
+  4. applies the 90-day window labelling rules of Section 4.a, with the windows starting at the
+     beginning of SUSTAINED use (Deliverable 3, Section 4) rather than at the very first review
   5. computes the observation-window features of Section 4.c that the pilot can measure
   6. saves a table of PRs, a monthly coverage chart and a text summary
 
@@ -20,6 +21,9 @@ Output goes to:  output/<owner>__<name>/
     prs.csv       one row per PR
     coverage.png  monthly review coverage chart
     summary.txt   label, window dates and features
+For a reviewer other than CodeRabbit the last three files get the reviewer as a suffix
+(e.g. summary_greptile-apps.txt), so CodeRabbit results are never overwritten. raw.json is
+shared: the downloaded PRs are the same whichever reviewer is analysed.
 """
 
 import argparse
@@ -47,6 +51,13 @@ WINDOW_DAYS = 90        # 4.a: observation window and outcome window are 90 days
 FINAL_DAYS = 30         # 4.a: "final 30 days" of the outcome window
 MIN_ELIGIBLE_PRS = 10   # 4.a: both windows need at least 10 eligible PRs
 MIN_COVERAGE = 0.5      # 4.a: reviewer reviewed at least half of eligible PRs in the observation window
+
+# Deliverable 3, Section 4 (design changes)
+MIN_MONTH_PRS = 5       # sustained use starts in the first calendar month with >= 5 eligible PRs ...
+                        # ... of which the reviewer reviewed >= MIN_COVERAGE
+SWITCH_MIN_PRS = 5      # another AI reviewer is "active" in a window if it reviewed >= 5 eligible PRs ...
+SWITCH_MIN_SHARE = 0.2  # ... and >= 20% of the window's eligible PRs
+DEFAULT_REVIEWER = "coderabbitai"
 
 # 3.c: known AI reviewer accounts, compared without the "[bot]" suffix.
 # Only the first two are named in Deliverable 2; the rest are candidates to verify in the pilot.
@@ -238,6 +249,26 @@ def others_active(prs):
     return found
 
 
+def active_reviewers(prs):
+    """Other AI reviewers that reviewed >= SWITCH_MIN_PRS and >= SWITCH_MIN_SHARE of these PRs."""
+    counts = {}
+    for value in prs["other_ai_reviewers"]:
+        for login in (value.split(";") if value else []):
+            counts[login] = counts.get(login, 0) + 1
+    return {login for login, n in counts.items()
+            if n >= SWITCH_MIN_PRS and n >= SWITCH_MIN_SHARE * len(prs)}
+
+
+def sustained_start(df):
+    """First calendar month in which the reviewer reviewed >= MIN_COVERAGE of >= MIN_MONTH_PRS
+    eligible PRs. Returns (month, first_month_of_data), or (None, first_month_of_data)."""
+    table = monthly_coverage(df)
+    if table.empty:
+        return None, None
+    sustained = table[(table["eligible_prs"] >= MIN_MONTH_PRS) & (table["coverage"] >= MIN_COVERAGE)]
+    return (sustained.index.min() if len(sustained) else None), table.index.min()
+
+
 def reviewed_before(prs, when):
     """True for each PR that the reviewer had reviewed before `when`."""
     return prs["_events"].apply(lambda events: any(t < when for t, _ in events))
@@ -247,21 +278,33 @@ def label_pair(df, cutoff, hit_cap=False):
     """Apply the 4.a rules. Returns a dict with the label, the reason and the window dates.
 
     PRs are placed in a window by their creation date (4.b: "opened within the window")."""
-    result = {"label": None, "reason": "", "adoption": None, "prediction_point": None,
-              "outcome_end": None, "switched": None}
+    result = {"label": None, "reason": "", "first_review": None, "adoption": None,
+              "prediction_point": None, "outcome_end": None, "switched": None}
     if df.empty or not df["reviewed"].any():
         result.update(label="No activity", reason="The reviewer never reviewed a PR in the downloaded data.")
         return result
+    result["first_review"] = df["first_event"].dropna().min()   # first observed review (reported only)
 
-    adoption = df["first_event"].dropna().min()           # first observed review in the repository
-
-    # If the download stopped early (--max-prs) and the reviewer was already active on the oldest
-    # downloaded PRs, the true adoption date is earlier than the data, so no label can be given.
-    if hit_cap and adoption - df["created_at"].min() < timedelta(days=14):
-        result.update(label="Adoption not reached",
-                      reason="The reviewer was already active on the oldest downloaded PRs, so its real "
-                             "adoption date is earlier. Rerun with a larger --max-prs.")
+    # Deliverable 3 design change: the windows start at the beginning of SUSTAINED use, not at the
+    # first review, so a low-use trial period (novu in 2025) does not hide a later discontinuation.
+    month, first_month = sustained_start(df)
+    if month is None:
+        result.update(label="Not included",
+                      reason=f"The reviewer never reached sustained use (>= {MIN_COVERAGE:.0%} of "
+                             f">= {MIN_MONTH_PRS} eligible PRs in a calendar month).")
         return result
+
+    # If the download stopped early (--max-prs) and sustained use already holds in the first downloaded
+    # month, it may have started earlier than the data, so the windows cannot be placed.
+    if hit_cap and month == first_month:
+        result.update(label="Adoption not reached",
+                      reason="Sustained use already holds in the oldest downloaded month, so it may have "
+                             "started earlier. Rerun with a larger --max-prs.")
+        return result
+
+    eligible_all = df[df["eligible"]]
+    in_month = eligible_all[eligible_all["created_at"].dt.tz_convert(None).dt.to_period("M") == month]
+    adoption = in_month["first_event"].dropna().min()      # first review of a PR from the sustained month
     prediction_point = adoption + timedelta(days=WINDOW_DAYS)
     outcome_end = prediction_point + timedelta(days=WINDOW_DAYS)
     final_start = outcome_end - timedelta(days=FINAL_DAYS)
@@ -288,8 +331,9 @@ def label_pair(df, cutoff, hit_cap=False):
                       reason=f"Observation coverage {coverage:.0%} is below {MIN_COVERAGE:.0%}.")
         return result
 
-    # Switching (separate attribute): another AI reviewer absent in observation but active in outcome
-    new_reviewers = others_active(out) - others_active(obs)
+    # Switching (separate attribute): another AI reviewer active in the outcome window but not in the
+    # observation window; "active" = >= SWITCH_MIN_PRS PRs and >= SWITCH_MIN_SHARE of the window's PRs
+    new_reviewers = active_reviewers(out) - active_reviewers(obs)
     result["switched"] = int(bool(new_reviewers))
 
     # Labels (Excluded is checked first so a pair cannot be both Excluded and Discontinued)
@@ -406,7 +450,9 @@ def write_summary(path, raw, df, result, feats, reviewer):
         f"LABEL:             {result['label']}",
         f"Reason:            {result['reason']}",
         f"Switched:          {result['switched']}",
-        f"Adoption:          {fmt(result['adoption'])}",
+        f"First review:      {fmt(result['first_review'])}",
+        f"Adoption:          {fmt(result['adoption'])}"
+        + ("  (start of sustained use)" if result["adoption"] is not None else ""),
         f"Prediction point:  {fmt(result['prediction_point'])}",
         f"Outcome window end:{' '}{fmt(result['outcome_end'])}",
         "",
@@ -415,8 +461,8 @@ def write_summary(path, raw, df, result, feats, reviewer):
     lines += [f"  {key:26s} {value}" for key, value in feats.items()]
     warnings = []
     if raw.get("hit_cap"):
-        warnings.append("Download stopped at --max-prs; the real adoption date may be earlier. "
-                        "Rerun with a larger --max-prs.")
+        warnings.append("Download stopped at --max-prs; reviews on PRs older than the oldest downloaded "
+                        "PR are not seen, so 'First review' may be earlier. Rerun with a larger --max-prs.")
     if raw["repo"]["is_fork"] or raw["repo"]["is_archived"]:
         warnings.append("Repository is a fork or archived; Section 4.b would exclude it.")
     if warnings:
@@ -430,7 +476,7 @@ def write_summary(path, raw, df, result, feats, reviewer):
 def main():
     parser = argparse.ArgumentParser(description="COIS-3060H pilot: AI reviewer activity in one repository")
     parser.add_argument("--repo", required=True, help="owner/name, e.g. NousResearch/hermes-agent")
-    parser.add_argument("--reviewer", default="coderabbitai", help="reviewer login without [bot]")
+    parser.add_argument("--reviewer", default=DEFAULT_REVIEWER, help="reviewer login without [bot]")
     parser.add_argument("--max-prs", type=int, default=1500, help="maximum PRs to download (newest first)")
     parser.add_argument("--offline", action="store_true", help="reuse output/<repo>/raw.json instead of downloading")
     parser.add_argument("--out", default="output", help="output folder")
@@ -468,11 +514,12 @@ def main():
     result = label_pair(df, cutoff, raw.get("hit_cap", False))
     feats = features(df, result)
 
+    suffix = "" if reviewer == DEFAULT_REVIEWER else f"_{reviewer}"   # never overwrite CodeRabbit results
     if not df.empty:
-        df.drop(columns=["_events"]).to_csv(out_dir / "prs.csv", index=False)
-        draw_chart(df, result, raw["repo"]["name_with_owner"], reviewer, out_dir / "coverage.png")
+        df.drop(columns=["_events"]).to_csv(out_dir / f"prs{suffix}.csv", index=False)
+        draw_chart(df, result, raw["repo"]["name_with_owner"], reviewer, out_dir / f"coverage{suffix}.png")
     print()
-    print(write_summary(out_dir / "summary.txt", raw, df, result, feats, reviewer))
+    print(write_summary(out_dir / f"summary{suffix}.txt", raw, df, result, feats, reviewer))
     print(f"\nFiles saved in {out_dir}")
 
 
