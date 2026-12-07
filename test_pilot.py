@@ -5,7 +5,13 @@ No internet or token needed.  Run:  python test_pilot.py
 The data here is invented to exercise each rule; it is not real GitHub data
 and must not be presented as a pilot result.
 """
+import contextlib
+import io
+import json
+import sys
+import tempfile
 from datetime import datetime, timedelta, timezone
+from pathlib import Path
 
 import pilot
 
@@ -97,11 +103,11 @@ def main():
     r, _ = label_of(scenario(lambda d: (), step=20))
     ok &= check("too few PRs", r["label"], "Not included")
 
-    # 8. Low coverage (< 50%) in the observation window -> not included
-    prs = [make_pr(i + 1, d, reviewers=("coderabbitai",) if (d < 90 and i % 3 == 0) or d >= 90 else ())
-           for i, d in enumerate(range(0, 180, 2))]
+    # 8. Low coverage (< 50%) over the observation window -> not included. January is fully reviewed
+    #    (so sustained use starts there), then February-March are not: 31 of 90 PRs = 34%.
+    prs = [make_pr(d + 1, d, reviewers=("coderabbitai",) if d < 31 or d >= 90 else ()) for d in range(0, 180)]
     r, _ = label_of(prs)
-    ok &= check("low coverage", r["label"], "Not included")
+    ok &= check("low coverage", (r["label"], "coverage" in r["reason"]), ("Not included", True))
 
     # 9. Outcome window not finished before the cut-off -> not yet labelled
     late = [make_pr(i + 1, 640 + d, reviewers=("coderabbitai",)) for i, d in enumerate(range(0, 30, 2))]
@@ -152,6 +158,55 @@ def main():
     df = pilot.build_pr_table(make_raw(scenario(lambda d: ("coderabbitai",))), "coderabbitai")
     r = pilot.label_pair(df, CUTOFF, hit_cap=True)
     ok &= check("adoption not reached", r["label"], "Adoption not reached")
+
+    # --- Deliverable 3 design changes -------------------------------------------------------
+
+    # 16. Trial then sustained use (the novu pattern): 20% coverage in January-March, full coverage
+    #     from April. The windows start in April, not at the first review on day 0. A capped download
+    #     still gets a label, because the low-use months before April are visible.
+    prs = [make_pr(d + 1, d, reviewers=("coderabbitai",) if d >= 90 or d % 5 == 0 else ()) for d in range(0, 360)]
+    df = pilot.build_pr_table(make_raw(prs), "coderabbitai")
+    r = pilot.label_pair(df, CUTOFF, hit_cap=True)
+    ok &= check("trial then sustained use: windows start in April",
+                (r["label"], r["first_review"].date().isoformat(), r["adoption"].date().isoformat()),
+                ("Continued", "2025-01-01", "2025-04-01"))
+
+    # 17. Never sustained (25% coverage every month) -> not included, whatever the window
+    prs = [make_pr(d + 1, d, reviewers=("coderabbitai",) if d % 4 == 0 else ()) for d in range(0, 360)]
+    r, _ = label_of(prs)
+    ok &= check("never sustained", (r["label"], "sustained" in r["reason"]), ("Not included", True))
+
+    # 18. Switching threshold: Copilot on only 4 of ~60 outcome-window PRs is not a switch
+    #     (the flightctl case: 5 of 188 PRs used to give switched = 1)
+    r, _ = label_of(scenario(lambda d: ("coderabbitai", "copilot-pull-request-reviewer") if d in (99, 102)
+                             else ("coderabbitai",)))
+    ok &= check("few PRs by a new reviewer is not a switch", (r["label"], r["switched"]), ("Continued", 0))
+
+    # 19. Switching threshold in both windows: Copilot on 2 observation-window PRs (below the
+    #     threshold, the novu case for Greptile) and most outcome-window PRs -> still a switch
+    prs = scenario(lambda d: ("coderabbitai", "copilot-pull-request-reviewer") if d >= 110 else ("coderabbitai",))
+    prs += [make_pr(900 + i, 30, reviewers=("coderabbitai", "copilot-pull-request-reviewer")) for i in range(2)]
+    r, _ = label_of(prs)
+    ok &= check("minor use in observation, active in outcome = switch", (r["label"], r["switched"]), ("Continued", 1))
+
+    # 20. A non-CodeRabbit reviewer writes suffixed files and never overwrites CodeRabbit's results
+    with tempfile.TemporaryDirectory() as tmp:
+        repo_dir = Path(tmp) / "test__synthetic"
+        repo_dir.mkdir()
+        (repo_dir / "raw.json").write_text(json.dumps(make_raw(scenario(lambda d: ("coderabbitai",)))))
+        argv = sys.argv
+        try:
+            for reviewer in ("coderabbitai", "copilot-pull-request-reviewer"):
+                sys.argv = ["pilot.py", "--repo", "test/synthetic", "--offline", "--out", tmp, "--reviewer", reviewer]
+                with contextlib.redirect_stdout(io.StringIO()):   # keep the test output readable
+                    pilot.main()
+        finally:
+            sys.argv = argv
+        files = sorted(f.name for f in repo_dir.iterdir())
+    ok &= check("per-reviewer output files", files,
+                ["coverage.png", "coverage_copilot-pull-request-reviewer.png", "prs.csv",
+                 "prs_copilot-pull-request-reviewer.csv", "raw.json", "summary.txt",
+                 "summary_copilot-pull-request-reviewer.txt"])
 
     print("\nALL TESTS PASSED" if ok else "\nSOME TESTS FAILED")
     return ok
