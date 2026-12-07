@@ -99,6 +99,12 @@ def day(d):
     return d.strftime("%Y-%m-%d")
 
 
+def first_human(result):
+    """First item in a search result whose author is a person, not a bot. Search can only exclude
+    bots by name, and many projects have their own (e.g. prel-bot), so this checks the account type."""
+    return next((i for i in result["items"] if (i.get("user") or {}).get("type") != "Bot"), None)
+
+
 def created_date(item):
     return datetime.fromisoformat(item["created_at"].replace("Z", "+00:00")).date()
 
@@ -140,12 +146,15 @@ def screen(repo, reviewer, cutoff, info=None):
     row = {"repo": repo, "stars": info.get("stargazers_count"), "fork": info["fork"],
            "archived": info["archived"], "default_branch": info["default_branch"]}
 
-    first = search(f"{base} {by_reviewer}", order="asc")
+    # PRs opened by people only, so a reviewer that now only reviews bot PRs (e.g. Renovate updates)
+    # is not counted as still in use. The 100 oldest/newest results are checked for a human author.
+    first = search(f"{eligible} {by_reviewer}", order="asc", per_page=100)
     row["reviewed_prs"] = first["total_count"]
-    if not first["items"]:
-        return {**row, "status": "no reviewer activity"}
-    last = search(f"{base} {by_reviewer}", order="desc")
-    first_seen, last_seen = created_date(first["items"][0]), created_date(last["items"][0])
+    last = search(f"{eligible} {by_reviewer}", order="desc", per_page=100)
+    first_item, last_item = first_human(first), first_human(last)
+    if first_item is None or last_item is None:
+        return {**row, "status": "no reviewer activity on human PRs"}
+    first_seen, last_seen = created_date(first_item), created_date(last_item)
     obs = f"created:{day(first_seen)}..{day(first_seen + timedelta(days=WINDOW_DAYS - 1))}"
     # Dates are PR CREATION dates: an old PR the reviewer commented on later makes first_reviewed_pr
     # earlier than the real first review (flightctl: July 2024 vs 25 Dec 2024). The error is always
