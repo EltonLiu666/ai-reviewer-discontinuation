@@ -37,6 +37,13 @@ def main():
     ok &= check("unclear", c(row(last="2026-10-08")), "unclear (check with pilot.py)")
     # Boundary: exactly 90 days without the reviewer counts as gone
     ok &= check("90-day boundary", c(row(last="2026-09-08")), "DISCONTINUED CANDIDATE")
+    # Bot authors are skipped by account type, including a project's own bot (lirlia/prel: prel-bot)
+    result = {"items": [{"user": {"login": "renovate[bot]", "type": "Bot"}, "created_at": "2026-12-06T00:00:00Z"},
+                        {"user": {"login": "prel-bot[bot]", "type": "Bot"}, "created_at": "2024-12-01T00:00:00Z"},
+                        {"user": {"login": "lirlia", "type": "User"}, "created_at": "2024-06-01T00:00:00Z"}]}
+    ok &= check("newest PR by a person", find_repos.first_human(result)["user"]["login"], "lirlia")
+    ok &= check("only bot PRs", find_repos.first_human({"items": result["items"][:2]}), None)
+
     print("\nALL TESTS PASSED" if ok else "\nSOME TESTS FAILED")
     return ok
 
