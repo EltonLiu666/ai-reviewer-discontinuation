@@ -18,6 +18,8 @@ pilot.py does the exact labelling; this script only picks what to download, and 
 Usage:
     export GITHUB_TOKEN=ghp_...                (macOS/Linux; PowerShell: $env:GITHUB_TOKEN = "ghp_...")
     python find_repos.py --start 2024-01-01 --samples 30
+    # a second search: other days, smaller repositories, nothing screened before
+    python find_repos.py --start 2024-01-16 --samples 40 --min-hits 2 --skip candidates.csv --out candidates_2.csv
 Output: candidates.csv, one row per screened repository, saved after every repository so an
 interrupted run keeps its results.
 """
@@ -194,6 +196,15 @@ def classify(row, cutoff):
     return "unclear (check with pilot.py)"
 
 
+def load_skip(paths):
+    """Repositories already screened (the 'repo' column of earlier candidates files), lower-case.
+    Pure function apart from reading the files, tested in test_find_repos.py."""
+    skip = set()
+    for path in paths or []:
+        skip |= {str(r).lower() for r in pd.read_csv(path)["repo"].dropna()}
+    return skip
+
+
 # ---------------------------------------------------------------------------
 def main():
     parser = argparse.ArgumentParser(description="Find candidate repositories for pilot.py")
@@ -205,8 +216,11 @@ def main():
     parser.add_argument("--min-hits", type=int, default=3, help="minimum sampled PRs for a repository to be screened")
     parser.add_argument("--max-repos", type=int, default=150, help="maximum repositories to screen")
     parser.add_argument("--out", default="candidates.csv")
+    parser.add_argument("--skip", nargs="+", help="candidates files whose repositories are not screened again")
     args = parser.parse_args()
 
+    if args.skip and os.path.abspath(args.out) in {os.path.abspath(p) for p in args.skip}:
+        sys.exit(f"--out {args.out} is also a --skip file; choose a new name, e.g. candidates_2.csv")
     if not os.environ.get("GITHUB_TOKEN"):
         print("Warning: no GITHUB_TOKEN set. GitHub allows only 10 searches per minute and 60 other "
               "requests per hour without one, so screening will stop early.")
@@ -216,7 +230,12 @@ def main():
 
     print(f"Discovering repositories reviewed by {args.reviewer} between {start} and {end} ...")
     hits = discover(args.reviewer, start, end, args.samples, min(args.pages, 10))
-    chosen = [r for r, n in hits.most_common() if n >= args.min_hits][: args.max_repos]
+    skip = load_skip(args.skip)
+    eligible = [r for r, n in hits.most_common() if n >= args.min_hits]
+    chosen = [r for r in eligible if r.lower() not in skip][: args.max_repos]
+    if skip:
+        print(f"Skipping {len(eligible) - len([r for r in eligible if r.lower() not in skip])} "
+              f"repositories already in {', '.join(args.skip)}.")
     print(f"{len(hits)} repositories found; screening the {len(chosen)} with >= {args.min_hits} sampled PRs "
           f"(at least {len(chosen) * 4 * SEARCH_INTERVAL / 60:.0f} minutes) ...")
 
