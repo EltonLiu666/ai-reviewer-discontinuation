@@ -1,0 +1,10 @@
+feature,stopped_median,never_stopped_median,n_stopped,n_never_stopped,p_exact
+pr_count,444.0,112.5,7,16,0.0005
+pr_trend,4.0,-0.5,7,16,0.332
+review_coverage,0.94,0.925,7,16,0.5887
+coverage_trend,0.01,0.0,7,16,0.2843
+comments_per_reviewed_pr,3.49,4.955,7,16,0.0652
+skipped_review_rate,0.03,0.025,7,16,0.935
+days_since_last_review,0.1,0.975,7,16,0.0089
+other_ai_reviewers,0.0,0.0,7,16,0.2214
+contributors,41.0,9.0,7,16,0.0004
