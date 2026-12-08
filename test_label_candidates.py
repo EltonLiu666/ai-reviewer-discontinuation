@@ -85,6 +85,18 @@ def main():
         df = lc.collect(tmp, "missing.csv", Path(tmp) / "labels.csv")
         ok &= check("collect", sorted(df["repo"]), ["a/done", "a/redo"])
 
+    # 7. Several candidates files: combined, a repository in two files keeps the first row,
+    #    a missing file is ignored
+    with tempfile.TemporaryDirectory() as tmp:
+        first, second = Path(tmp) / "c1.csv", Path(tmp) / "c2.csv"
+        pd.DataFrame({"repo": ["a/1", "b/2"], "status": [lc.DISCONTINUED, lc.CONTINUED],
+                      "max_prs_needed": [10, 20]}).to_csv(first, index=False)
+        pd.DataFrame({"repo": ["b/2", "c/3"], "status": ["skip: too recent", lc.CONTINUED],
+                      "max_prs_needed": [99, 30]}).to_csv(second, index=False)
+        both = lc.read_candidates([first, second, Path(tmp) / "missing.csv"])
+        ok &= check("several candidates files", (both["repo"].tolist(), both.set_index("repo").loc["b/2", "status"]),
+                    (["a/1", "b/2", "c/3"], lc.CONTINUED))
+
     print("\nALL TESTS PASSED" if ok else "\nSOME TESTS FAILED")
     return ok
 
