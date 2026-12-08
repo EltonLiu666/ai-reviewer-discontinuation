@@ -302,9 +302,22 @@ def label_pair(df, cutoff, hit_cap=False):
                              "started earlier. Rerun with a larger --max-prs.")
         return result
 
-    eligible_all = df[df["eligible"]]
-    in_month = eligible_all[eligible_all["created_at"].dt.tz_convert(None).dt.to_period("M") == month]
-    adoption = in_month["first_event"].dropna().min()      # first review of a PR from the sustained month
+    return label_window(df, first_review_in(df, month), cutoff, result)
+
+
+def first_review_in(df, month):
+    """First review of an eligible PR created in calendar `month` (the start of sustained use)."""
+    eligible = df[df["eligible"]]
+    in_month = eligible[eligible["created_at"].dt.tz_convert(None).dt.to_period("M") == month]
+    return in_month["first_event"].dropna().min()
+
+
+def label_window(df, adoption, cutoff, result=None):
+    """Apply the 4.a rules to ONE observation/outcome pair whose observation window starts at
+    `adoption`. label_pair uses it once per repository; rolling.py uses it at many start dates."""
+    if result is None:
+        result = {"label": None, "reason": "", "first_review": None, "adoption": None,
+                  "prediction_point": None, "outcome_end": None, "switched": None}
     prediction_point = adoption + timedelta(days=WINDOW_DAYS)
     outcome_end = prediction_point + timedelta(days=WINDOW_DAYS)
     final_start = outcome_end - timedelta(days=FINAL_DAYS)
@@ -364,6 +377,11 @@ def features(df, result):
     mid = adoption + timedelta(days=WINDOW_DAYS / 2)
     eligible = df[df["eligible"]]
     obs = eligible[(eligible["created_at"] >= adoption) & (eligible["created_at"] < pred)].copy()
+    if obs.empty:   # possible for a rolling window placed over a gap in activity (rolling.py)
+        return {"pr_count": 0, "pr_trend": 0, "review_coverage": None, "coverage_first_half": None,
+                "coverage_second_half": None, "coverage_trend": None, "comments_per_reviewed_pr": None,
+                "skipped_review_rate": None, "days_since_last_review": None, "other_ai_reviewers": 0,
+                "contributors": 0}
     # Only reviews that happened before the prediction point count (no leakage from the future)
     obs["events_before"] = obs["_events"].apply(lambda events: [(t, c) for t, c in events if t < pred])
     obs["reviewed_before"] = obs["events_before"].apply(bool)
