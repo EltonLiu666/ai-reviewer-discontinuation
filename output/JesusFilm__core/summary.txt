@@ -1,0 +1,29 @@
+Repository:        JesusFilm/core
+Reviewer:          coderabbitai (CodeRabbit)
+Data cut-off:      2026-12-08
+PRs downloaded:    4998  (eligible: 2915)
+PRs reviewed:      1962
+
+LABEL:             Continued
+Reason:            At least one review in the final 30 days.
+Switched:          0
+First review:      2025-02-03
+Adoption:          2025-02-03  (start of sustained use)
+Prediction point:  2025-05-04
+Outcome window end: 2025-08-02
+
+Observation-window features (Section 4.c):
+  pr_count                   314
+  pr_trend                   2
+  review_coverage            0.95
+  coverage_first_half        0.96
+  coverage_second_half       0.94
+  coverage_trend             -0.02
+  comments_per_reviewed_pr   6.75
+  skipped_review_rate        0.05
+  days_since_last_review     1.4
+  other_ai_reviewers         1
+  contributors               13
+
+Warnings:
+  - Download stopped at --max-prs; reviews on PRs older than the oldest downloaded PR are not seen, so 'First review' may be earlier. Rerun with a larger --max-prs.

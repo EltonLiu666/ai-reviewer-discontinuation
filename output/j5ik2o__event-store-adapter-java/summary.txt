@@ -1,0 +1,26 @@
+Repository:        j5ik2o/event-store-adapter-java
+Reviewer:          coderabbitai (CodeRabbit)
+Data cut-off:      2026-12-08
+PRs downloaded:    816  (eligible: 130)
+PRs reviewed:      134
+
+LABEL:             Not yet labelled
+Reason:            Outcome window ends 2027-03-31, after the data cut-off 2026-12-08.
+Switched:          None
+First review:      2023-10-17
+Adoption:          2026-10-02  (start of sustained use)
+Prediction point:  2026-12-31
+Outcome window end: 2027-03-31
+
+Observation-window features (Section 4.c):
+  pr_count                   101
+  pr_trend                   -71
+  review_coverage            0.98
+  coverage_first_half        0.98
+  coverage_second_half       1.0
+  coverage_trend             0.02
+  comments_per_reviewed_pr   3.43
+  skipped_review_rate        0.02
+  days_since_last_review     25.0
+  other_ai_reviewers         0
+  contributors               1

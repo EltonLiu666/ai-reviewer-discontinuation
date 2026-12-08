@@ -1,0 +1,26 @@
+Repository:        dydxprotocol/v4-chain
+Reviewer:          coderabbitai (CodeRabbit)
+Data cut-off:      2026-12-08
+PRs downloaded:    3396  (eligible: 2311)
+PRs reviewed:      1832
+
+LABEL:             Continued
+Reason:            At least one review in the final 30 days.
+Switched:          0
+First review:      2023-10-03
+Adoption:          2023-10-03  (start of sustained use)
+Prediction point:  2024-01-01
+Outcome window end: 2024-03-31
+
+Observation-window features (Section 4.c):
+  pr_count                   395
+  pr_trend                   -203
+  review_coverage            0.95
+  coverage_first_half        0.95
+  coverage_second_half       0.94
+  coverage_trend             -0.01
+  comments_per_reviewed_pr   5.63
+  skipped_review_rate        0.03
+  days_since_last_review     1.5
+  other_ai_reviewers         0
+  contributors               24

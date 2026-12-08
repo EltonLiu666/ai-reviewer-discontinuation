@@ -1,0 +1,29 @@
+Repository:        runtipi/runtipi-appstore
+Reviewer:          coderabbitai (CodeRabbit)
+Data cut-off:      2026-12-08
+PRs downloaded:    12000  (eligible: 1161)
+PRs reviewed:      691
+
+LABEL:             Continued
+Reason:            At least one review in the final 30 days.
+Switched:          0
+First review:      2023-12-27
+Adoption:          2024-01-03  (start of sustained use)
+Prediction point:  2024-04-02
+Outcome window end: 2024-07-01
+
+Observation-window features (Section 4.c):
+  pr_count                   107
+  pr_trend                   -13
+  review_coverage            0.51
+  coverage_first_half        0.58
+  coverage_second_half       0.43
+  coverage_trend             -0.15
+  comments_per_reviewed_pr   4.42
+  skipped_review_rate        0.48
+  days_since_last_review     0.1
+  other_ai_reviewers         0
+  contributors               25
+
+Warnings:
+  - Download stopped at --max-prs; reviews on PRs older than the oldest downloaded PR are not seen, so 'First review' may be earlier. Rerun with a larger --max-prs.

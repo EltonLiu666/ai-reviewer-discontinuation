@@ -1,0 +1,29 @@
+Repository:        sws2apps/organized-app
+Reviewer:          coderabbitai (CodeRabbit)
+Data cut-off:      2026-12-08
+PRs downloaded:    4512  (eligible: 1499)
+PRs reviewed:      1039
+
+LABEL:             Continued
+Reason:            At least one review in the final 30 days.
+Switched:          0
+First review:      2024-03-25
+Adoption:          2024-04-03  (start of sustained use)
+Prediction point:  2024-07-02
+Outcome window end: 2024-09-30
+
+Observation-window features (Section 4.c):
+  pr_count                   30
+  pr_trend                   -28
+  review_coverage            0.67
+  coverage_first_half        0.66
+  coverage_second_half       1.0
+  coverage_trend             0.34
+  comments_per_reviewed_pr   3.55
+  skipped_review_rate        0.33
+  days_since_last_review     13.0
+  other_ai_reviewers         0
+  contributors               4
+
+Warnings:
+  - Download stopped at --max-prs; reviews on PRs older than the oldest downloaded PR are not seen, so 'First review' may be earlier. Rerun with a larger --max-prs.

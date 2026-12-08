@@ -1,0 +1,26 @@
+Repository:        promptfoo/promptfoo
+Reviewer:          coderabbitai (CodeRabbit)
+Data cut-off:      2026-12-08
+PRs downloaded:    11533  (eligible: 8519)
+PRs reviewed:      2850
+
+LABEL:             Continued
+Reason:            At least one review in the final 30 days.
+Switched:          0
+First review:      2024-11-01
+Adoption:          2025-06-06  (start of sustained use)
+Prediction point:  2025-09-04
+Outcome window end: 2025-12-03
+
+Observation-window features (Section 4.c):
+  pr_count                   829
+  pr_trend                   -73
+  review_coverage            0.96
+  coverage_first_half        0.96
+  coverage_second_half       0.94
+  coverage_trend             -0.02
+  comments_per_reviewed_pr   3.21
+  skipped_review_rate        0.01
+  days_since_last_review     0.0
+  other_ai_reviewers         3
+  contributors               38

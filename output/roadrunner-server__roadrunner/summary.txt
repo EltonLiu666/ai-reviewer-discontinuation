@@ -1,0 +1,29 @@
+Repository:        roadrunner-server/roadrunner
+Reviewer:          coderabbitai (CodeRabbit)
+Data cut-off:      2026-12-08
+PRs downloaded:    493  (eligible: 105)
+PRs reviewed:      60
+
+LABEL:             Not included
+Reason:            Needs >= 10 eligible PRs per window (observation 12, outcome 5).
+Switched:          None
+First review:      2023-10-05
+Adoption:          2023-10-05  (start of sustained use)
+Prediction point:  2024-01-03
+Outcome window end: 2024-04-02
+
+Observation-window features (Section 4.c):
+  pr_count                   12
+  pr_trend                   -2
+  review_coverage            0.92
+  coverage_first_half        0.86
+  coverage_second_half       1.0
+  coverage_trend             0.14
+  comments_per_reviewed_pr   2.27
+  skipped_review_rate        0.0
+  days_since_last_review     9.0
+  other_ai_reviewers         0
+  contributors               2
+
+Warnings:
+  - Download stopped at --max-prs; reviews on PRs older than the oldest downloaded PR are not seen, so 'First review' may be earlier. Rerun with a larger --max-prs.

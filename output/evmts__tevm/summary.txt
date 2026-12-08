@@ -1,0 +1,29 @@
+Repository:        evmts/tevm
+Reviewer:          coderabbitai (CodeRabbit)
+Data cut-off:      2026-12-08
+PRs downloaded:    1428  (eligible: 1124)
+PRs reviewed:      697
+
+LABEL:             Continued
+Reason:            At least one review in the final 30 days.
+Switched:          0
+First review:      2023-12-16
+Adoption:          2023-12-16  (start of sustained use)
+Prediction point:  2024-03-15
+Outcome window end: 2024-06-13
+
+Observation-window features (Section 4.c):
+  pr_count                   178
+  pr_trend                   -80
+  review_coverage            0.74
+  coverage_first_half        0.71
+  coverage_second_half       0.82
+  coverage_trend             0.11
+  comments_per_reviewed_pr   6.85
+  skipped_review_rate        0.24
+  days_since_last_review     0.1
+  other_ai_reviewers         0
+  contributors               4
+
+Warnings:
+  - Download stopped at --max-prs; reviews on PRs older than the oldest downloaded PR are not seen, so 'First review' may be earlier. Rerun with a larger --max-prs.

@@ -1,0 +1,29 @@
+Repository:        cosmos/cosmos-sdk
+Reviewer:          coderabbitai (CodeRabbit)
+Data cut-off:      2026-12-08
+PRs downloaded:    8911  (eligible: 4132)
+PRs reviewed:      2756
+
+LABEL:             Continued
+Reason:            At least one review in the final 30 days.
+Switched:          0
+First review:      2023-10-19
+Adoption:          2023-10-19  (start of sustained use)
+Prediction point:  2024-01-17
+Outcome window end: 2024-04-16
+
+Observation-window features (Section 4.c):
+  pr_count                   352
+  pr_trend                   16
+  review_coverage            0.93
+  coverage_first_half        0.96
+  coverage_second_half       0.9
+  coverage_trend             -0.06
+  comments_per_reviewed_pr   7.2
+  skipped_review_rate        0.03
+  days_since_last_review     0.0
+  other_ai_reviewers         0
+  contributors               82
+
+Warnings:
+  - Download stopped at --max-prs; reviews on PRs older than the oldest downloaded PR are not seen, so 'First review' may be earlier. Rerun with a larger --max-prs.

@@ -1,0 +1,26 @@
+Repository:        protoLabsAI/protoMaker
+Reviewer:          coderabbitai (CodeRabbit)
+Data cut-off:      2026-12-08
+PRs downloaded:    3729  (eligible: 1615)
+PRs reviewed:      2928
+
+LABEL:             Excluded
+Reason:            No eligible PRs in the final 30 days of the outcome window.
+Switched:          0
+First review:      2026-02-04
+Adoption:          2026-02-04  (start of sustained use)
+Prediction point:  2026-05-05
+Outcome window end: 2026-08-03
+
+Observation-window features (Section 4.c):
+  pr_count                   1330
+  pr_trend                   -1210
+  review_coverage            0.86
+  coverage_first_half        0.86
+  coverage_second_half       0.77
+  coverage_trend             -0.09
+  comments_per_reviewed_pr   5.35
+  skipped_review_rate        0.13
+  days_since_last_review     15.1
+  other_ai_reviewers         0
+  contributors               1

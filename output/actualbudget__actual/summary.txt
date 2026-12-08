@@ -1,0 +1,29 @@
+Repository:        actualbudget/actual
+Reviewer:          coderabbitai (CodeRabbit)
+Data cut-off:      2026-12-08
+PRs downloaded:    4766  (eligible: 4248)
+PRs reviewed:      3477
+
+LABEL:             Continued
+Reason:            At least one review in the final 30 days.
+Switched:          0
+First review:      2024-09-17
+Adoption:          2024-09-17  (start of sustained use)
+Prediction point:  2024-12-16
+Outcome window end: 2025-03-16
+
+Observation-window features (Section 4.c):
+  pr_count                   262
+  pr_trend                   -74
+  review_coverage            0.91
+  coverage_first_half        0.95
+  coverage_second_half       0.84
+  coverage_trend             -0.11
+  comments_per_reviewed_pr   8.39
+  skipped_review_rate        0.01
+  days_since_last_review     0.8
+  other_ai_reviewers         0
+  contributors               56
+
+Warnings:
+  - Download stopped at --max-prs; reviews on PRs older than the oldest downloaded PR are not seen, so 'First review' may be earlier. Rerun with a larger --max-prs.

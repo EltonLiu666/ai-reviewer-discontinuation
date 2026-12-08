@@ -1,0 +1,29 @@
+Repository:        ethereum-optimism/optimism
+Reviewer:          coderabbitai (CodeRabbit)
+Data cut-off:      2026-12-08
+PRs downloaded:    14734  (eligible: 10923)
+PRs reviewed:      1387
+
+LABEL:             Continued
+Reason:            At least one review in the final 30 days.
+Switched:          0
+First review:      2023-11-27
+Adoption:          2023-12-01  (start of sustained use)
+Prediction point:  2024-02-29
+Outcome window end: 2024-05-29
+
+Observation-window features (Section 4.c):
+  pr_count                   808
+  pr_trend                   62
+  review_coverage            0.83
+  coverage_first_half        0.85
+  coverage_second_half       0.82
+  coverage_trend             -0.03
+  comments_per_reviewed_pr   4.04
+  skipped_review_rate        0.09
+  days_since_last_review     0.1
+  other_ai_reviewers         0
+  contributors               86
+
+Warnings:
+  - Download stopped at --max-prs; reviews on PRs older than the oldest downloaded PR are not seen, so 'First review' may be earlier. Rerun with a larger --max-prs.
