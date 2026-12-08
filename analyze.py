@@ -18,7 +18,8 @@ Groups:
     final 30 days  Transitional windows only (reviews stopped in the last 30 days of an outcome window)
     never stopped  only Continued windows
 The comparison is "stopped" vs "never stopped". p-values: two-sided exact permutation test on the
-Mann-Whitney rank sum (no scipy needed). With 7 vs 16 repositories they are exploratory.
+Mann-Whitney rank sum (no scipy needed; a normal approximation for large groups). With a few dozen
+repositories they are exploratory.
 
 Usage:  python analyze.py
 """
@@ -221,10 +222,11 @@ def main():
         table_text(comparison),
         "",
         "Caveats:",
-        "- Exploratory: 7 vs 16 repositories; p-values are not corrected for testing 9 features.",
-        "- The never-stopped group was chosen smallest download first (label_candidates.py), so it",
-        "  is biased toward small repositories: size differences (pr_count, contributors,",
-        "  days_since_last_review) may come from this selection, not from stopping.",
+        f"- Exploratory: {counts.get('stopped', 0)} vs {counts.get('never stopped', 0)} repositories; "
+        f"p-values are not corrected for testing {len(FEATURES)} features.",
+        "- Never-stopped candidates were labelled smallest download first (label_candidates.py, default",
+        "  order), so small repositories may be over-represented: check size differences (pr_count,",
+        "  contributors, days_since_last_review) before treating them as findings.",
         "- Candidates come from a sample of busy CodeRabbit repositories (find_repos.py).",
     ]
     (dest / "summary.md").write_text("\n".join(text) + "\n")
