@@ -1,0 +1,93 @@
+"""
+test_label_candidates.py - checks label_candidates.py on SYNTHETIC (made-up) data.
+No internet or token needed.  Run:  python test_label_candidates.py
+"""
+import tempfile
+from pathlib import Path
+
+import pandas as pd
+
+import label_candidates as lc
+
+SUMMARY = """Repository:        test/synthetic
+Reviewer:          coderabbitai (CodeRabbit)
+Data cut-off:      2026-11-23
+PRs downloaded:    3844  (eligible: 3023)
+PRs reviewed:      2472
+
+LABEL:             Continued
+Reason:            At least one review in the final 30 days.
+Switched:          0
+First review:      2024-12-25
+Adoption:          2025-01-01  (start of sustained use)
+Prediction point:  2025-04-01
+Outcome window end: 2025-06-30
+
+Observation-window features (Section 4.c):
+  pr_count                   243
+  pr_trend                   -57
+  review_coverage            0.98
+  days_since_last_review     0.0
+"""
+
+
+def check(name, got, expected):
+    status = "PASS" if got == expected else "FAIL"
+    print(f"[{status}] {name}: expected {expected!r}, got {got!r}")
+    return got == expected
+
+
+def main():
+    ok = True
+
+    # 1. summary.txt is parsed into fields, numbers and features
+    row = lc.parse_summary(SUMMARY)
+    ok &= check("label and dates", (row["label"], row["switched"], row["adoption"], row["outcome_end"]),
+                ("Continued", "0", "2025-01-01", "2025-06-30"))
+    ok &= check("counts", (row["prs_downloaded"], row["eligible_prs"], row["reviewed_prs"]), (3844, 3023, 2472))
+    ok &= check("features", (row["pr_trend"], row["review_coverage"]), (-57.0, 0.98))
+
+    # 2. An unlabelled summary: None stays None, Adoption without a date does not crash
+    row = lc.parse_summary("LABEL:             No activity\nAdoption:          None\nSwitched:          None\n")
+    ok &= check("missing values", (row["label"], row["adoption"], row["switched"]), ("No activity", None, None))
+
+    # 3. Selection: every Discontinued candidate, 2 continued per Discontinued (smallest first),
+    #    nothing above the PR limit, skipped/unclear left out
+    cands = pd.DataFrame({
+        "repo": ["d/small", "d/big", "d/huge", "c/1", "c/2", "c/3", "c/4", "c/5", "u/1", "s/1"],
+        "status": [lc.DISCONTINUED] * 3 + [lc.CONTINUED] * 5 + [lc.UNCLEAR, "skip: too recent"],
+        "max_prs_needed": [100, 5000, 50000, 900, 100, 700, 300, 500, 10, 10],
+    })
+    plan = lc.select(cands)
+    ok &= check("selection order", plan["repo"].tolist(), ["d/small", "d/big", "c/2", "c/4", "c/5", "c/3"])
+    ok &= check("include unclear", lc.select(cands, include_unclear=True)["repo"].tolist()[-1], "u/1")
+    ok &= check("random continued is repeatable",
+                lc.select(cands, random_continued=True)["repo"].tolist(),
+                lc.select(cands, random_continued=True)["repo"].tolist())
+
+    # 4. --max-prs gets a 10% margin
+    ok &= check("max-prs margin", lc.max_prs_for(1000), 1150)
+
+    # 5. "Adoption not reached" is retried once more with double --max-prs, up to the limit
+    ok &= check("retry", [lc.retry_max_prs("Adoption not reached", 402, 20000),
+                          lc.retry_max_prs("Adoption not reached", 15000, 20000),
+                          lc.retry_max_prs("Adoption not reached", 20000, 20000),
+                          lc.retry_max_prs("Continued", 402, 20000)], [804, 20000, None, None])
+
+    # 6. Already done = a summary that is not "Adoption not reached" (that one is redone)
+    with tempfile.TemporaryDirectory() as tmp:
+        for repo, label in [("a/done", "Continued"), ("a/redo", "Adoption not reached")]:
+            d = lc.out_dir(tmp, repo)
+            d.mkdir(parents=True)
+            (d / "summary.txt").write_text(f"Repository:        {repo}\nLABEL:             {label}\n")
+        ok &= check("already done", [lc.already_done(tmp, r) for r in ["a/done", "a/redo", "a/new"]],
+                    [True, False, False])
+        df = lc.collect(tmp, "missing.csv", Path(tmp) / "labels.csv")
+        ok &= check("collect", sorted(df["repo"]), ["a/done", "a/redo"])
+
+    print("\nALL TESTS PASSED" if ok else "\nSOME TESTS FAILED")
+    return ok
+
+
+if __name__ == "__main__":
+    raise SystemExit(0 if main() else 1)
