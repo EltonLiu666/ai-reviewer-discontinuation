@@ -1,0 +1,16 @@
+window_start,prediction_point,outcome_end,label,switched,reason,adoption_known,pr_count,pr_trend,review_coverage,coverage_first_half,coverage_second_half,coverage_trend,comments_per_reviewed_pr,skipped_review_rate,days_since_last_review,other_ai_reviewers,contributors
+2025-04-02 22:30:57+00:00,2025-07-01 22:30:57+00:00,2025-09-29 22:30:57+00:00,Continued,0,At least one review in the final 30 days.,True,179,-1,0.98,1.0,0.97,-0.03,1.33,0.01,1.0,0,1
+2025-05-02 22:30:57+00:00,2025-07-31 22:30:57+00:00,2025-10-29 22:30:57+00:00,Continued,0,At least one review in the final 30 days.,True,180,0,0.91,0.99,0.82,-0.17,1.37,0.01,1.0,0,1
+2025-06-01 22:30:57+00:00,2025-08-30 22:30:57+00:00,2025-11-28 22:30:57+00:00,Continued,0,At least one review in the final 30 days.,True,180,0,0.8,0.9,0.7,-0.2,1.46,0.0,0.0,0,1
+2025-07-01 22:30:57+00:00,2025-09-29 22:30:57+00:00,2025-12-28 22:30:57+00:00,Continued,0,At least one review in the final 30 days.,True,180,0,0.74,0.76,0.72,-0.04,1.52,0.0,0.0,0,1
+2025-07-31 22:30:57+00:00,2025-10-29 22:30:57+00:00,2026-01-27 22:30:57+00:00,Continued,0,At least one review in the final 30 days.,True,179,-1,0.75,0.7,0.8,0.1,1.4,0.0,1.0,0,1
+2025-08-30 22:30:57+00:00,2025-11-28 22:30:57+00:00,2026-02-26 22:30:57+00:00,Continued,0,At least one review in the final 30 days.,True,179,-1,0.82,0.82,0.82,0.0,1.24,0.0,1.0,0,1
+2025-09-29 22:30:57+00:00,2025-12-28 22:30:57+00:00,2026-03-28 22:30:57+00:00,Continued,0,At least one review in the final 30 days.,True,178,0,0.85,0.81,0.9,0.09,1.15,0.0,1.0,0,1
+2025-10-29 22:30:57+00:00,2026-01-27 22:30:57+00:00,2026-04-27 22:30:57+00:00,Continued,0,At least one review in the final 30 days.,True,178,0,0.84,0.89,0.8,-0.09,1.2,0.0,1.0,0,1
+2025-11-28 22:30:57+00:00,2026-02-26 22:30:57+00:00,2026-05-27 22:30:57+00:00,Continued,0,At least one review in the final 30 days.,True,176,-2,0.81,0.87,0.75,-0.12,1.23,0.0,1.0,0,1
+2025-12-28 22:30:57+00:00,2026-03-28 22:30:57+00:00,2026-06-26 22:30:57+00:00,Continued,0,At least one review in the final 30 days.,True,176,2,0.85,0.7,1.0,0.3,1.21,0.0,1.0,0,1
+2026-01-27 22:30:57+00:00,2026-04-27 22:30:57+00:00,2026-07-26 22:30:57+00:00,Continued,0,At least one review in the final 30 days.,True,135,-41,0.9,0.86,0.98,0.12,1.24,0.0,1.0,0,1
+2026-02-26 22:30:57+00:00,2026-05-27 22:30:57+00:00,2026-08-25 22:30:57+00:00,Continued,0,At least one review in the final 30 days.,True,92,-46,0.99,0.99,1.0,0.01,1.24,0.0,0.9,0,1
+2026-03-28 22:30:57+00:00,2026-06-26 22:30:57+00:00,2026-09-24 22:30:57+00:00,Continued,0,At least one review in the final 30 days.,True,59,9,0.98,0.96,1.0,0.04,1.47,0.0,0.9,0,1
+2026-04-27 22:30:57+00:00,2026-07-26 22:30:57+00:00,2026-10-24 22:30:57+00:00,Continued,0,At least one review in the final 30 days.,True,71,19,1.0,1.0,1.0,0.0,1.27,0.0,0.9,0,1
+2026-05-27 22:30:57+00:00,2026-08-25 22:30:57+00:00,2026-11-23 22:30:57+00:00,Continued,0,At least one review in the final 30 days.,True,86,4,1.0,1.0,1.0,0.0,1.17,0.0,1.0,0,1

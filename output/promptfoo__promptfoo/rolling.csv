@@ -1,0 +1,14 @@
+window_start,prediction_point,outcome_end,label,switched,reason,adoption_known,pr_count,pr_trend,review_coverage,coverage_first_half,coverage_second_half,coverage_trend,comments_per_reviewed_pr,skipped_review_rate,days_since_last_review,other_ai_reviewers,contributors
+2025-06-06 18:52:55+00:00,2025-09-04 18:52:55+00:00,2025-12-03 18:52:55+00:00,Continued,0.0,At least one review in the final 30 days.,True,829,-73,0.96,0.96,0.94,-0.02,3.21,0.01,0.0,3,38
+2025-07-06 18:52:55+00:00,2025-10-04 18:52:55+00:00,2026-01-02 18:52:55+00:00,Continued,0.0,At least one review in the final 30 days.,True,859,-21,0.95,0.96,0.95,-0.01,3.26,0.0,0.0,1,37
+2025-08-05 18:52:55+00:00,2025-11-03 18:52:55+00:00,2026-02-01 18:52:55+00:00,Continued,0.0,At least one review in the final 30 days.,True,742,-74,0.96,0.95,0.98,0.03,3.56,0.01,0.0,1,38
+2025-09-04 18:52:55+00:00,2025-12-03 18:52:55+00:00,2026-03-03 18:52:55+00:00,Continued,0.0,At least one review in the final 30 days.,True,780,-26,0.97,0.96,0.98,0.02,3.24,0.01,0.0,2,39
+2025-10-04 18:52:55+00:00,2026-01-02 18:52:55+00:00,2026-04-02 18:52:55+00:00,Continued,1.0,At least one review in the final 30 days. New AI reviewer(s) in the outcome window: copilot-pull-request-reviewer.,True,818,140,0.98,0.97,0.98,0.01,2.85,0.0,0.6,2,48
+2025-11-03 18:52:55+00:00,2026-02-01 18:52:55+00:00,2026-05-02 18:52:55+00:00,Continued,1.0,At least one review in the final 30 days. New AI reviewer(s) in the outcome window: copilot-pull-request-reviewer.,True,867,-101,0.98,0.98,0.98,0.0,2.64,0.0,0.5,2,44
+2025-12-03 18:52:55+00:00,2026-03-03 18:52:55+00:00,2026-06-01 18:52:55+00:00,Transitional,1.0,Reviews early in the outcome window but none in the final 30 days. New AI reviewer(s) in the outcome window: copilot-pull-request-reviewer.,True,835,-65,0.98,0.98,0.97,-0.01,2.61,0.0,0.0,1,55
+2026-01-02 18:52:55+00:00,2026-04-02 18:52:55+00:00,2026-07-01 18:52:55+00:00,Transitional,0.0,Reviews early in the outcome window but none in the final 30 days.,True,781,-17,0.97,0.98,0.96,-0.02,2.73,0.0,0.0,1,77
+2026-02-01 18:52:55+00:00,2026-05-02 18:52:55+00:00,2026-07-31 18:52:55+00:00,Discontinued,0.0,No reviews on any eligible PR in the outcome window.,True,896,144,0.72,0.97,0.54,-0.43,2.84,0.0,19.1,1,87
+2026-03-03 18:52:55+00:00,2026-06-01 18:52:55+00:00,2026-08-30 18:52:55+00:00,Not included,,Observation coverage 41% is below 50%.,True,1004,68,0.41,0.88,0.0,-0.88,2.92,0.0,49.1,1,97
+2026-04-02 18:52:55+00:00,2026-07-01 18:52:55+00:00,2026-09-29 18:52:55+00:00,Not included,,Observation coverage 16% is below 50%.,True,918,-100,0.16,0.29,0.0,-0.29,3.08,0.0,79.1,1,92
+2026-05-02 18:52:55+00:00,2026-07-31 18:52:55+00:00,2026-10-29 18:52:55+00:00,Not included,,Observation coverage 0% is below 50%.,True,743,-181,0.0,0.0,0.0,0.0,,0.0,,1,108
+2026-06-01 18:52:55+00:00,2026-08-30 18:52:55+00:00,2026-11-28 18:52:55+00:00,Not included,,Observation coverage 0% is below 50%.,True,550,-76,0.0,0.0,0.0,0.0,,0.0,,1,127

@@ -1,0 +1,5 @@
+window_start,prediction_point,outcome_end,label,switched,reason,adoption_known,pr_count,pr_trend,review_coverage,coverage_first_half,coverage_second_half,coverage_trend,comments_per_reviewed_pr,skipped_review_rate,days_since_last_review,other_ai_reviewers,contributors
+2026-03-01 09:08:20+00:00,2026-05-30 09:08:20+00:00,2026-08-28 09:08:20+00:00,Continued,0.0,At least one review in the final 30 days.,True,11,-5,1.0,1.0,1.0,0.0,4.09,0.0,3.7,1,2
+2026-03-31 09:08:20+00:00,2026-06-29 09:08:20+00:00,2026-09-27 09:08:20+00:00,Not included,,"Needs >= 10 eligible PRs per window (observation 6, outcome 12).",True,6,2,1.0,1.0,1.0,0.0,1.33,0.0,16.7,0,1
+2026-04-30 09:08:20+00:00,2026-07-29 09:08:20+00:00,2026-10-27 09:08:20+00:00,Continued,0.0,At least one review in the final 30 days.,True,11,-1,0.91,1.0,0.8,-0.2,1.4,0.0,5.2,0,1
+2026-05-30 09:08:20+00:00,2026-08-28 09:08:20+00:00,2026-11-26 09:08:20+00:00,Continued,0.0,At least one review in the final 30 days.,True,12,4,0.83,1.0,0.75,-0.25,1.2,0.08,6.1,0,1
