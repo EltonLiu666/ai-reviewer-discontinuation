@@ -1,0 +1,39 @@
+repo,stars,fork,archived,default_branch,reviewed_prs,first_reviewed_pr,last_reviewed_pr,max_prs_needed,last90_prs,status,sampled_prs,cutoff
+MaripeddiSupraj/terrawatch,0,False,False,main,5654,2026-04-26,2026-09-26,5853.0,4.0,unclear (check with pilot.py),60,2026-12-08
+octave-commons/promethean,8,False,False,main,263,2025-09-02,2026-08-05,970.0,0.0,skip: repository inactive,42,2026-12-08
+marcusquinn/aidevops,483,False,False,main,19578,2025-11-09,2026-12-08,20231.0,5374.0,continued candidate,32,2026-12-08
+realronaldrump/everystreet-new,0,False,False,main,1526,2024-12-04,2026-01-17,1552.0,0.0,skip: repository inactive,24,2026-12-08
+muhlba91/homelab-kubernetes-home-infrastructure,2,False,False,main,11,2024-04-18,2026-11-10,1831.0,3.0,skip: too few reviewed PRs,21,2026-12-08
+AtCoder-NoviSteps/AtCoderNoviSteps,68,False,False,staging,483,2024-06-29,2026-12-05,3016.0,66.0,continued candidate,21,2026-12-08
+zenml-io/zenml,5660,False,False,main,46,2024-01-17,2025-07-17,2712.0,4.0,skip: repository inactive,20,2026-12-08
+mxsm/rocketmq-rust,1558,False,False,main,4615,2024-06-13,2026-09-27,7249.0,1608.0,unclear (check with pilot.py),20,2026-12-08
+hmislk/hmis,245,False,False,development,5439,2025-03-29,2026-12-07,8572.0,1348.0,continued candidate,20,2026-12-08
+evstack/cosmos-sdk,5,True,False,main,1,,,,,no reviewer activity on human PRs,19,2026-12-08
+shotaIDE/my-pet-melody,11,False,False,main,162,2024-01-03,2025-02-11,1527.0,1.0,skip: repository inactive,18,2026-12-08
+nocodb/nocodb,65696,False,False,develop,1904,2023-04-26,2026-07-15,6248.0,543.0,DISCONTINUED CANDIDATE,18,2026-12-08
+celestiaorg/celestia-app,421,False,False,main,700,2023-09-11,2025-04-28,4614.0,561.0,DISCONTINUED CANDIDATE,17,2026-12-08
+egovernments/DIGIT-OSS,60,False,True,master,943,2024-03-27,2026-02-02,964.0,0.0,skip: fork or archived,17,2026-12-08
+airqo-platform/AirQo-api,27,False,False,staging,2283,2024-02-14,2026-12-07,4088.0,125.0,continued candidate,17,2026-12-08
+spaciousejar/learn-git-with-me,282,False,False,main,32,2024-12-05,2025-09-22,228.0,0.0,skip: repository inactive,17,2026-12-08
+pascaliske/infrastructure,73,False,False,main,9,2024-04-01,2026-03-19,2109.0,0.0,skip: too few reviewed PRs,16,2026-12-08
+muhlba91/homelab-home-cluster-applications,15,False,False,main,12,2024-07-21,2026-10-25,2849.0,10.0,skip: too few reviewed PRs,16,2026-12-08
+hwakabh/hwakabh.github.io,0,False,True,main,46,2024-03-16,2026-10-04,754.0,1.0,skip: fork or archived,16,2026-12-08
+muhlba91/muehlbachler-mail-services-infrastructure,0,False,False,main,2,2024-10-27,2026-10-25,1509.0,2.0,skip: too few reviewed PRs,16,2026-12-08
+formbricks/formbricks,13345,False,False,main,3506,2024-08-19,2026-12-08,5193.0,765.0,continued candidate,16,2026-12-08
+ethereum-optimism/docs,169,False,True,mintlify,0,,,,,no reviewer activity on human PRs,15,2026-12-08
+muhlba91/github-infrastructure,2,False,False,main,45,2024-04-16,2026-11-12,1543.0,3.0,continued candidate,15,2026-12-08
+MTES-MCT/monitorfish,43,False,False,master,34,2024-02-20,2024-04-16,1664.0,126.0,DISCONTINUED CANDIDATE,15,2026-12-08
+FrancescoXX/rustcrab,535,False,False,main,92,2024-07-11,2025-12-05,93.0,0.0,skip: repository inactive,15,2026-12-08
+dojoengine/dojo,478,False,False,main,980,2024-05-25,2026-05-06,1164.0,0.0,skip: repository inactive,15,2026-12-08
+wavetermdev/waveterm,22804,False,False,main,867,2024-12-15,2026-12-05,1477.0,46.0,continued candidate,15,2026-12-08
+berachain/beacon-kit,325,False,False,main,767,2024-02-02,2025-09-03,2627.0,19.0,DISCONTINUED CANDIDATE,14,2026-12-08
+alessio/cosmos-sdk,0,True,False,master,0,,,,,no reviewer activity on human PRs,14,2026-12-08
+BibliothecaDAO/eternum,93,False,False,next,745,2024-11-01,2025-06-20,2495.0,277.0,DISCONTINUED CANDIDATE,14,2026-12-08
+ai-glimpse/website,0,False,False,main,50,2024-05-27,2025-06-05,307.0,0.0,skip: repository inactive,14,2026-12-08
+mastra-ai/mastra,30074,False,False,main,13715,2025-07-23,2026-12-08,19372.0,6050.0,continued candidate,14,2026-12-08
+Argus-Labs/world-engine,118,False,False,main,255,2024-01-04,2025-03-24,704.0,255.0,DISCONTINUED CANDIDATE,13,2026-12-08
+dictyBase/frontendx,1,False,False,develop,5,2024-03-22,2025-09-29,474.0,4.0,skip: too few reviewed PRs,13,2026-12-08
+osmosis-labs/osmosis,958,False,False,main,597,2023-12-05,2026-12-07,2344.0,69.0,continued candidate,13,2026-12-08
+zeta-chain/node,204,False,False,main,44,2025-03-18,2026-06-27,605.0,12.0,DISCONTINUED CANDIDATE,13,2026-12-08
+mhdzumair/MediaFusion,986,False,False,main,134,2024-06-29,2026-11-12,206.0,12.0,continued candidate,13,2026-12-08
+KouShenhai/KCloud-Platform-IoT,683,False,False,master,956,2024-06-20,2026-12-07,4168.0,46.0,continued candidate,13,2026-12-08
