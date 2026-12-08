@@ -44,6 +44,16 @@ def main():
     ok &= check("newest PR by a person", find_repos.first_human(result)["user"]["login"], "lirlia")
     ok &= check("only bot PRs", find_repos.first_human({"items": result["items"][:2]}), None)
 
+    # --skip: repositories from earlier candidates files are recognised case-insensitively
+    import tempfile, os
+    import pandas as pd
+    with tempfile.TemporaryDirectory() as tmp:
+        a, b = os.path.join(tmp, "a.csv"), os.path.join(tmp, "b.csv")
+        pd.DataFrame({"repo": ["Owner/Repo", "x/y"]}).to_csv(a, index=False)
+        pd.DataFrame({"repo": ["z/w"]}).to_csv(b, index=False)
+        ok &= check("skip files", sorted(find_repos.load_skip([a, b])), ["owner/repo", "x/y", "z/w"])
+    ok &= check("no skip files", find_repos.load_skip(None), set())
+
     print("\nALL TESTS PASSED" if ok else "\nSOME TESTS FAILED")
     return ok
 
