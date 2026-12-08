@@ -1,0 +1,29 @@
+window_start,prediction_point,outcome_end,label,switched,reason,adoption_known,pr_count,pr_trend,review_coverage,coverage_first_half,coverage_second_half,coverage_trend,comments_per_reviewed_pr,skipped_review_rate,days_since_last_review,other_ai_reviewers,contributors
+2024-03-08 22:30:49+00:00,2024-06-06 22:30:49+00:00,2024-09-04 22:30:49+00:00,Continued,0.0,At least one review in the final 30 days.,True,235,-69,0.83,0.86,0.77,-0.09,3.85,0.08,0.1,0,29
+2024-04-07 22:30:49+00:00,2024-07-06 22:30:49+00:00,2024-10-04 22:30:49+00:00,Continued,0.0,At least one review in the final 30 days.,True,165,-47,0.85,0.8,0.93,0.13,3.25,0.04,0.9,0,25
+2024-05-07 22:30:49+00:00,2024-08-05 22:30:49+00:00,2024-11-03 22:30:49+00:00,Continued,0.0,At least one review in the final 30 days.,True,127,5,0.92,0.9,0.94,0.04,3.11,0.02,0.4,0,24
+2024-06-06 22:30:49+00:00,2024-09-04 22:30:49+00:00,2024-12-03 22:30:49+00:00,Continued,0.0,At least one review in the final 30 days.,True,110,-4,0.91,0.95,0.87,-0.08,2.46,0.01,0.1,0,23
+2024-07-06 22:30:49+00:00,2024-10-04 22:30:49+00:00,2025-01-02 22:30:49+00:00,Continued,0.0,At least one review in the final 30 days.,True,98,-10,0.9,0.96,0.82,-0.14,2.56,0.02,1.2,0,24
+2024-08-05 22:30:49+00:00,2024-11-03 22:30:49+00:00,2025-02-01 22:30:49+00:00,Continued,0.0,At least one review in the final 30 days.,True,74,-2,0.8,0.84,0.75,-0.09,3.15,0.01,4.4,0,22
+2024-09-04 22:30:49+00:00,2024-12-03 22:30:49+00:00,2025-03-03 22:30:49+00:00,Continued,0.0,At least one review in the final 30 days.,True,78,-2,0.78,0.92,0.63,-0.29,3.08,0.03,0.2,0,23
+2024-10-04 22:30:49+00:00,2025-01-02 22:30:49+00:00,2025-04-02 22:30:49+00:00,Continued,0.0,At least one review in the final 30 days.,True,74,-2,0.74,0.79,0.69,-0.1,3.38,0.01,0.4,0,30
+2024-11-03 22:30:49+00:00,2025-02-01 22:30:49+00:00,2025-05-02 22:30:49+00:00,Continued,0.0,At least one review in the final 30 days.,True,65,-21,0.75,0.77,0.73,-0.04,3.2,0.03,0.1,0,30
+2024-12-03 22:30:49+00:00,2025-03-03 22:30:49+00:00,2025-06-01 22:30:49+00:00,Continued,0.0,At least one review in the final 30 days.,True,53,-5,0.79,0.76,0.83,0.07,2.9,0.02,0.1,0,33
+2025-01-02 22:30:49+00:00,2025-04-02 22:30:49+00:00,2025-07-01 22:30:49+00:00,Continued,0.0,At least one review in the final 30 days.,True,64,18,0.81,0.74,0.85,0.11,1.83,0.02,0.1,0,28
+2025-02-01 22:30:49+00:00,2025-05-02 22:30:49+00:00,2025-07-31 22:30:49+00:00,Continued,0.0,At least one review in the final 30 days.,True,62,-14,0.89,0.84,0.96,0.12,1.73,0.0,8.2,0,30
+2025-03-03 22:30:49+00:00,2025-06-01 22:30:49+00:00,2025-08-30 22:30:49+00:00,Continued,0.0,At least one review in the final 30 days.,True,49,-37,0.9,0.91,0.83,-0.08,1.45,0.0,16.9,0,25
+2025-04-02 22:30:49+00:00,2025-07-01 22:30:49+00:00,2025-09-29 22:30:49+00:00,Continued,0.0,At least one review in the final 30 days.,True,29,1,0.76,1.0,0.53,-0.47,1.32,0.03,1.6,0,21
+2025-05-02 22:30:49+00:00,2025-07-31 22:30:49+00:00,2025-10-29 22:30:49+00:00,Continued,0.0,At least one review in the final 30 days.,True,29,15,0.79,0.71,0.82,0.11,1.83,0.03,0.6,0,18
+2025-06-01 22:30:49+00:00,2025-08-30 22:30:49+00:00,2025-11-28 22:30:49+00:00,Continued,0.0,At least one review in the final 30 days.,True,31,-7,0.84,0.74,1.0,0.26,2.15,0.03,5.4,0,17
+2025-07-01 22:30:49+00:00,2025-09-29 22:30:49+00:00,2025-12-28 22:30:49+00:00,Excluded,0.0,No eligible PRs in the final 30 days of the outcome window.,True,35,5,0.91,1.0,0.85,-0.15,3.06,0.0,1.4,0,10
+2025-07-31 22:30:49+00:00,2025-10-29 22:30:49+00:00,2026-01-27 22:30:49+00:00,Not included,,"Needs >= 10 eligible PRs per window (observation 34, outcome 4).",True,34,16,0.85,1.0,0.8,-0.2,4.07,0.0,2.3,0,10
+2025-08-30 22:30:49+00:00,2025-11-28 22:30:49+00:00,2026-02-26 22:30:49+00:00,Not included,,"Needs >= 10 eligible PRs per window (observation 31, outcome 2).",True,31,-17,0.84,0.83,0.86,0.03,4.04,0.0,0.5,0,10
+2025-09-29 22:30:49+00:00,2025-12-28 22:30:49+00:00,2026-03-28 22:30:49+00:00,Not included,,"Needs >= 10 eligible PRs per window (observation 13, outcome 3).",True,13,-11,0.85,0.83,1.0,0.17,3.73,0.0,30.5,0,8
+2025-10-29 22:30:49+00:00,2026-01-27 22:30:49+00:00,2026-04-27 22:30:49+00:00,Not included,,"Needs >= 10 eligible PRs per window (observation 4, outcome 3).",True,4,0,0.75,1.0,0.5,-0.5,2.33,0.0,11.3,0,3
+2025-11-28 22:30:49+00:00,2026-02-26 22:30:49+00:00,2026-05-27 22:30:49+00:00,Not included,,"Needs >= 10 eligible PRs per window (observation 2, outcome 6).",True,2,2,0.5,,0.5,,2.0,0.0,41.3,0,2
+2025-12-28 22:30:49+00:00,2026-03-28 22:30:49+00:00,2026-06-26 22:30:49+00:00,Not included,,"Needs >= 10 eligible PRs per window (observation 3, outcome 8).",True,3,-1,0.67,0.5,1.0,0.5,2.5,0.0,22.6,0,3
+2026-01-27 22:30:49+00:00,2026-04-27 22:30:49+00:00,2026-07-26 22:30:49+00:00,Not included,,"Needs >= 10 eligible PRs per window (observation 3, outcome 7).",True,3,1,0.67,1.0,0.5,-0.5,2.5,0.0,13.6,0,3
+2026-02-26 22:30:49+00:00,2026-05-27 22:30:49+00:00,2026-08-25 22:30:49+00:00,Not included,,"Needs >= 10 eligible PRs per window (observation 6, outcome 6).",True,6,4,0.83,1.0,0.8,-0.2,1.8,0.0,4.3,0,6
+2026-03-28 22:30:49+00:00,2026-06-26 22:30:49+00:00,2026-09-24 22:30:49+00:00,Not included,,"Needs >= 10 eligible PRs per window (observation 8, outcome 4).",True,8,4,0.5,0.5,0.5,0.0,1.5,0.0,34.3,1,7
+2026-04-27 22:30:49+00:00,2026-07-26 22:30:49+00:00,2026-10-24 22:30:49+00:00,Not included,,"Needs >= 10 eligible PRs per window (observation 7, outcome 32).",True,7,-1,0.57,0.75,0.33,-0.42,1.25,0.0,12.8,1,6
+2026-05-27 22:30:49+00:00,2026-08-25 22:30:49+00:00,2026-11-23 22:30:49+00:00,Not included,,"Needs >= 10 eligible PRs per window (observation 6, outcome 52).",True,6,0,0.33,0.0,0.67,0.67,1.0,0.0,25.4,1,4

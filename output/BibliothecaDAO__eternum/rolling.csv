@@ -1,0 +1,21 @@
+window_start,prediction_point,outcome_end,label,switched,reason,adoption_known,pr_count,pr_trend,review_coverage,coverage_first_half,coverage_second_half,coverage_trend,comments_per_reviewed_pr,skipped_review_rate,days_since_last_review,other_ai_reviewers,contributors
+2024-11-04 19:17:46+00:00,2025-02-02 19:17:46+00:00,2025-05-03 19:17:46+00:00,Continued,0.0,At least one review in the final 30 days.,True,374,-214,0.94,0.95,0.92,-0.03,5.4,0.05,3.1,0,15
+2024-12-04 19:17:46+00:00,2025-03-04 19:17:46+00:00,2025-06-02 19:17:46+00:00,Continued,0.0,At least one review in the final 30 days.,True,263,-209,0.95,0.95,0.96,0.01,4.67,0.04,19.6,0,13
+2025-01-03 19:17:46+00:00,2025-04-03 19:17:46+00:00,2025-07-02 19:17:46+00:00,Continued,0.0,At least one review in the final 30 days.,True,119,25,0.93,0.89,0.96,0.07,6.12,0.06,0.3,0,7
+2025-02-02 19:17:46+00:00,2025-05-03 19:17:46+00:00,2025-08-01 19:17:46+00:00,Transitional,0.0,Reviews early in the outcome window but none in the final 30 days.,True,152,92,0.97,0.9,0.98,0.08,5.61,0.03,0.6,1,10
+2025-03-04 19:17:46+00:00,2025-06-02 19:17:46+00:00,2025-08-31 19:17:46+00:00,Transitional,0.0,Reviews early in the outcome window but none in the final 30 days.,True,322,118,0.98,0.97,0.98,0.01,4.74,0.02,0.3,1,11
+2025-04-03 19:17:46+00:00,2025-07-02 19:17:46+00:00,2025-09-30 19:17:46+00:00,Discontinued,0.0,No reviews on any eligible PR in the outcome window.,True,304,-112,0.91,0.98,0.78,-0.2,4.73,0.03,12.0,1,11
+2025-05-03 19:17:46+00:00,2025-08-01 19:17:46+00:00,2025-10-30 19:17:46+00:00,Discontinued,0.0,No reviews on any eligible PR in the outcome window.,True,244,-158,0.83,0.98,0.16,-0.82,4.44,0.03,42.0,1,10
+2025-06-02 19:17:46+00:00,2025-08-31 19:17:46+00:00,2025-11-29 19:17:46+00:00,Not included,,Observation coverage 41% is below 50%.,True,81,-39,0.41,0.55,0.0,-0.55,6.21,0.06,72.0,0,6
+2025-07-02 19:17:46+00:00,2025-09-30 19:17:46+00:00,2025-12-29 19:17:46+00:00,Not included,,Observation coverage 0% is below 50%.,True,34,-6,0.0,0.0,0.0,0.0,,0.0,,0,4
+2025-08-01 19:17:46+00:00,2025-10-30 19:17:46+00:00,2026-01-28 19:17:46+00:00,Not included,,Observation coverage 0% is below 50%.,True,23,-9,0.0,0.0,0.0,0.0,,0.0,,0,4
+2025-08-31 19:17:46+00:00,2025-11-29 19:17:46+00:00,2026-02-27 19:17:46+00:00,Not included,,Observation coverage 0% is below 50%.,True,18,-4,0.0,0.0,0.0,0.0,,0.0,,0,5
+2025-09-30 19:17:46+00:00,2025-12-29 19:17:46+00:00,2026-03-29 19:17:46+00:00,Not included,,Observation coverage 0% is below 50%.,True,14,-6,0.0,0.0,0.0,0.0,,0.0,,1,7
+2025-10-30 19:17:46+00:00,2026-01-28 19:17:46+00:00,2026-04-28 19:17:46+00:00,Not included,,Observation coverage 0% is below 50%.,True,75,63,0.0,0.0,0.0,0.0,,0.0,,1,7
+2025-11-29 19:17:46+00:00,2026-02-27 19:17:46+00:00,2026-05-28 19:17:46+00:00,Not included,,Observation coverage 0% is below 50%.,True,212,200,0.0,0.0,0.0,0.0,,0.0,,1,10
+2025-12-29 19:17:46+00:00,2026-03-29 19:17:46+00:00,2026-06-27 19:17:46+00:00,Not included,,Observation coverage 0% is below 50%.,True,349,123,0.0,0.0,0.0,0.0,,0.0,,0,8
+2026-01-28 19:17:46+00:00,2026-04-28 19:17:46+00:00,2026-07-27 19:17:46+00:00,Not included,,Observation coverage 0% is below 50%.,True,416,38,0.0,0.0,0.0,0.0,,0.0,,0,8
+2026-02-27 19:17:46+00:00,2026-05-28 19:17:46+00:00,2026-08-26 19:17:46+00:00,Not included,,Observation coverage 0% is below 50%.,True,344,-64,0.0,0.0,0.0,0.0,,0.0,,0,6
+2026-03-29 19:17:46+00:00,2026-06-27 19:17:46+00:00,2026-09-25 19:17:46+00:00,Not included,,Observation coverage 0% is below 50%.,True,228,-102,0.0,0.0,0.0,0.0,,0.0,,0,5
+2026-04-28 19:17:46+00:00,2026-07-27 19:17:46+00:00,2026-10-25 19:17:46+00:00,Not included,,Observation coverage 0% is below 50%.,True,96,-84,0.0,0.0,0.0,0.0,,0.0,,0,7
+2026-05-28 19:17:46+00:00,2026-08-26 19:17:46+00:00,2026-11-24 19:17:46+00:00,Not included,,Observation coverage 0% is below 50%.,True,42,-8,0.0,0.0,0.0,0.0,,0.0,,0,5

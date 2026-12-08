@@ -1,0 +1,29 @@
+Repository:        hmislk/hmis
+Reviewer:          coderabbitai (CodeRabbit)
+Data cut-off:      2026-12-08
+PRs downloaded:    9480  (eligible: 6143)
+PRs reviewed:      5159
+
+LABEL:             Continued
+Reason:            At least one review in the final 30 days.
+Switched:          0
+First review:      2025-03-29
+Adoption:          2025-04-01  (start of sustained use)
+Prediction point:  2025-06-30
+Outcome window end: 2025-09-28
+
+Observation-window features (Section 4.c):
+  pr_count                   704
+  pr_trend                   78
+  review_coverage            0.96
+  coverage_first_half        0.98
+  coverage_second_half       0.94
+  coverage_trend             -0.04
+  comments_per_reviewed_pr   5.68
+  skipped_review_rate        0.03
+  days_since_last_review     0.2
+  other_ai_reviewers         0
+  contributors               11
+
+Warnings:
+  - Download stopped at --max-prs; reviews on PRs older than the oldest downloaded PR are not seen, so 'First review' may be earlier. Rerun with a larger --max-prs.

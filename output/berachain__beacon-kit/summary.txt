@@ -1,0 +1,26 @@
+Repository:        berachain/beacon-kit
+Reviewer:          coderabbitai (CodeRabbit)
+Data cut-off:      2026-12-08
+PRs downloaded:    2627  (eligible: 2100)
+PRs reviewed:      671
+
+LABEL:             Continued
+Reason:            At least one review in the final 30 days.
+Switched:          0
+First review:      2024-02-02
+Adoption:          2024-07-01  (start of sustained use)
+Prediction point:  2024-09-29
+Outcome window end: 2024-12-28
+
+Observation-window features (Section 4.c):
+  pr_count                   302
+  pr_trend                   -92
+  review_coverage            0.95
+  coverage_first_half        0.95
+  coverage_second_half       0.96
+  coverage_trend             0.01
+  comments_per_reviewed_pr   8.1
+  skipped_review_rate        0.04
+  days_since_last_review     0.1
+  other_ai_reviewers         0
+  contributors               35

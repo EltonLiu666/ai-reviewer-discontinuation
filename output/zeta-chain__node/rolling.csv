@@ -1,0 +1,7 @@
+window_start,prediction_point,outcome_end,label,switched,reason,adoption_known,pr_count,pr_trend,review_coverage,coverage_first_half,coverage_second_half,coverage_trend,comments_per_reviewed_pr,skipped_review_rate,days_since_last_review,other_ai_reviewers,contributors
+2026-01-10 04:25:32+00:00,2026-04-10 04:25:32+00:00,2026-07-09 04:25:32+00:00,Continued,1.0,At least one review in the final 30 days. New AI reviewer(s) in the outcome window: greptile-apps.,True,21,-3,0.81,0.75,0.89,0.14,2.94,0.19,9.5,1,5
+2026-02-09 04:25:32+00:00,2026-05-10 04:25:32+00:00,2026-08-08 04:25:32+00:00,Transitional,1.0,Reviews early in the outcome window but none in the final 30 days. New AI reviewer(s) in the outcome window: greptile-apps.,True,15,-3,0.87,0.89,0.83,-0.06,2.77,0.13,6.8,2,6
+2026-03-11 04:25:32+00:00,2026-06-09 04:25:32+00:00,2026-09-07 04:25:32+00:00,Transitional,0.0,Reviews early in the outcome window but none in the final 30 days.,True,18,8,0.56,0.8,0.46,-0.34,2.0,0.44,16.3,2,7
+2026-04-10 04:25:32+00:00,2026-07-09 04:25:32+00:00,2026-10-07 04:25:32+00:00,Discontinued,0.0,No reviews on any eligible PR in the outcome window.,True,17,-15,0.53,0.5,1.0,0.5,2.67,0.47,11.4,2,6
+2026-05-10 04:25:32+00:00,2026-08-08 04:25:32+00:00,2026-11-06 04:25:32+00:00,Not included,,Observation coverage 36% is below 50%.,True,14,-8,0.36,0.36,0.33,-0.03,2.8,0.5,41.4,1,4
+2026-06-09 04:25:32+00:00,2026-09-07 04:25:32+00:00,2026-12-06 04:25:32+00:00,Not included,,Observation coverage 9% is below 50%.,True,11,5,0.09,0.33,0.0,-0.33,8.0,0.0,71.4,1,5

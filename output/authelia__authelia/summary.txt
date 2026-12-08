@@ -1,0 +1,29 @@
+Repository:        authelia/authelia
+Reviewer:          coderabbitai (CodeRabbit)
+Data cut-off:      2026-12-08
+PRs downloaded:    9756  (eligible: 2610)
+PRs reviewed:      1324
+
+LABEL:             Continued
+Reason:            At least one review in the final 30 days.
+Switched:          0
+First review:      2024-01-24
+Adoption:          2024-02-01  (start of sustained use)
+Prediction point:  2024-05-01
+Outcome window end: 2024-07-30
+
+Observation-window features (Section 4.c):
+  pr_count                   179
+  pr_trend                   49
+  review_coverage            0.87
+  coverage_first_half        0.85
+  coverage_second_half       0.89
+  coverage_trend             0.04
+  comments_per_reviewed_pr   5.21
+  skipped_review_rate        0.12
+  days_since_last_review     3.4
+  other_ai_reviewers         0
+  contributors               20
+
+Warnings:
+  - Download stopped at --max-prs; reviews on PRs older than the oldest downloaded PR are not seen, so 'First review' may be earlier. Rerun with a larger --max-prs.

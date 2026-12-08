@@ -1,0 +1,29 @@
+Repository:        AtCoder-NoviSteps/AtCoderNoviSteps
+Reviewer:          coderabbitai (CodeRabbit)
+Data cut-off:      2026-12-08
+PRs downloaded:    3368  (eligible: 518)
+PRs reviewed:      510
+
+LABEL:             Continued
+Reason:            At least one review in the final 30 days.
+Switched:          0
+First review:      2024-06-29
+Adoption:          2024-07-03  (start of sustained use)
+Prediction point:  2024-10-01
+Outcome window end: 2024-12-30
+
+Observation-window features (Section 4.c):
+  pr_count                   94
+  pr_trend                   -22
+  review_coverage            0.94
+  coverage_first_half        0.93
+  coverage_second_half       0.94
+  coverage_trend             0.01
+  comments_per_reviewed_pr   2.65
+  skipped_review_rate        0.06
+  days_since_last_review     3.1
+  other_ai_reviewers         0
+  contributors               1
+
+Warnings:
+  - Download stopped at --max-prs; reviews on PRs older than the oldest downloaded PR are not seen, so 'First review' may be earlier. Rerun with a larger --max-prs.

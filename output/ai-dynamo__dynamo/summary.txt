@@ -1,0 +1,26 @@
+Repository:        ai-dynamo/dynamo
+Reviewer:          coderabbitai (CodeRabbit)
+Data cut-off:      2026-12-08
+PRs downloaded:    16620  (eligible: 12066)
+PRs reviewed:      11702
+
+LABEL:             Continued
+Reason:            At least one review in the final 30 days.
+Switched:          0
+First review:      2025-05-28
+Adoption:          2025-06-02  (start of sustained use)
+Prediction point:  2025-08-31
+Outcome window end: 2025-11-29
+
+Observation-window features (Section 4.c):
+  pr_count                   904
+  pr_trend                   140
+  review_coverage            0.98
+  coverage_first_half        0.99
+  coverage_second_half       0.97
+  coverage_trend             -0.02
+  comments_per_reviewed_pr   5.01
+  skipped_review_rate        0.01
+  days_since_last_review     0.0
+  other_ai_reviewers         1
+  contributors               112

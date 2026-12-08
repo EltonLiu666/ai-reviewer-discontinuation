@@ -1,0 +1,29 @@
+Repository:        nocodb/nocodb
+Reviewer:          coderabbitai (CodeRabbit)
+Data cut-off:      2026-12-08
+PRs downloaded:    6923  (eligible: 5879)
+PRs reviewed:      1713
+
+LABEL:             Continued
+Reason:            At least one review in the final 30 days.
+Switched:          0
+First review:      2024-03-19
+Adoption:          2024-04-01  (start of sustained use)
+Prediction point:  2024-06-30
+Outcome window end: 2024-09-28
+
+Observation-window features (Section 4.c):
+  pr_count                   436
+  pr_trend                   26
+  review_coverage            0.87
+  coverage_first_half        0.88
+  coverage_second_half       0.86
+  coverage_trend             -0.02
+  comments_per_reviewed_pr   7.74
+  skipped_review_rate        0.13
+  days_since_last_review     0.1
+  other_ai_reviewers         0
+  contributors               60
+
+Warnings:
+  - Download stopped at --max-prs; reviews on PRs older than the oldest downloaded PR are not seen, so 'First review' may be earlier. Rerun with a larger --max-prs.

@@ -1,0 +1,26 @@
+Repository:        air-hand/dotfiles
+Reviewer:          coderabbitai (CodeRabbit)
+Data cut-off:      2026-12-08
+PRs downloaded:    4581  (eligible: 208)
+PRs reviewed:      249
+
+LABEL:             Continued
+Reason:            At least one review in the final 30 days.
+Switched:          0
+First review:      2023-11-19
+Adoption:          2023-11-19  (start of sustained use)
+Prediction point:  2024-02-17
+Outcome window end: 2024-05-17
+
+Observation-window features (Section 4.c):
+  pr_count                   19
+  pr_trend                   -7
+  review_coverage            0.95
+  coverage_first_half        1.0
+  coverage_second_half       0.83
+  coverage_trend             -0.17
+  comments_per_reviewed_pr   7.94
+  skipped_review_rate        0.05
+  days_since_last_review     11.7
+  other_ai_reviewers         0
+  contributors               1

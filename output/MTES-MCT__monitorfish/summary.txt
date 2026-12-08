@@ -1,0 +1,29 @@
+Repository:        MTES-MCT/monitorfish
+Reviewer:          coderabbitai (CodeRabbit)
+Data cut-off:      2026-12-08
+PRs downloaded:    1881  (eligible: 1058)
+PRs reviewed:      33
+
+LABEL:             Not included
+Reason:            Observation coverage 37% is below 50%.
+Switched:          None
+First review:      2024-03-01
+Adoption:          2024-03-04  (start of sustained use)
+Prediction point:  2024-06-02
+Outcome window end: 2024-08-31
+
+Observation-window features (Section 4.c):
+  pr_count                   75
+  pr_trend                   5
+  review_coverage            0.37
+  coverage_first_half        0.8
+  coverage_second_half       0.0
+  coverage_trend             -0.8
+  comments_per_reviewed_pr   6.71
+  skipped_review_rate        0.03
+  days_since_last_review     46.1
+  other_ai_reviewers         0
+  contributors               3
+
+Warnings:
+  - Download stopped at --max-prs; reviews on PRs older than the oldest downloaded PR are not seen, so 'First review' may be earlier. Rerun with a larger --max-prs.

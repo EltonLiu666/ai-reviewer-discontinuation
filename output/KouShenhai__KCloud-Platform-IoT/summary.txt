@@ -1,0 +1,29 @@
+Repository:        KouShenhai/KCloud-Platform-IoT
+Reviewer:          coderabbitai (CodeRabbit)
+Data cut-off:      2026-12-08
+PRs downloaded:    4635  (eligible: 1138)
+PRs reviewed:      885
+
+LABEL:             Continued
+Reason:            At least one review in the final 30 days.
+Switched:          0
+First review:      2024-06-20
+Adoption:          2024-07-20  (start of sustained use)
+Prediction point:  2024-10-18
+Outcome window end: 2025-01-16
+
+Observation-window features (Section 4.c):
+  pr_count                   48
+  pr_trend                   22
+  review_coverage            0.79
+  coverage_first_half        0.92
+  coverage_second_half       0.74
+  coverage_trend             -0.18
+  comments_per_reviewed_pr   1.05
+  skipped_review_rate        0.0
+  days_since_last_review     0.8
+  other_ai_reviewers         1
+  contributors               1
+
+Warnings:
+  - Download stopped at --max-prs; reviews on PRs older than the oldest downloaded PR are not seen, so 'First review' may be earlier. Rerun with a larger --max-prs.

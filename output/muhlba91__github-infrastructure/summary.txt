@@ -1,0 +1,18 @@
+Repository:        muhlba91/github-infrastructure
+Reviewer:          coderabbitai (CodeRabbit)
+Data cut-off:      2026-12-08
+PRs downloaded:    1748  (eligible: 61)
+PRs reviewed:      14
+
+LABEL:             Not included
+Reason:            The reviewer never reached sustained use (>= 50% of >= 5 eligible PRs in a calendar month).
+Switched:          None
+First review:      2024-04-16
+Adoption:          None
+Prediction point:  None
+Outcome window end: None
+
+Observation-window features (Section 4.c):
+
+Warnings:
+  - Download stopped at --max-prs; reviews on PRs older than the oldest downloaded PR are not seen, so 'First review' may be earlier. Rerun with a larger --max-prs.

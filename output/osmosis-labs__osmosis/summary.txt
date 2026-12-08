@@ -1,0 +1,29 @@
+Repository:        osmosis-labs/osmosis
+Reviewer:          coderabbitai (CodeRabbit)
+Data cut-off:      2026-12-08
+PRs downloaded:    2629  (eligible: 1069)
+PRs reviewed:      591
+
+LABEL:             Continued
+Reason:            At least one review in the final 30 days.
+Switched:          0
+First review:      2024-03-08
+Adoption:          2024-03-08  (start of sustained use)
+Prediction point:  2024-06-06
+Outcome window end: 2024-09-04
+
+Observation-window features (Section 4.c):
+  pr_count                   235
+  pr_trend                   -69
+  review_coverage            0.83
+  coverage_first_half        0.86
+  coverage_second_half       0.77
+  coverage_trend             -0.09
+  comments_per_reviewed_pr   3.85
+  skipped_review_rate        0.08
+  days_since_last_review     0.1
+  other_ai_reviewers         0
+  contributors               29
+
+Warnings:
+  - Download stopped at --max-prs; reviews on PRs older than the oldest downloaded PR are not seen, so 'First review' may be earlier. Rerun with a larger --max-prs.
