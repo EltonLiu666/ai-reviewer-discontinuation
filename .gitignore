@@ -2,3 +2,12 @@
 output/*/raw.json
 __pycache__/
 *.pyc
+
+# Python virtual environments (create one with: python3 -m venv .venv)
+venv/
+.venv/
+path/
+
+# scratch files from demos and runs
+demo.csv
+/*.log
