@@ -23,6 +23,7 @@ Usage:
     python label_candidates.py --dry-run          # show the plan, download nothing
     python label_candidates.py                    # label the plan (needs GITHUB_TOKEN)
     python label_candidates.py --collect-only     # only rebuild labels.csv from output/
+    python label_candidates.py --candidates candidates.csv candidates_2.csv   # several searches together
 """
 
 import argparse
@@ -118,7 +119,17 @@ def parse_summary(text):
     return row
 
 
-def collect(out, candidates_csv, labels_csv):
+def read_candidates(paths):
+    """All candidates files in one table; a repository in several files keeps its first row."""
+    if isinstance(paths, (str, Path)):
+        paths = [paths]
+    frames = [pd.read_csv(p) for p in paths if Path(p).exists()]
+    if not frames:
+        return pd.DataFrame(columns=["repo", "status", "max_prs_needed"])
+    return pd.concat(frames, ignore_index=True).drop_duplicates("repo", keep="first").reset_index(drop=True)
+
+
+def collect(out, candidates_csvs, labels_csv):
     rows = []
     for summary in sorted(Path(out).glob("*/summary.txt")):
         row = parse_summary(summary.read_text())
@@ -128,8 +139,9 @@ def collect(out, candidates_csv, labels_csv):
     if df.empty:
         print("No summaries found.")
         return df
-    if Path(candidates_csv).exists():
-        screened = pd.read_csv(candidates_csv)[["repo", "status"]].rename(columns={"status": "screening_status"})
+    screened = read_candidates(candidates_csvs)
+    if not screened.empty:
+        screened = screened[["repo", "status"]].rename(columns={"status": "screening_status"})
         df = df.merge(screened, on="repo", how="left")
     df.to_csv(labels_csv, index=False)
     print(f"\n{len(df)} repositories in {labels_csv}:")
@@ -140,7 +152,7 @@ def collect(out, candidates_csv, labels_csv):
 # ---------------------------------------------------------------------------
 def main():
     parser = argparse.ArgumentParser(description="Run pilot.py on candidate repositories and collect labels")
-    parser.add_argument("--candidates", default="candidates.csv")
+    parser.add_argument("--candidates", nargs="+", default=["candidates.csv"], help="one or more candidates files")
     parser.add_argument("--out", default="output", help="pilot.py output folder")
     parser.add_argument("--labels", default="labels.csv", help="collected labels")
     parser.add_argument("--continued-per", type=int, default=2, help="continued candidates per Discontinued one")
@@ -156,13 +168,13 @@ def main():
         collect(args.out, args.candidates, args.labels)
         return
 
-    cands = pd.read_csv(args.candidates)
+    cands = read_candidates(args.candidates)
     if args.repos:
         plan = cands[cands["repo"].isin(args.repos)].copy()
         plan["max_prs"] = plan["max_prs_needed"].map(max_prs_for)
         missing = set(args.repos) - set(plan["repo"])
         if missing:
-            sys.exit(f"Not in {args.candidates}: {', '.join(sorted(missing))}")
+            sys.exit(f"Not in {', '.join(args.candidates)}: {', '.join(sorted(missing))}")
         plan = plan[["repo", "status", "max_prs"]].reset_index(drop=True)
     else:
         plan = select(cands, args.continued_per, args.include_unclear, args.max_prs_limit, args.random_continued)
