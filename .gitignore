@@ -11,3 +11,7 @@ path/
 # scratch files from demos and runs
 demo.csv
 /*.log
+
+# CodAGE extracts: rebuilt by codage_coderabbit.py (the CSV summaries are kept)
+data/codage/*.parquet
+data/codage/*.part
