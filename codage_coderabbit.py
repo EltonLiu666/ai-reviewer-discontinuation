@@ -16,6 +16,8 @@ Stage 2 - summarize (offline, seconds):
                             conversation comments and DISTINCT PRs CodeRabbit touched
     coderabbit_repos.csv    one row per repository: first and last active month, active months,
                             PRs touched, months of silence before the end of the data
+    Repositories whose NAME looks like a GitHub access token are dropped (someone named a public
+    repository after a token; GitHub's push protection blocks publishing it again).
 
 Usage:
     python codage_coderabbit.py                 # both stages
@@ -34,6 +36,9 @@ DATA_END = "2026-04"                                 # CodAGE snapshot ends 2026
 # CodeRabbit's bot accounts (CodAGE's own login signals). Matching the exact login is more precise
 # than CodAGE's agent_type label, which is a candidate attribution with expected false positives.
 LOGINS = ["coderabbitai[bot]", "coderabbit[bot]"]
+# GitHub's token formats: ghp_/gho_/ghu_/ghs_/ghr_ + 36 letters or digits (classic tokens), and
+# github_pat_ + a long string (fine-grained tokens). A normal repository name does not look like this.
+TOKEN_PATTERN = r"(gh[pousr]_[A-Za-z0-9]{36}|github_pat_[A-Za-z0-9_]{22,})"
 
 # event type -> (short name used in outputs, column holding the PR number)
 EVENTS = {
@@ -78,7 +83,15 @@ def summarize(con, out_dir):
         # the month. Taking them as text avoids time-zone parsing.
         parts.append(f"SELECT repo_name, substr(created_at, 1, 7) AS month, pr_number, "
                      f"'{kind}' AS kind FROM '{path}'")
-    con.sql("CREATE OR REPLACE TEMP VIEW activity AS " + " UNION ALL ".join(parts))
+    con.sql("CREATE OR REPLACE TEMP VIEW all_activity AS " + " UNION ALL ".join(parts))
+    # Drop repositories whose name contains something shaped like a GitHub token, so the CSVs
+    # never republish what may be someone's working credential.
+    dropped = con.sql(f"SELECT count(DISTINCT repo_name) FROM all_activity "
+                      f"WHERE regexp_matches(repo_name, '{TOKEN_PATTERN}')").fetchall()[0][0]
+    con.sql(f"CREATE OR REPLACE TEMP VIEW activity AS SELECT * FROM all_activity "
+            f"WHERE NOT regexp_matches(repo_name, '{TOKEN_PATTERN}')")
+    if dropped:
+        print(f"Dropped {dropped} repositories whose name looks like a GitHub access token.")
 
     monthly = con.sql("""
         SELECT repo_name AS repo,
