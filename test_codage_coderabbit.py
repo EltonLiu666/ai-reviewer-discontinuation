@@ -34,6 +34,9 @@ def main():
         src, out = Path(tmp) / "src", Path(tmp) / "out"
         src.mkdir()
         cr, old, human = "coderabbitai[bot]", "coderabbit[bot]", "copilot-pull-request-reviewer[bot]"
+        # A repository named like a GitHub token. Built from pieces so this file never contains a
+        # token-shaped string itself (GitHub's push protection would block the test file too).
+        token_repo = "someone/" + "gh" + "p_" + "A1" * 18
         # a/active: reviews PR 1 twice and PR 2 in Jan 2026, PR 3 in Apr 2026 (still active at the end)
         # b/stopped: reviewed PR 7 in Jan 2025 by the old login, then silent
         write(con, src / "PullRequestReviewEvent.parquet", [
@@ -44,6 +47,7 @@ def main():
             ("a/active", "2026-04-03T10:00:00Z", cr, 1),          # PR 1 again, in another month
             ("a/active", "2026-01-07T10:00:00Z", human, 9),       # another bot: must be dropped
             ("b/stopped", "2025-01-15T10:00:00Z", old, 7),
+            (token_repo, "2025-07-15T10:00:00Z", cr, 1),          # token-shaped name: must be dropped
         ], "pull_request.number")
         write(con, src / "PullRequestReviewCommentEvent.parquet", [
             ("a/active", "2026-01-05T10:01:00Z", cr, 1),
@@ -75,6 +79,10 @@ def main():
                                     int(repos.loc["a/active", "months_silent_at_end"])), ("2026-01", "2026-04", 0))
         ok &= check("stopped repo silent 15 months", int(repos.loc["b/stopped", "months_silent_at_end"]), 15)
         ok &= check("PR reviewed in two months counted once", int(repos.loc["a/active", "reviewed_prs"]), 3)
+
+        ok &= check("token-shaped repository name dropped",
+                    (token_repo in repos.index, token_repo in monthly.index.get_level_values("repo")), (False, False))
+        ok &= check("drop is reported", "Dropped 1 repositories" in run.stdout, True)
 
         # 5. Rerunning skips saved files (resume after a dropped connection)
         again = subprocess.run([sys.executable, "codage_coderabbit.py", "--source", str(src), "--out-dir", str(out)],
