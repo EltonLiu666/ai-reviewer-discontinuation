@@ -15,3 +15,6 @@ demo.csv
 # CodAGE extracts: rebuilt by codage_coderabbit.py (the CSV summaries are kept)
 data/codage/*.parquet
 data/codage/*.part
+
+# CodAGE pair downloads (large): each team member zips their output_codage/ folder instead
+output_codage/
