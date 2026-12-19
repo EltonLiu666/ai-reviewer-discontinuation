@@ -22,8 +22,10 @@ def main():
     sizes = [50, 400, 1200, 90, 3000, 160, 700, 220, 80, 950]       # reviewed PRs of each stopped repo
     rows = []
     for pair, n in enumerate(sizes, start=1):
-        rows.append({"pair": pair, "repo": f"active/{pair}", "group": "active", "reviewed_prs": n + 10})
-        rows.append({"pair": pair, "repo": f"stopped/{pair}", "group": "stopped", "reviewed_prs": n})
+        rows.append({"pair": pair, "repo": f"active/{pair}", "group": "active", "reviewed_prs": n + 10,
+                     "adoption_month": "2025-02"})
+        rows.append({"pair": pair, "repo": f"stopped/{pair}", "group": "stopped", "reviewed_prs": n,
+                     "adoption_month": "2025-04"})
     cands = pd.DataFrame(rows)
     parts = sc.split(cands, parts=3)
     every = pd.concat(parts)
@@ -41,6 +43,9 @@ def main():
     ok &= check("status for label_candidates.py", (s1["status"], every.set_index("repo").loc["active/1", "status"]),
                 (lc.DISCONTINUED, lc.CONTINUED))
     ok &= check("estimate: 2x reviewed, at least 300", (sc.estimate_prs(50), sc.estimate_prs(400)), (300, 800))
+
+    ok &= check("since: first day, 3 months before the adoption month",
+                (sc.since_date("2025-04"), sc.since_date("2025-02"), s1["since"]), ("2025-01-01", "2024-11-01", "2025-01-01"))
 
     # 3. Balanced: parts differ by at most the largest pair
     loads = [int(p["max_prs_needed"].sum()) for p in parts]
