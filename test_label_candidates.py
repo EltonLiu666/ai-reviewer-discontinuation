@@ -97,6 +97,24 @@ def main():
         ok &= check("several candidates files", (both["repo"].tolist(), both.set_index("repo").loc["b/2", "status"]),
                     (["a/1", "b/2", "c/3"], lc.CONTINUED))
 
+    # 8. --all: every repository in file order, --max-prs capped at the limit (no repository dropped)
+    cands = pd.DataFrame({"repo": ["z/1", "a/2", "m/3"], "status": [lc.DISCONTINUED, lc.CONTINUED, lc.CONTINUED],
+                          "max_prs_needed": [100, 50000, 300]})
+    plan = lc.in_file_order(cands)
+    ok &= check("--all keeps file order", plan["repo"].tolist(), ["z/1", "a/2", "m/3"])
+    ok &= check("--all caps instead of dropping", plan["max_prs"].tolist(), [lc.max_prs_for(100), 20000, lc.max_prs_for(300)])
+
+    # 9. collect keeps pair and group from the candidates file
+    with tempfile.TemporaryDirectory() as tmp:
+        d = lc.out_dir(tmp, "p/one")
+        d.mkdir(parents=True)
+        (d / "summary.txt").write_text("Repository:        p/one\nLABEL:             Discontinued\n")
+        cfile = Path(tmp) / "part.csv"
+        pd.DataFrame({"repo": ["p/one"], "status": [lc.DISCONTINUED], "max_prs_needed": [10],
+                      "pair": [7], "group": ["stopped"]}).to_csv(cfile, index=False)
+        df = lc.collect(tmp, [cfile], Path(tmp) / "labels.csv")
+        ok &= check("collect keeps pair and group", (int(df.loc[0, "pair"]), df.loc[0, "group"]), (7, "stopped"))
+
     print("\nALL TESTS PASSED" if ok else "\nSOME TESTS FAILED")
     return ok
 
