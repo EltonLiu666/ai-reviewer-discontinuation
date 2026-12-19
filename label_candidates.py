@@ -17,7 +17,10 @@ answers "Adoption not reached" (the download stopped inside the reviewer's first
 repository is downloaded once more with double --max-prs (up to --max-prs-limit).
 
 --all labels EVERY repository in the candidates file(s), in file order, with no selection. Used for
-the CodAGE pairs (split_codage.py), whose files are already in random pair order.
+the CodAGE pairs (split_codage.py), whose files are already in random pair order. Their files have a
+"since" column: each repository is downloaded back to that date (pilot.py --since, up to
+--max-prs-limit PRs), and results go to output_codage/ and labels_codage.csv so the 46-repository
+pilot in output/ and labels.csv is never overwritten.
 
 At the end (and with --collect-only) every output/<repo>/summary.txt is read into labels.csv:
 one row per repository with its label, window dates and observation-window features. If the
@@ -79,7 +82,17 @@ def in_file_order(cands, max_prs_limit=20000):
     repository out, so a pair is never broken. Pure function, tested in test_label_candidates.py."""
     plan = cands.dropna(subset=["max_prs_needed"]).copy()
     plan["max_prs"] = plan["max_prs_needed"].map(max_prs_for).clip(upper=max_prs_limit)
+    if "since" in plan.columns:                  # download by date; the PR limit is only a safety cap
+        plan["max_prs"] = max_prs_limit
+        return plan[["repo", "status", "max_prs", "since"]].reset_index(drop=True)
     return plan[["repo", "status", "max_prs"]].reset_index(drop=True)
+
+
+def output_paths(out, labels, by_date):
+    """Where results go: output_codage/ and labels_codage.csv for date-based (CodAGE) downloads unless
+    given, so the pilot's output/ and labels.csv are not overwritten. Tested in test_label_candidates.py."""
+    return (out or ("output_codage" if by_date else "output"),
+            labels or ("labels_codage.csv" if by_date else "labels.csv"))
 
 
 def retry_max_prs(label, max_prs, limit):
@@ -168,8 +181,8 @@ def collect(out, candidates_csvs, labels_csv):
 def main():
     parser = argparse.ArgumentParser(description="Run pilot.py on candidate repositories and collect labels")
     parser.add_argument("--candidates", nargs="+", default=["candidates.csv"], help="one or more candidates files")
-    parser.add_argument("--out", default="output", help="pilot.py output folder")
-    parser.add_argument("--labels", default="labels.csv", help="collected labels")
+    parser.add_argument("--out", help="pilot.py output folder (default output/, or output_codage/ for --since files)")
+    parser.add_argument("--labels", help="collected labels (default labels.csv, or labels_codage.csv)")
     parser.add_argument("--continued-per", type=int, default=2, help="continued candidates per Discontinued one")
     parser.add_argument("--random-continued", action="store_true", help="pick continued candidates at random (seed 42)")
     parser.add_argument("--include-unclear", action="store_true", help="also label 'unclear' candidates")
@@ -180,11 +193,11 @@ def main():
     parser.add_argument("--collect-only", action="store_true", help="only rebuild labels.csv from output/")
     args = parser.parse_args()
 
+    cands = read_candidates(args.candidates)
+    args.out, args.labels = output_paths(args.out, args.labels, "since" in cands.columns)
     if args.collect_only:
         collect(args.out, args.candidates, args.labels)
         return
-
-    cands = read_candidates(args.candidates)
     if args.repos:
         plan = cands[cands["repo"].isin(args.repos)].copy()
         plan["max_prs"] = plan["max_prs_needed"].map(max_prs_for)
@@ -199,9 +212,12 @@ def main():
     plan["done"] = [already_done(args.out, r) for r in plan["repo"]]
 
     todo = plan[~plan["done"]]
+    size = ("each downloaded back to its since date" if "since" in plan.columns
+            else f"{int(todo['max_prs'].sum())} PRs to download at most")
     print(f"Plan: {len(plan)} repositories ({(plan['status'] == DISCONTINUED).sum()} Discontinued candidates), "
-          f"{len(todo)} still to label, {int(todo['max_prs'].sum())} PRs to download at most.")
+          f"{len(todo)} still to label, {size}.")
     print(plan.to_string(index=False))
+    print(f"Saving to {args.out}/ and {args.labels}")
     if args.dry_run:
         return
     if not os.environ.get("GITHUB_TOKEN"):
@@ -215,8 +231,11 @@ def main():
             attempt += 1
             print(f"\n[{i}/{len(todo)}] {row.repo} ({row.status}), --max-prs {max_prs} ...", flush=True)
             started = datetime.now()
-            result = subprocess.run([sys.executable, "pilot.py", "--repo", row.repo, "--max-prs", str(max_prs),
-                                     "--out", args.out], capture_output=True, text=True)
+            command = [sys.executable, "pilot.py", "--repo", row.repo, "--max-prs", str(max_prs), "--out", args.out]
+            since = getattr(row, "since", None)
+            if isinstance(since, str) and since:
+                command += ["--since", since]
+            result = subprocess.run(command, capture_output=True, text=True)
             minutes = (datetime.now() - started).total_seconds() / 60
             summary = out_dir(args.out, row.repo) / "summary.txt"
             if result.returncode == 0 and summary.exists():
