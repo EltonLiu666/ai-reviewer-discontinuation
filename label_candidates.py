@@ -20,7 +20,10 @@ repository is downloaded once more with double --max-prs (up to --max-prs-limit)
 the CodAGE pairs (split_codage.py), whose files are already in random pair order. Their files have a
 "since" column: each repository is downloaded back to that date (pilot.py --since, up to
 --max-prs-limit PRs), and results go to output_codage/ and labels_codage.csv so the 46-repository
-pilot in output/ and labels.csv is never overwritten.
+pilot in output/ and labels.csv is never overwritten. If a date-limited download says "Adoption not
+reached" (sustained use already holds in the oldest month), the repository is downloaded once more
+WITHOUT the date limit (its whole history, up to --max-prs-limit). A rerun goes straight to that
+second download for repositories whose date-limited download already said so.
 
 At the end (and with --collect-only) every output/<repo>/summary.txt is read into labels.csv:
 one row per repository with its label, window dates and observation-window features. If the
@@ -102,6 +105,29 @@ def retry_max_prs(label, max_prs, limit):
     return min(max_prs * 2, limit)
 
 
+def next_attempt(label, max_prs, limit, since):
+    """(max_prs, since) for one more download after the first, or None. A date-limited download that
+    did not reach adoption is redone without the date; otherwise --max-prs doubles (retry_max_prs).
+    Pure function, tested in test_label_candidates.py."""
+    if label != RETRY_LABEL:
+        return None
+    if since:
+        return limit, None
+    more = retry_max_prs(label, max_prs, limit)
+    return (more, None) if more else None
+
+
+def first_since(out, repo, since):
+    """The date for the first download: None if an earlier run already got 'Adoption not reached'
+    with this same date, so the rerun goes straight to the whole history. Tested."""
+    summary = out_dir(out, repo) / "summary.txt"
+    if since and summary.exists():
+        row = parse_summary(summary.read_text(encoding="utf-8"))
+        if row.get("label") == RETRY_LABEL and row.get("since") == since:
+            return None
+    return since
+
+
 def out_dir(out, repo):
     owner, name = repo.split("/")
     return Path(out) / f"{owner}__{name}"
@@ -116,7 +142,7 @@ def already_done(out, repo):
 # ---------------------------------------------------------------------------
 # Reading pilot.py's summary.txt
 # ---------------------------------------------------------------------------
-FIELDS = {"Repository": "repo", "Data cut-off": "cutoff", "LABEL": "label", "Reason": "reason",
+FIELDS = {"Repository": "repo", "Data cut-off": "cutoff", "Downloaded since": "since", "LABEL": "label", "Reason": "reason",
           "Switched": "switched", "First review": "first_review", "Adoption": "adoption",
           "Prediction point": "prediction_point", "Outcome window end": "outcome_end"}
 
@@ -159,8 +185,11 @@ def read_candidates(paths):
 def collect(out, candidates_csvs, labels_csv):
     rows = []
     for summary in sorted(Path(out).glob("*/summary.txt")):
-        row = parse_summary(summary.read_text())
+        row = parse_summary(summary.read_text(encoding="utf-8"))
         if row.get("repo"):
+            # the name we asked for (the folder name). repo is GitHub's CURRENT name, which differs
+            # for renamed repositories (cosmos/ibc-go is now lfdt-ibc/ibc-go)
+            row["requested_repo"] = summary.parent.name.replace("__", "/", 1)
             rows.append(row)
     df = pd.DataFrame(rows)
     if df.empty:
@@ -169,8 +198,8 @@ def collect(out, candidates_csvs, labels_csv):
     screened = read_candidates(candidates_csvs)
     if not screened.empty:
         keep = ["repo", "status"] + [c for c in ("pair", "group") if c in screened.columns]
-        screened = screened[keep].rename(columns={"status": "screening_status"})
-        df = df.merge(screened, on="repo", how="left")
+        screened = screened[keep].rename(columns={"status": "screening_status", "repo": "requested_repo"})
+        df = df.merge(screened, on="requested_repo", how="left")
     df.to_csv(labels_csv, index=False)
     print(f"\n{len(df)} repositories in {labels_csv}:")
     print(df["label"].value_counts().to_string())
@@ -226,27 +255,35 @@ def main():
     log_path = Path(args.out) / "label_candidates.log"
     log_path.parent.mkdir(parents=True, exist_ok=True)
     for i, row in enumerate(todo.itertuples(), 1):
+        since = getattr(row, "since", None)
+        since = first_since(args.out, row.repo, since if isinstance(since, str) and since else None)
         max_prs, attempt = row.max_prs, 0
         while max_prs:
             attempt += 1
-            print(f"\n[{i}/{len(todo)}] {row.repo} ({row.status}), --max-prs {max_prs} ...", flush=True)
+            limit = f"--since {since}" if since else f"--max-prs {max_prs}"
+            print(f"\n[{i}/{len(todo)}] {row.repo} ({row.status}), {limit} ...", flush=True)
             started = datetime.now()
             command = [sys.executable, "pilot.py", "--repo", row.repo, "--max-prs", str(max_prs), "--out", args.out]
-            since = getattr(row, "since", None)
-            if isinstance(since, str) and since:
+            if since:
                 command += ["--since", since]
             result = subprocess.run(command, capture_output=True, text=True)
             minutes = (datetime.now() - started).total_seconds() / 60
             summary = out_dir(args.out, row.repo) / "summary.txt"
+            note = ""
             if result.returncode == 0 and summary.exists():
-                label = parse_summary(summary.read_text()).get("label")
-                message = f"{row.repo}: {label} (--max-prs {max_prs}, {minutes:.1f} min)"
-                max_prs = retry_max_prs(label, max_prs, args.max_prs_limit) if attempt == 1 else None
+                label = parse_summary(summary.read_text(encoding="utf-8")).get("label")
+                message = f"{row.repo}: {label} ({limit}, {minutes:.1f} min)"
+                again = next_attempt(label, max_prs, args.max_prs_limit, since) if attempt == 1 else None
+                if again:
+                    note = "  -> retrying without the date limit" if since else "  -> retrying with a larger --max-prs"
+                    max_prs, since = again
+                else:
+                    max_prs = None
             else:
                 error = (result.stderr or result.stdout).strip().splitlines()[-1:] or ["unknown error"]
                 message = f"{row.repo}: FAILED ({minutes:.1f} min): {error[0]}"
                 max_prs = None
-            print("  " + message + ("  -> retrying with a larger --max-prs" if max_prs else ""), flush=True)
+            print("  " + message + note, flush=True)
             with open(log_path, "a") as log:
                 log.write(f"{datetime.now():%Y-%m-%d %H:%M} {message}\n")
 
