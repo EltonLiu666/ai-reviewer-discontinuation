@@ -113,6 +113,22 @@ def main():
                 [lc.output_paths(None, None, True), lc.output_paths(None, None, False), lc.output_paths("x", "y.csv", True)],
                 [("output_codage", "labels_codage.csv"), ("output", "labels.csv"), ("x", "y.csv")])
 
+    # 8c. "Adoption not reached" with a date: once more without it; without a date: double --max-prs
+    ok &= check("next attempt", [lc.next_attempt("Adoption not reached", 20000, 20000, "2025-01-01"),
+                                 lc.next_attempt("Adoption not reached", 402, 20000, None),
+                                 lc.next_attempt("Adoption not reached", 20000, 20000, None),
+                                 lc.next_attempt("Continued", 20000, 20000, "2025-01-01")],
+                [(20000, None), (804, None), None, None])
+    with tempfile.TemporaryDirectory() as tmp:
+        for repo, label in [("r/redo", "Adoption not reached"), ("r/done", "Continued")]:
+            d = lc.out_dir(tmp, repo)
+            d.mkdir(parents=True)
+            (d / "summary.txt").write_text(f"Repository:        {repo}\nDownloaded since:  2025-01-01\nLABEL:             {label}\n")
+        ok &= check("a rerun skips the date that already failed",
+                    [lc.first_since(tmp, "r/redo", "2025-01-01"), lc.first_since(tmp, "r/redo", "2024-01-01"),
+                     lc.first_since(tmp, "r/done", "2025-01-01"), lc.first_since(tmp, "r/new", "2025-01-01")],
+                    [None, "2024-01-01", "2025-01-01", "2025-01-01"])
+
     # 9. collect keeps pair and group from the candidates file
     with tempfile.TemporaryDirectory() as tmp:
         d = lc.out_dir(tmp, "p/one")
@@ -121,8 +137,15 @@ def main():
         cfile = Path(tmp) / "part.csv"
         pd.DataFrame({"repo": ["p/one"], "status": [lc.DISCONTINUED], "max_prs_needed": [10],
                       "pair": [7], "group": ["stopped"]}).to_csv(cfile, index=False)
-        df = lc.collect(tmp, [cfile], Path(tmp) / "labels.csv")
-        ok &= check("collect keeps pair and group", (int(df.loc[0, "pair"]), df.loc[0, "group"]), (7, "stopped"))
+        renamed = lc.out_dir(tmp, "old/name")                      # GitHub now calls it new/name
+        renamed.mkdir(parents=True)
+        (renamed / "summary.txt").write_text("Repository:        new/name\nLABEL:             Continued\n")
+        pd.DataFrame({"repo": ["p/one", "old/name"], "status": [lc.DISCONTINUED, lc.CONTINUED], "max_prs_needed": [10, 10],
+                      "pair": [7, 7], "group": ["stopped", "active"]}).to_csv(cfile, index=False)
+        df = lc.collect(tmp, [cfile], Path(tmp) / "labels.csv").set_index("requested_repo")
+        ok &= check("collect keeps pair and group", (int(df.loc["p/one", "pair"]), df.loc["p/one", "group"]), (7, "stopped"))
+        ok &= check("renamed repository matched by the name we asked for",
+                    (df.loc["old/name", "repo"], df.loc["old/name", "group"]), ("new/name", "active"))
 
     print("\nALL TESTS PASSED" if ok else "\nSOME TESTS FAILED")
     return ok
