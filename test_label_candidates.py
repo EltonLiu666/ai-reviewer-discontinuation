@@ -104,6 +104,15 @@ def main():
     ok &= check("--all keeps file order", plan["repo"].tolist(), ["z/1", "a/2", "m/3"])
     ok &= check("--all caps instead of dropping", plan["max_prs"].tolist(), [lc.max_prs_for(100), 20000, lc.max_prs_for(300)])
 
+    # 8b. Files with a since column: download by date, the PR limit only as a safety cap
+    cands["since"] = ["2025-01-01", "2024-06-01", "2025-03-01"]
+    plan = lc.in_file_order(cands)
+    ok &= check("--all with since: date kept, limit as cap",
+                (plan["since"].tolist(), plan["max_prs"].tolist()), (["2025-01-01", "2024-06-01", "2025-03-01"], [20000] * 3))
+    ok &= check("CodAGE results never overwrite the pilot's",
+                [lc.output_paths(None, None, True), lc.output_paths(None, None, False), lc.output_paths("x", "y.csv", True)],
+                [("output_codage", "labels_codage.csv"), ("output", "labels.csv"), ("x", "y.csv")])
+
     # 9. collect keeps pair and group from the candidates file
     with tempfile.TemporaryDirectory() as tmp:
         d = lc.out_dir(tmp, "p/one")
