@@ -16,14 +16,20 @@ Which repositories (default):
 answers "Adoption not reached" (the download stopped inside the reviewer's first month), the
 repository is downloaded once more with double --max-prs (up to --max-prs-limit).
 
+--all labels EVERY repository in the candidates file(s), in file order, with no selection. Used for
+the CodAGE pairs (split_codage.py), whose files are already in random pair order.
+
 At the end (and with --collect-only) every output/<repo>/summary.txt is read into labels.csv:
-one row per repository with its label, window dates and observation-window features.
+one row per repository with its label, window dates and observation-window features. If the
+candidates files have them, the pair and group columns are kept too (RQ3 keeps both repositories
+of a pair in the same cross-validation fold).
 
 Usage:
     python label_candidates.py --dry-run          # show the plan, download nothing
     python label_candidates.py                    # label the plan (needs GITHUB_TOKEN)
     python label_candidates.py --collect-only     # only rebuild labels.csv from output/
     python label_candidates.py --candidates candidates.csv candidates_2.csv   # several searches together
+    python label_candidates.py --candidates data/codage/codage_part1.csv --all    # one person's CodAGE part
 """
 
 import argparse
@@ -66,6 +72,14 @@ def select(cands, continued_per=2, include_unclear=False, max_prs_limit=20000, r
     if include_unclear:
         parts.append(small[small["status"] == UNCLEAR].sort_values("max_prs"))
     return pd.concat(parts)[["repo", "status", "max_prs"]].reset_index(drop=True)
+
+
+def in_file_order(cands, max_prs_limit=20000):
+    """Every repository, in file order (--all). --max-prs is capped at the limit instead of leaving a
+    repository out, so a pair is never broken. Pure function, tested in test_label_candidates.py."""
+    plan = cands.dropna(subset=["max_prs_needed"]).copy()
+    plan["max_prs"] = plan["max_prs_needed"].map(max_prs_for).clip(upper=max_prs_limit)
+    return plan[["repo", "status", "max_prs"]].reset_index(drop=True)
 
 
 def retry_max_prs(label, max_prs, limit):
@@ -141,7 +155,8 @@ def collect(out, candidates_csvs, labels_csv):
         return df
     screened = read_candidates(candidates_csvs)
     if not screened.empty:
-        screened = screened[["repo", "status"]].rename(columns={"status": "screening_status"})
+        keep = ["repo", "status"] + [c for c in ("pair", "group") if c in screened.columns]
+        screened = screened[keep].rename(columns={"status": "screening_status"})
         df = df.merge(screened, on="repo", how="left")
     df.to_csv(labels_csv, index=False)
     print(f"\n{len(df)} repositories in {labels_csv}:")
@@ -160,6 +175,7 @@ def main():
     parser.add_argument("--include-unclear", action="store_true", help="also label 'unclear' candidates")
     parser.add_argument("--max-prs-limit", type=int, default=20000, help="leave out repositories needing more PRs")
     parser.add_argument("--repos", nargs="+", help="label exactly these owner/name repositories instead")
+    parser.add_argument("--all", action="store_true", help="label every repository in the candidates file(s), in file order")
     parser.add_argument("--dry-run", action="store_true", help="show the plan only")
     parser.add_argument("--collect-only", action="store_true", help="only rebuild labels.csv from output/")
     args = parser.parse_args()
@@ -176,6 +192,8 @@ def main():
         if missing:
             sys.exit(f"Not in {', '.join(args.candidates)}: {', '.join(sorted(missing))}")
         plan = plan[["repo", "status", "max_prs"]].reset_index(drop=True)
+    elif args.all:
+        plan = in_file_order(cands, args.max_prs_limit)
     else:
         plan = select(cands, args.continued_per, args.include_unclear, args.max_prs_limit, args.random_continued)
     plan["done"] = [already_done(args.out, r) for r in plan["repo"]]
