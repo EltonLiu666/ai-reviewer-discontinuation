@@ -14,10 +14,12 @@ How the pairs are split:
     - Both repositories of a pair are always in the same part, next to each other (stopped first),
       so a pair is never split between two people or broken by the freeze.
 
-max_prs_needed (how many PRs pilot.py downloads, newest first) is estimated as twice the PRs
-CodeRabbit reviewed, at least 300: repositories also have PRs CodeRabbit did not review, the 3
-months before adoption, and (for stopped ones) PRs after CodeRabbit stopped. If that is not enough
-to reach adoption, label_candidates.py retries once with double the number.
+since: pilot.py downloads each repository newest first back to 3 months before its adoption month
+(the first day of that month). A fixed number of PRs is not enough: a repository that kept getting
+PRs after it stopped using CodeRabbit may need thousands of PRs to reach back to when it used it.
+
+max_prs_needed is only used to balance the parts: twice the PRs CodeRabbit reviewed, at least 300
+(repositories also have PRs CodeRabbit did not review, and PRs before adoption and after a stop).
 
 Usage:
     python split_codage.py                 # 3 parts
@@ -35,11 +37,17 @@ from label_candidates import CONTINUED, DISCONTINUED
 
 SEED = 42
 MIN_PRS = 300
+MONTHS_BEFORE_ADOPTION = 3
 STATUS = {"stopped": DISCONTINUED, "active": CONTINUED}
 
 
 def estimate_prs(reviewed_prs):
     return max(MIN_PRS, 2 * int(reviewed_prs))
+
+
+def since_date(adoption_month, months_before=MONTHS_BEFORE_ADOPTION):
+    """'2025-04' -> '2025-01-01': the first day of the month 3 months before adoption."""
+    return str((pd.Period(adoption_month, freq="M") - months_before).start_time.date())
 
 
 def split(cands, parts=3, seed=SEED):
@@ -48,6 +56,7 @@ def split(cands, parts=3, seed=SEED):
     c = cands.copy()
     c["max_prs_needed"] = c["reviewed_prs"].map(estimate_prs)
     c["status"] = c["group"].map(STATUS)
+    c["since"] = c["adoption_month"].map(since_date)
     c["stopped_first"] = (c["group"] != "stopped").astype(int)
     pair_prs = c.groupby("pair")["max_prs_needed"].sum()
     order = pair_prs.sample(frac=1, random_state=seed)              # random pair order
@@ -57,7 +66,7 @@ def split(cands, parts=3, seed=SEED):
         k = min(range(parts), key=lambda i: (load[i], i))          # least loaded part; ties -> lowest number
         load[k] += prs
         rows[k].append(c[c["pair"] == pair].sort_values("stopped_first"))
-    cols = ["repo", "status", "max_prs_needed", "pair", "group"]
+    cols = ["repo", "status", "max_prs_needed", "since", "pair", "group"]
     return [pd.concat(r)[cols].reset_index(drop=True) if r else pd.DataFrame(columns=cols) for r in rows]
 
 
