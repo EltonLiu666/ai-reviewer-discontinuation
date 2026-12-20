@@ -18,6 +18,9 @@ data/codage/*.part
 
 # CodAGE pair downloads (large): each team member zips their output_codage/ folder instead
 output_codage/
+# all rolling windows of every download (rolling.py --out output_codage); merge_codage.py keeps the
+# complete pairs in samples_codage_pairs.csv, which is committed
+samples_codage.csv
 
 # macOS folder metadata
 .DS_Store
