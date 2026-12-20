@@ -18,3 +18,6 @@ data/codage/*.part
 
 # CodAGE pair downloads (large): each team member zips their output_codage/ folder instead
 output_codage/
+
+# macOS folder metadata
+.DS_Store
