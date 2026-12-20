@@ -1,0 +1,1057 @@
+repo,group,labelled_windows,normal_use_windows,months_to_first_stop,months_observed,switched_to,restarted,added_alongside,pr_count,pr_trend,review_coverage,coverage_trend,comments_per_reviewed_pr,skipped_review_rate,days_since_last_review,other_ai_reviewers,contributors
+2077-Collective/research,never stopped,1,1,,3.0,,False,,29.0,-3.0,0.97,0.06,22.32,0.0,0.3,0.0,2.0
+21nCo/nucleum,never stopped,1,1,,4.9,,False,,29.0,-23.0,0.9,-0.25,10.46,0.1,20.8,1.0,1.0
+2witstudios/PageSpace,never stopped,7,7,,8.9,,False,,659.0,49.0,0.73,-0.01,6.04,0.27,0.3,0.0,1.0
+36-APPJAM-HEARTZ/ByeBoo-ANDROID,never stopped,5,5,,7.9,,False,,21.0,-12.0,0.95,-0.05,7.08,0.05,5.8,0.0,3.0
+3pontos-tech/recruit-party-quest,never stopped,2,2,,3.9,,False,,56.0,-7.0,0.96,0.05,3.85,0.04,3.45,0.0,2.5
+4DNucleome/PartSeg,never stopped,13,13,,29.6,,False,,14.0,-2.0,1.0,0.0,4.32,0.0,4.1,1.0,1.0
+5ouma/mobicard,never stopped,3,3,,6.9,,False,,14.0,-4.0,1.0,0.0,2.55,0.0,19.0,1.0,1.0
+5ouma/reproxy,never stopped,2,2,,7.9,,False,,12.0,0.0,1.0,0.0,2.54,0.0,22.8,1.0,1.0
+6529-Collections/6529seize-backend,never stopped,5,5,,6.9,,False,,206.0,26.0,0.96,-0.03,3.72,0.04,0.7,0.0,5.0
+8monkey-ai/hebo-gateway,never stopped,4,4,,5.9,,False,,67.5,-16.5,0.9,-0.02,5.6,0.11,8.65,0.0,3.0
+8monkey-ai/hebo-platform,never stopped,12,12,,11.9,,False,,64.5,7.0,0.96,-0.01,11.63,0.04,0.6,0.0,4.0
+AIIT-Oikawa-PBL-2024/AI-Notebook,never stopped,4,4,,5.9,,False,copilot-pull-request-reviewer,37.5,-10.0,0.98,0.0,11.05,0.0,13.45,0.0,5.0
+AOSSIE-Org/InPactAI,never stopped,5,5,,6.9,,False,,25.0,6.0,0.9,-0.13,12.0,0.08,2.3,1.0,10.0
+Aam-Digital/ndb-core,never stopped,10,10,,11.8,,False,,141.5,6.0,0.88,-0.08,6.01,0.1,0.4,1.0,5.0
+Adeptus-Dominus/ChapterMaster,stopped,13,10,12.8,14.8,,False,,116.0,-18.5,0.99,0.0,6.48,0.01,0.9,0.0,8.0
+AllStarLink/app_rpt,never stopped,8,8,,9.9,,False,greptile-apps,66.5,4.5,0.87,0.04,4.54,0.12,1.1,0.0,6.0
+AltimateAI/vscode-dbt-power-user,never stopped,20,20,,23.7,,False,copilot-pull-request-reviewer,43.5,1.0,0.9,0.0,4.25,0.08,1.65,0.0,7.5
+Altinn/altinn-access-management-frontend,never stopped,15,15,,16.8,,False,copilot-pull-request-reviewer,148.0,15.0,0.99,0.0,5.05,0.0,0.1,1.0,7.0
+Altinn/altinn-broker,never stopped,21,21,,22.7,,False,,28.0,0.0,1.0,0.0,5.21,0.0,2.2,1.0,4.0
+Altinn/altinn-correspondence,never stopped,21,21,,22.7,,False,,103.0,-7.0,0.99,0.0,5.28,0.0,0.9,1.0,7.0
+Altinn/altinn-events,never stopped,10,10,,11.8,,False,,19.5,0.5,0.91,0.01,5.02,0.09,4.35,0.0,6.0
+Altinn/altinn-platform,never stopped,20,20,,21.7,,False,,131.0,5.5,0.92,0.01,4.03,0.07,0.95,0.0,6.0
+Altinn/altinn-profile,never stopped,15,15,,16.8,,False,,37.0,1.0,0.97,0.0,8.2,0.01,0.9,0.0,5.0
+Altinn/altinn-storage,never stopped,13,13,,14.8,,False,copilot-pull-request-reviewer,25.0,4.0,0.96,0.0,5.43,0.03,2.8,0.0,9.0
+Altinn/altinn-studio-docs,never stopped,15,15,,16.8,,False,,155.0,5.0,0.92,0.01,5.19,0.07,0.8,1.0,38.0
+Altinn/dialogporten,never stopped,42,42,,22.7,,False,,208.0,-8.0,0.77,0.0,3.65,0.22,0.2,0.0,8.0
+AmanVarshney01/create-better-t-stack,never stopped,14,14,,15.8,,False,,88.0,5.0,0.96,-0.0,4.86,0.0,0.45,1.0,23.0
+Antisgoat/mybodyscan,never stopped,6,6,,10.8,,False,,80.0,4.5,0.96,0.04,2.57,0.03,3.15,0.0,1.0
+Appmixer-ai/appmixer-connectors,stopped,7,3,5.9,8.9,copilot-pull-request-reviewer,False,,127.0,-13.0,0.96,-0.02,8.69,0.04,1.8,1.0,6.0
+Arcadia-Solutions/Arcadia,never stopped,2,2,,4.9,,False,,26.5,2.5,0.87,0.15,10.43,0.09,6.7,0.0,14.5
+Argus-Labs/world-cli,stopped,4,1,4.9,6.9,greptile-apps,False,greptile-apps,11.0,7.0,0.91,-0.11,14.7,0.09,0.1,0.0,2.0
+Argus-Labs/world-engine,never stopped,2,2,,3.9,,False,,11.5,2.5,0.92,0.02,20.51,0.04,2.05,0.0,6.0
+Arindam200/awesome-ai-apps,stopped,8,2,4.9,15.8,,True,,22.0,-4.0,0.98,-0.03,8.42,0.02,16.75,0.0,11.5
+ArkLabsHQ/fulmine,never stopped,10,10,,11.8,,False,,25.0,2.0,0.98,0.0,9.98,0.0,3.5,0.0,6.0
+AtCoder-NoviSteps/AtCoderNoviSteps,never stopped,24,24,,25.6,,False,copilot-pull-request-reviewer,37.5,2.0,0.97,0.0,5.4,0.02,1.8,0.0,2.0
+AutomatosAI/automatos-ai,never stopped,9,9,,10.8,,False,,180.0,5.0,0.84,0.01,4.92,0.01,3.4,0.0,1.0
+BIBSYSDEV/NVA-Frontend,never stopped,6,6,,8.9,,False,,108.5,-7.5,0.6,0.08,5.78,0.4,1.05,0.0,4.0
+BLinkseq/harpy,never stopped,2,2,,3.9,,False,,20.0,-3.0,1.0,0.0,14.98,0.0,6.05,0.0,1.0
+BarbourSmith/Abundance,stopped,4,1,3.9,5.9,,False,,87.0,19.0,0.99,0.03,3.35,0.01,1.5,1.0,4.0
+BeatGen-AI/beatgen,never stopped,1,1,,3.0,,False,,75.0,13.0,0.97,-0.05,6.63,0.03,5.5,2.0,2.0
+BibliothecaDAO/eternum,stopped,7,3,5.9,8.9,,False,,263.0,-209.0,0.94,0.01,5.4,0.05,3.1,0.0,13.0
+BlackBeltTechnology/judo-ui-react-template,never stopped,11,11,,20.7,,False,,33.0,-1.0,1.0,0.0,3.68,0.0,2.8,0.0,3.0
+Blinq-Code1/automation_model,stopped,4,1,3.9,5.9,,False,,11.0,-1.0,0.55,-1.0,7.5,0.0,53.9,0.0,3.0
+BlueWallet/BlueWallet,final 30 days,4,1,3.9,5.9,,False,,180.0,-38.0,0.91,0.08,9.37,0.08,0.1,0.0,6.0
+Blueprints-org/blueprints,never stopped,5,5,,6.9,,False,,21.0,2.0,0.91,0.13,4.53,0.06,0.4,1.0,5.0
+BoltzExchange/boltz-backend,never stopped,10,10,,12.8,,False,,81.0,-8.5,1.0,0.0,5.08,0.0,0.3,0.0,5.5
+BoltzExchange/boltz-client,never stopped,12,12,,14.8,,False,,44.5,0.0,0.98,0.0,3.0,0.02,2.7,0.0,3.0
+BoltzExchange/boltz-web-app,never stopped,9,9,,10.8,,False,,73.0,-1.0,0.98,0.0,5.37,0.02,0.9,0.0,4.0
+BouyguesTelecom/trilogy,never stopped,19,19,,20.7,,False,,64.0,-10.0,0.95,0.01,3.3,0.01,2.2,0.0,6.0
+Brints/xtraction-api,never stopped,1,1,,4.9,,False,,17.0,-15.0,1.0,0.0,13.0,0.0,35.4,0.0,1.0
+BrunoAseff/flaira,never stopped,3,3,,6.9,,False,,47.0,-9.0,1.0,0.02,12.89,0.0,17.2,0.0,1.0
+BuildCanada/CanadaSpends,stopped,2,0,3.0,3.9,,False,,,,,,,,,,
+COW-dev/ddingdong-fe,never stopped,1,1,,11.8,,False,,10.0,0.0,0.7,0.6,10.29,0.3,1.7,0.0,4.0
+Camelcade/Perl5-IDEA,never stopped,13,13,,16.8,,False,,16.0,-1.0,1.0,0.0,3.13,0.0,2.2,0.0,2.0
+Canner/WrenAI,never stopped,18,18,,19.7,,False,,99.5,0.5,0.96,0.0,3.54,0.04,1.4,1.0,18.5
+Canner/wren-engine,never stopped,12,12,,13.8,,False,,51.0,-5.0,0.96,-0.02,4.22,0.04,0.9,0.0,6.0
+CapSoftware/Cap,stopped,4,0,3.0,5.9,greptile-apps,False,,,,,,,,,,
+CareEvolution/MyDataHelpsUI,stopped,10,6,8.9,11.8,,False,,28.5,-1.0,0.98,0.0,7.96,0.02,1.75,0.0,6.0
+Chachamaru127/claude-code-harness,never stopped,6,6,,7.9,,False,,92.5,6.5,0.93,0.08,4.98,0.05,4.9,0.0,5.5
+ChatGPTNextWeb/NextChat,stopped,28,22,14.8,16.8,,False,,132.0,-16.0,0.89,-0.01,4.2,0.01,1.1,0.0,89.0
+ChuckBuilds/ledmatrix-plugins,never stopped,5,5,,6.9,,False,,104.0,36.0,0.98,0.04,4.16,0.02,0.9,0.0,4.0
+CircuitVerse/CircuitVerse,never stopped,23,23,,24.6,,False,,101.0,13.0,0.98,0.0,5.43,0.01,0.4,1.0,36.0
+CircuitVerse/cv-frontend-vue,never stopped,22,22,,24.6,,False,,40.5,5.0,0.97,0.0,5.5,0.02,1.85,0.0,14.0
+CityOfNewYork/working-nyc,never stopped,8,8,,11.8,,False,,66.0,12.0,0.9,0.02,3.52,0.08,2.4,0.0,2.0
+ClayTheMisfit/rhyme-lines,never stopped,4,4,,7.9,,False,,14.5,-2.5,1.0,0.0,5.8,0.0,7.85,0.0,1.0
+CodeFox-Repo/codefox,final 30 days,1,0,3.0,3.0,,False,,,,,,,,,,
+CoderPush/pulse,never stopped,1,1,,3.0,,False,gemini-code-assist,127.0,-63.0,0.98,0.02,6.02,0.01,0.8,2.0,5.0
+ColoredCow/goonj,never stopped,12,12,,13.8,,False,,51.5,-3.5,0.89,-0.04,3.57,0.06,2.8,0.0,2.5
+Comfy-Org/desktop,never stopped,2,2,,3.9,,False,,98.0,3.0,0.84,0.23,2.15,0.16,1.95,1.0,5.0
+ComposeGears/Valkyrie,never stopped,7,7,,8.9,,False,,81.0,-3.0,0.96,0.02,5.29,0.01,5.5,1.0,4.0
+ConductorOne/baton-sdk,stopped,18,15,17.7,19.7,,False,,53.0,-4.0,0.97,0.0,5.15,0.03,0.8,0.0,14.0
+Consolonia/Consolonia,final 30 days,13,2,9.9,22.7,,False,,46.0,5.0,0.94,0.02,11.08,0.0,25.15,0.0,2.0
+CopilotKit/CopilotKit,final 30 days,6,4,6.9,7.9,,False,,252.0,-10.0,0.82,-0.11,4.88,0.17,0.65,0.0,41.0
+Crustack/NotallyX,never stopped,7,7,,10.8,,False,,29.0,10.0,0.89,0.12,2.48,0.07,4.2,0.0,4.0
+CypherD-IO/mobile-app,never stopped,16,16,,17.7,,False,,45.5,-4.0,1.0,0.0,8.43,0.0,1.25,0.0,3.0
+DOCGroup/ACE_TAO,never stopped,16,16,,18.7,,False,,18.0,-0.5,0.95,0.02,2.6,0.0,3.9,0.0,3.0
+DPDK/grout,stopped,11,8,10.8,12.8,,False,,101.0,0.5,0.97,0.0,6.78,0.02,0.6,0.0,8.0
+DSM-PICK/PiCK_CORE_SERVER,never stopped,5,5,,20.7,,False,,32.0,-5.0,1.0,0.0,8.03,0.0,2.6,0.0,4.0
+DalgoT4D/DDP_backend,never stopped,15,15,,16.8,,False,,46.0,0.0,1.0,0.0,7.72,0.0,1.3,0.0,7.0
+DalgoT4D/webapp,never stopped,4,4,,5.9,,False,,69.0,-1.0,0.58,-0.11,9.13,0.42,0.65,0.0,6.0
+Data-Simply/openretailscience,final 30 days,5,3,5.9,6.9,,False,,114.0,14.0,0.92,0.0,3.13,0.08,9.5,1.0,3.0
+Datus-ai/Datus-agent,never stopped,9,9,,10.8,,False,,268.0,1.0,0.99,0.0,8.95,0.01,0.5,0.0,9.0
+DaveMBush/SmartNgRX,never stopped,5,5,,8.9,,False,,22.0,3.0,0.91,-0.04,7.03,0.08,1.5,0.0,1.0
+DeebotUniverse/client.py,stopped,4,1,3.9,5.9,,False,,20.0,0.0,0.9,0.0,3.67,0.1,17.9,0.0,3.0
+Dembrane/echo,stopped,12,9,12.8,14.8,,False,,83.0,-11.0,0.93,-0.02,9.86,0.06,2.2,0.0,4.0
+DeterminateSystems/nix-src,never stopped,10,10,,11.8,,False,,70.5,-0.5,0.96,0.0,3.78,0.02,1.0,0.0,8.5
+DeutscheModelUnitedNations/munify-delegator,never stopped,5,5,,10.8,,False,,25.0,-1.0,0.92,-0.12,8.85,0.08,5.0,0.0,2.0
+Dev-Pross/BuildFlow,never stopped,1,1,,3.0,,False,,64.0,-16.0,0.95,0.08,6.1,0.03,2.7,1.0,3.0
+Devasy/splitwiser,never stopped,2,2,,7.9,,False,,15.5,-2.5,1.0,0.0,17.6,0.0,25.55,0.0,5.0
+Diplow/hexframe,never stopped,3,3,,4.9,,False,,19.0,-1.0,0.95,-0.07,26.78,0.05,1.7,0.0,1.0
+DiscourseGraphs/discourse-graph,never stopped,9,9,,13.8,,False,,152.0,16.0,0.61,0.05,6.16,0.0,0.7,0.0,6.0
+Do-Zu/dozu-api-service,never stopped,1,1,,3.0,,False,,120.0,12.0,0.95,0.01,6.04,0.02,2.0,0.0,5.0
+Do-Zu/dozu-ui-service,never stopped,1,1,,3.9,,False,,236.0,36.0,0.97,-0.03,6.54,0.0,6.3,0.0,5.0
+DrJLabs/codex-app-server-proxy,never stopped,1,1,,3.0,,False,,95.0,-43.0,0.81,0.26,2.86,0.04,2.4,1.0,1.0
+Duncan1106/HA-Config,never stopped,4,4,,5.9,,False,,81.5,-21.5,1.0,0.0,4.73,0.0,0.65,0.0,1.0
+ESPresense/ESPresense-companion,never stopped,18,18,,23.7,,False,copilot-pull-request-reviewer,25.0,-1.5,0.94,-0.02,4.61,0.04,4.05,1.0,1.0
+EducationalTools/src,never stopped,2,2,,3.9,,False,,37.5,13.5,0.88,-0.12,3.92,0.12,4.15,0.0,1.5
+Eibon7/roastr-ai,never stopped,2,2,,3.9,,False,,339.5,50.5,0.98,-0.01,14.62,0.02,1.5,0.0,1.0
+Emotion-Storage/mooi-aos,never stopped,1,1,,3.0,,False,,78.0,-36.0,0.99,0.02,7.77,0.01,0.0,0.0,2.0
+EmplaAI/empla,never stopped,1,1,,3.0,,False,,31.0,-3.0,1.0,0.0,9.58,0.0,23.2,0.0,2.0
+Emurgo/yoroi,final 30 days,1,0,3.0,3.0,,False,,,,,,,,,,
+EnTRoPY0120/gyre,never stopped,4,4,,6.9,,False,,26.0,-11.0,0.99,0.0,6.31,0.0,8.9,0.0,2.0
+EternalCodeTeam/EternalCore,stopped,4,2,5.9,6.9,gemini-code-assist,False,gemini-code-assist,20.5,-17.5,1.0,0.0,5.33,0.0,21.4,0.0,5.5
+F-O-T/contentta-nx,never stopped,1,1,,3.9,,False,greptile-apps,72.0,-40.0,0.93,-0.07,14.97,0.06,13.9,0.0,4.0
+Facets-cloud/facets-module-mcp,never stopped,1,1,,3.0,,False,,38.0,-8.0,1.0,0.0,4.97,0.0,5.1,0.0,5.0
+Facets-cloud/facets-modules,never stopped,7,7,,11.8,,False,,24.0,-2.0,1.0,0.0,4.42,0.0,2.0,0.0,10.0
+FalkorDB/GraphRAG-SDK,never stopped,7,7,,23.7,,False,gemini-code-assist,25.0,1.0,1.0,0.0,7.0,0.0,1.8,1.0,4.0
+FalkorDB/docs,never stopped,21,21,,23.7,,False,"copilot-pull-request-reviewer, gemini-code-assist",28.0,0.0,0.87,0.04,3.15,0.13,4.1,1.0,6.0
+FalkorDB/falkordb-browser,never stopped,8,8,,9.9,,False,copilot-pull-request-reviewer,94.5,-0.5,0.87,-0.04,5.14,0.12,1.55,1.0,7.0
+FalkorDB/falkordb-rs-next-gen,never stopped,5,5,,12.8,,False,copilot-pull-request-reviewer,60.0,14.0,0.97,-0.02,9.12,0.03,1.7,1.0,4.0
+FindMalek/dukkani,never stopped,7,7,,9.9,,False,,51.0,-1.0,0.89,-0.0,6.83,0.09,8.2,2.0,2.0
+FlatFilers/flatfile-plugins,stopped,11,7,9.9,12.8,,False,,66.0,1.0,0.94,-0.08,3.41,0.0,1.7,0.0,8.0
+Fliplet/fliplet-widget-form-builder,never stopped,2,2,,3.9,,False,,22.0,-3.0,1.0,0.0,9.79,0.0,3.35,0.0,5.5
+Flow-Launcher/Flow.Launcher,never stopped,23,23,,24.6,,False,copilot-pull-request-reviewer,53.0,-4.0,0.89,-0.02,5.32,0.0,1.2,1.0,10.0
+FluffyLabs/graypaper-reader,never stopped,6,6,,9.9,,False,,25.5,7.5,0.88,0.17,5.7,0.12,6.15,0.0,2.0
+FluffyLabs/typeberry,never stopped,11,11,,12.8,,False,,102.0,-8.0,0.9,-0.01,4.34,0.1,0.8,0.0,4.0
+Forge-Station/Frontier,stopped,2,0,3.0,3.9,,False,,,,,,,,,,
+ForgeRock/ping-javascript-sdk,never stopped,10,10,,11.8,,False,,33.5,-1.5,0.99,0.0,6.14,0.01,1.0,0.0,4.5
+FriedDinoEggs/Nexus,never stopped,1,1,,3.0,,False,,55.0,-11.0,0.96,-0.02,5.74,0.04,1.2,0.0,1.0
+FroloEH/KVsite,never stopped,3,3,,16.8,,False,,34.0,11.0,0.69,-0.08,4.0,0.31,4.8,0.0,2.0
+FrontDeskHQ/front-desk,never stopped,9,9,,11.8,,False,,81.0,-2.0,0.96,0.0,6.86,0.04,0.2,0.0,2.0
+GU-99/grow-up-fe,never stopped,1,1,,3.0,,False,,87.0,-41.0,0.91,-0.28,10.96,0.0,1.2,0.0,3.0
+GU-99/grow-up-pms,never stopped,3,3,,4.9,,False,,94.0,-23.0,0.93,-0.04,3.64,0.02,2.1,0.0,4.0
+Galaxy-KJ/Galaxy-DevKit,never stopped,8,8,,9.9,,False,,53.0,21.5,1.0,0.0,8.33,0.0,0.3,0.0,23.0
+GetStream/stream-chat-flutter,never stopped,10,10,,14.8,,False,,38.5,4.5,0.97,-0.04,3.74,0.03,1.35,0.0,5.5
+Ginger-Automation/Ginger,never stopped,25,25,,26.6,,False,,45.0,1.0,0.95,0.0,12.94,0.04,1.1,0.0,10.0
+Goob-Station/Goob-Station,stopped,10,7,9.9,11.8,,False,,729.0,52.0,0.93,0.0,5.18,0.04,0.0,0.0,97.0
+GooeyAI/GooeyAI,never stopped,14,14,,15.8,,False,,77.5,-3.5,0.97,0.0,5.6,0.03,0.9,1.0,5.0
+GrantChain/GrantFox,never stopped,1,1,,3.0,,False,,41.0,1.0,1.0,0.0,4.39,0.0,4.6,0.0,22.0
+Gravender/boardgames,never stopped,7,7,,10.8,,False,,28.0,-3.0,1.0,0.0,11.18,0.0,2.6,0.0,1.0
+GreptimeTeam/greptimedb-operator,stopped,5,2,4.9,6.9,copilot-pull-request-reviewer,False,copilot-pull-request-reviewer,28.5,-14.5,0.78,0.24,4.91,0.22,3.1,0.0,3.0
+Hack4Impact-UMD/food-for-all-dc,never stopped,12,12,,13.8,,False,copilot-pull-request-reviewer,38.0,-2.0,0.98,0.0,4.39,0.02,2.5,1.0,2.0
+Hack4Impact-UMD/kfk-gift-registry,never stopped,5,5,,6.9,,False,,48.0,0.0,0.98,0.03,9.24,0.02,0.9,0.0,9.0
+Hack4Impact-UMD/winrock-international,never stopped,2,2,,3.9,,False,,57.5,-22.5,0.96,0.01,6.2,0.04,25.6,0.0,8.5
+Hiroki-org/Audicle,never stopped,4,4,,7.9,,False,,278.0,19.0,0.8,0.3,1.91,0.19,1.4,3.0,1.0
+HolmesGPT/holmesgpt,never stopped,14,14,,15.8,,False,,315.0,-7.5,0.96,0.01,5.81,0.02,0.25,0.0,31.0
+HouseOfAngular/angular-love,never stopped,8,8,,17.7,,False,copilot-pull-request-reviewer,21.0,-5.0,0.97,0.0,3.0,0.04,7.3,0.0,4.0
+IgnisDa/ryot,never stopped,13,13,,14.8,,False,,28.0,-3.0,1.0,0.0,16.07,0.0,2.7,0.0,2.0
+Infisical/infisical,stopped,1,0,3.0,3.0,,False,,,,,,,,,,
+InjectiveLabs/injective-docs,never stopped,8,8,,9.9,,False,,30.0,-4.0,0.97,0.0,3.08,0.03,4.85,1.0,6.5
+InjectiveLabs/injective-lists,never stopped,22,22,,29.6,,False,,45.5,1.5,0.98,-0.01,1.72,0.02,2.9,0.0,8.5
+Irys-xyz/irys,never stopped,6,6,,7.9,,False,,82.5,1.5,1.0,0.0,16.11,0.0,0.6,0.0,4.0
+JECT-Study/JECT-Official-WebSite-Server,never stopped,11,11,,12.8,,False,,39.0,4.0,0.97,0.01,6.23,0.02,1.2,0.0,3.0
+JosephG11/manza-search,never stopped,4,4,,5.9,,False,,29.0,-1.5,1.0,0.0,8.05,0.0,1.95,0.0,1.0
+KU-rum/KU-ROOM-Web,never stopped,1,1,,3.0,,False,,24.0,-2.0,1.0,0.0,4.33,0.0,0.2,0.0,2.0
+KYVENetwork/chain,never stopped,2,2,,9.9,,False,,31.0,17.0,1.0,0.0,4.52,0.0,2.65,0.0,17.5
+Kajabi/pine,never stopped,4,4,,5.9,,False,,67.0,0.5,0.63,-0.06,4.45,0.0,2.0,0.0,2.0
+KiiChain/kiichain,never stopped,11,11,,12.8,,False,,40.0,2.0,0.97,0.0,4.76,0.03,1.8,1.0,6.0
+LO-CO-CO/LOCOCO-SERVER,never stopped,4,4,,5.9,,False,,89.5,-51.0,0.98,-0.0,7.04,0.0,2.75,0.0,3.0
+Laisky/one-api,never stopped,3,3,,13.8,,False,copilot-pull-request-reviewer,19.0,-17.0,0.94,0.0,6.74,0.0,14.3,1.0,4.0
+Lamatic/Lamatic-Docs,stopped,11,0,3.0,17.7,,True,,,,,,,,,,
+LedFx/LedFx,never stopped,30,30,,31.5,,False,,46.0,-2.0,0.98,0.0,5.53,0.02,2.15,0.0,7.0
+LifeAsGame/lifeasgame-backend,never stopped,1,1,,11.8,,False,,32.0,24.0,1.0,0.0,2.84,0.0,0.6,0.0,1.0
+Lightprotocol/light-protocol,never stopped,4,4,,8.9,,False,,168.5,-9.5,0.73,-0.02,15.53,0.27,0.4,0.0,7.0
+LumeWeb/web,final 30 days,2,0,3.0,3.9,,False,,,,,,,,,,
+Lumiwealth/lumibot,never stopped,7,7,,8.9,,False,,71.0,-7.0,1.0,0.0,5.7,0.0,1.0,0.0,6.0
+Lundalogik/lime-elements,never stopped,16,16,,17.7,,False,,57.0,-2.0,0.9,0.01,6.74,0.09,1.0,1.0,11.5
+MANTRA-Chain/mantra-dex,never stopped,5,5,,6.9,,False,,35.0,-7.0,0.94,0.04,1.57,0.06,4.1,0.0,1.0
+MIERUNE/plateau-gis-converter,final 30 days,9,8,10.8,10.8,,False,,27.0,-2.0,1.0,0.0,7.56,0.0,2.3,0.0,4.0
+MIERUNE/svelte-maplibre-gl,stopped,1,0,3.9,3.9,copilot-pull-request-reviewer,False,,,,,,,,,,
+MODSetter/SurfSense,stopped,9,2,4.9,16.8,,True,,94.5,-7.5,1.0,0.01,4.78,0.0,0.4,0.5,15.0
+MS2Community/Maple2,never stopped,13,13,,16.8,,False,,54.0,-2.0,0.98,0.0,5.7,0.0,2.3,1.0,5.0
+MaplePrivacyLabs/Maple,stopped,16,13,15.8,17.7,,False,,72.0,-2.0,0.99,0.0,4.24,0.01,1.1,1.0,2.0
+MapsPeople/web-ui,never stopped,13,13,,14.8,,False,,35.0,-3.0,0.97,0.0,4.24,0.03,2.1,0.0,4.0
+Mdwiki-TD/Translation-Dashboard,never stopped,2,2,,4.9,,False,gemini-code-assist,15.5,-5.5,0.84,-0.28,6.7,0.16,25.8,0.0,1.0
+Mdwiki-TD/mdwiki-python-files,never stopped,10,10,,30.6,,False,,33.5,3.0,0.9,0.0,7.26,0.1,4.95,0.5,1.0
+Mdwiki-TD/tdc,never stopped,1,1,,3.9,,False,gemini-code-assist,26.0,-14.0,0.85,0.2,7.27,0.15,11.0,0.0,1.0
+MervinPraison/PraisonAI,never stopped,6,6,,16.8,,False,"copilot-pull-request-reviewer, greptile-apps",179.5,18.0,0.98,0.0,5.73,0.01,0.4,3.0,19.0
+MetaState-Prototype-Project/prototype,never stopped,13,13,,16.8,,False,,75.0,-8.0,0.81,0.02,7.68,0.16,1.2,0.0,6.0
+MoonModules/MoonLight,never stopped,2,2,,3.9,,False,copilot-pull-request-reviewer,59.0,3.0,0.92,-0.04,33.54,0.08,0.2,0.0,3.0
+MostroP2P/mobile,never stopped,13,13,,14.8,,False,,61.0,3.0,1.0,0.0,6.4,0.0,1.0,0.0,7.0
+MostroP2P/mostro,never stopped,18,18,,21.7,,False,,25.5,3.5,1.0,0.0,6.78,0.0,1.7,0.0,5.0
+MultiboxLabs/flow-browser,never stopped,1,1,,3.0,,False,,57.0,11.0,0.98,-0.03,8.41,0.02,3.5,1.0,5.0
+MyFriendBen/benefits-api,never stopped,8,8,,9.9,,False,,136.0,1.0,0.94,-0.02,5.9,0.06,0.1,0.0,10.0
+MyFriendBen/benefits-calculator,never stopped,9,9,,10.8,,False,,48.0,-1.0,0.89,0.02,4.48,0.07,0.2,0.0,6.0
+Nordlys-Labs/nordlys,never stopped,5,5,,6.9,,False,,153.0,-17.0,0.58,-0.06,6.07,0.4,1.3,0.0,2.0
+Noveum/noveum-trace,never stopped,12,12,,13.8,,False,greptile-apps,19.0,-2.0,1.0,0.0,11.28,0.0,4.85,0.0,3.0
+OHF-Voice/intents,final 30 days,3,1,3.9,4.9,,False,,139.0,-3.0,0.94,0.1,2.35,0.04,0.6,0.0,35.0
+OKAMca/stack,final 30 days,22,15,17.7,23.7,,False,,19.0,-1.0,1.0,0.0,5.83,0.0,6.0,0.0,3.0
+OWASP/Nettacker,never stopped,12,12,,13.8,,False,copilot-pull-request-reviewer,65.0,8.0,1.0,0.0,6.02,0.0,0.8,1.0,22.0
+OasisDEX/summer-earn-protocol,never stopped,11,11,,12.8,,False,,57.0,5.0,0.96,0.0,4.82,0.03,1.9,0.0,3.0
+OasisDEX/summerfi-monorepo,never stopped,20,20,,21.7,,False,copilot-pull-request-reviewer,113.0,-3.0,0.96,-0.0,6.26,0.04,1.25,1.0,6.0
+OliveTin/OliveTin,never stopped,12,12,,18.7,,False,,16.5,-4.5,1.0,0.0,5.56,0.0,5.25,0.0,2.0
+OlympusDAO/olympus-v3,never stopped,2,2,,3.9,,False,,20.5,1.5,0.86,0.06,3.84,0.15,2.7,0.0,2.5
+OneKeyHQ/cross-inpage-provider,stopped,13,10,12.8,14.8,,False,,45.0,-4.0,0.86,-0.01,7.34,0.1,5.0,0.0,6.0
+OneKeyHQ/firmware-pro,stopped,12,8,12.8,15.8,,False,,47.5,-9.5,0.99,0.0,6.97,0.01,1.35,0.0,5.5
+OneKeyHQ/hardware-js-sdk,stopped,14,11,13.8,15.8,,False,,46.0,3.0,0.95,0.0,8.65,0.04,3.2,0.0,4.0
+OpenAtomFoundation/pikiwidb,never stopped,14,14,,10.8,,False,,32.0,-7.0,0.94,0.0,7.56,0.06,9.1,0.0,9.0
+OpenCCU/OpenCCU,never stopped,10,10,,11.8,,False,,88.0,-7.0,0.97,0.0,4.3,0.0,1.8,1.0,4.5
+OpenKnight-Foundation/KnightVerse,stopped,5,2,12.8,14.8,,False,,16.5,16.5,1.0,,8.3,0.0,0.0,0.0,15.5
+OpenMS/OpenMS,never stopped,16,16,,17.7,,False,,128.0,7.0,0.97,0.01,6.34,0.01,0.15,1.0,17.5
+OpenMarch/OpenMarch,never stopped,11,11,,12.8,,False,,41.0,-7.0,0.99,0.0,5.52,0.0,1.9,0.0,6.0
+OpenSecretCloud/opensecret,stopped,17,13,15.8,18.7,,False,,23.0,1.0,1.0,0.0,5.74,0.0,1.2,1.0,1.0
+OpenVoiceOS/ovos-core,never stopped,8,8,,22.7,,False,,22.5,1.5,0.87,0.06,3.4,0.13,4.7,0.0,1.0
+OpenVoiceOS/ovos-installer,never stopped,17,17,,22.7,,False,,24.0,0.0,0.87,-0.02,3.35,0.1,3.1,0.0,3.0
+OpenZeppelin/contracts-wizard,never stopped,10,10,,11.8,,False,,18.0,0.5,0.81,0.06,4.16,0.18,1.75,0.0,7.0
+OrionFinanceAI/protocol,never stopped,8,8,,11.8,,False,,20.0,-6.0,0.94,0.01,5.49,0.04,2.75,1.0,2.0
+OsmosysSoftware/osmo-x,never stopped,23,23,,29.6,,False,,30.0,-1.0,0.98,0.0,7.4,0.02,2.0,0.0,3.0
+Oxen-AI/Oxen,never stopped,17,17,,18.7,,False,,75.0,1.0,1.0,0.0,5.91,0.0,0.8,0.0,8.0
+PATCH-UPGRADE/viper,never stopped,8,8,,9.9,,False,,56.5,3.0,0.94,0.01,8.55,0.06,1.75,0.0,4.5
+PHAREHUB/PHARE,never stopped,32,32,,35.5,,False,,22.5,0.0,0.92,0.0,8.41,0.05,2.7,0.0,3.0
+PKUHPC/CraneSched,never stopped,15,15,,16.8,,False,copilot-pull-request-reviewer,57.0,-1.0,0.98,0.0,8.69,0.0,0.3,1.0,8.0
+PKUHPC/CraneSched-FrontEnd,never stopped,15,15,,16.8,,False,copilot-pull-request-reviewer,33.0,-2.0,0.97,0.03,6.86,0.03,2.3,1.0,8.0
+PSMRI/Common-API,never stopped,1,1,,3.0,,False,,16.0,0.0,0.81,-0.13,6.0,0.12,18.8,0.0,4.0
+PSMRI/FLW-Mobile-App,never stopped,1,1,,3.0,,False,,18.0,-10.0,0.61,-0.79,6.82,0.39,58.3,0.0,6.0
+PSMRI/ubi-beneficiary-backend,never stopped,2,2,,10.8,,False,,16.5,-1.5,1.0,0.0,10.91,0.0,13.95,0.0,5.5
+PSMRI/ubi-beneficiary-pwa-ui,never stopped,1,1,,3.0,,False,,69.0,-7.0,0.99,-0.03,7.81,0.0,0.9,0.0,4.0
+PSMRI/ubi-provider-ui,never stopped,7,7,,13.8,,False,,37.0,-11.0,0.98,0.0,7.03,0.02,3.7,0.0,3.0
+PSMRI/ubi-strapi-provider-mw,never stopped,1,1,,3.0,,False,,33.0,-5.0,1.0,0.0,5.76,0.0,4.9,0.0,6.0
+PaladinCloud/CE,never stopped,5,5,,6.9,,False,,23.0,-5.0,0.95,-0.06,4.8,0.05,3.4,0.0,4.0
+PaladinCloud/ce-extensions,never stopped,1,1,,3.0,,False,,59.0,-41.0,0.92,-0.03,13.37,0.05,5.9,0.0,4.0
+PalisadoesFoundation/talawa-admin,never stopped,9,9,,17.7,,False,,20.0,7.0,0.93,-0.01,8.85,0.07,0.6,0.0,11.0
+PalisadoesFoundation/talawa-api,never stopped,2,2,,14.8,,False,,25.5,7.5,0.92,-0.06,11.15,0.08,4.75,0.0,12.5
+Parsely/wp-parsely,never stopped,22,22,,29.6,,False,,28.0,0.5,0.91,-0.06,4.28,0.0,3.85,0.0,3.0
+PatrickJS/awesome-angular,never stopped,12,12,,13.8,,False,,198.5,4.0,0.96,0.0,1.62,0.01,0.75,0.0,9.0
+Permify/permify,never stopped,22,22,,23.7,,False,,40.0,-1.0,0.98,0.0,2.9,0.0,4.45,0.0,8.0
+Pinback-Team/pinback-client,never stopped,4,4,,5.9,,False,,44.5,-24.5,0.95,0.06,5.44,0.03,5.2,0.0,3.0
+Pinelab-studio/pinelab-vendure-plugins,never stopped,26,26,,29.6,,False,,22.5,2.5,0.96,0.0,5.87,0.0,2.25,0.0,4.0
+PipedreamHQ/pipedream,never stopped,25,25,,26.6,,False,,353.0,-5.0,0.98,0.0,7.22,0.02,0.1,0.0,40.0
+Plant-for-the-Planet-org/planet-webapp,never stopped,29,29,,30.6,,False,,46.0,0.0,0.78,-0.04,5.52,0.21,1.2,0.0,4.0
+PolkaGate/extension,never stopped,20,20,,31.5,,False,,55.0,-4.0,0.95,-0.01,6.72,0.04,0.6,0.0,2.0
+PotLock/curatedotfun,never stopped,1,1,,3.0,,False,,41.0,-23.0,1.0,0.0,8.27,0.0,0.4,0.0,4.0
+Project-Dumont/Dumont-Station,never stopped,1,1,,3.0,,False,,159.0,-27.0,0.92,-0.08,4.15,0.01,0.6,0.0,24.0
+Project-MONAI/MONAI,never stopped,12,12,,13.8,,False,,76.5,8.5,1.0,0.0,5.94,0.0,0.7,1.0,32.0
+ProjectTech4DevAI/kaapi-backend,never stopped,12,12,,13.8,,False,,69.5,-1.5,0.96,-0.03,11.93,0.04,0.55,0.0,8.0
+PundiAI/fx-core,never stopped,16,16,,12.8,,False,,125.0,-5.0,0.94,0.0,4.53,0.04,1.65,0.0,2.0
+QATCH-Technologies/nanovisQ,final 30 days,10,9,11.8,11.8,,False,,44.0,1.0,0.86,0.0,8.51,0.02,2.1,0.0,2.0
+QWED-AI/qwed-verification,never stopped,5,5,,6.9,,False,greptile-apps,66.0,-5.0,1.0,0.0,5.73,0.0,0.9,1.0,3.0
+QueueLab/QCX,never stopped,11,11,,12.8,,False,,64.0,6.0,0.94,0.0,7.98,0.06,2.3,0.0,3.0
+ReDI-School/connect,stopped,6,3,7.9,10.8,,False,,18.0,0.0,1.0,0.0,4.22,0.0,6.2,0.0,6.0
+RealDevSquad/discord-service,never stopped,1,1,,3.0,,False,,25.0,-5.0,0.96,0.07,11.67,0.04,2.1,0.0,4.0
+RealDevSquad/todo-backend,never stopped,3,3,,4.9,,False,,35.0,29.0,0.97,-0.03,8.31,0.03,0.1,0.0,7.0
+RedHatQE/openshift-python-wrapper,never stopped,23,23,,24.6,,False,,32.0,-2.0,0.96,0.0,5.24,0.04,1.4,0.0,12.0
+RelativeSure/autocopr,stopped,5,2,4.9,6.9,,False,,36.5,4.5,0.94,0.01,3.3,0.06,1.7,0.0,2.0
+RelativeSure/personal-starlight-site,final 30 days,4,2,4.9,5.9,,False,,202.5,-36.5,0.94,-0.02,1.74,0.06,0.6,1.0,2.0
+RequestNetwork/easy-invoice,never stopped,7,7,,8.9,,False,greptile-apps,22.0,-3.0,1.0,0.0,7.73,0.0,1.1,1.0,5.0
+RequestNetwork/requestNetwork,stopped,8,7,20.7,20.7,,False,,26.0,-1.0,0.96,-0.03,9.43,0.03,1.7,0.0,6.0
+RequestNetwork/web-components,final 30 days,4,3,5.9,5.9,,False,,39.0,1.0,0.9,0.11,9.75,0.1,1.7,0.0,4.0
+RichieCahill/dotfiles,never stopped,7,7,,8.9,,False,,45.0,1.0,0.69,0.09,3.51,0.31,1.1,0.0,1.0
+RobinTail/express-zod-api,never stopped,13,13,,14.8,,False,,44.0,3.0,0.86,0.04,3.81,0.11,2.8,0.0,1.0
+RocketChat/Rocket.Chat.Electron,never stopped,6,6,,7.9,,False,,34.0,-5.0,0.98,0.0,5.24,0.02,3.5,0.5,9.5
+RocketChat/homeserver,never stopped,3,3,,5.9,,False,,42.0,-18.0,0.98,-0.04,4.72,0.02,4.1,1.0,6.0
+RoundingWell/app-frontend,never stopped,23,23,,24.6,,False,copilot-pull-request-reviewer,46.0,1.0,1.0,0.0,3.18,0.0,2.0,1.0,2.0
+Rxup/space-station-14,never stopped,7,7,,18.7,,False,,31.0,19.0,0.9,0.11,6.43,0.1,0.9,0.0,4.0
+SageSeekerSociety/cheese-backend-nt,never stopped,3,3,,4.9,,False,,55.0,-26.0,0.92,-0.04,6.2,0.08,13.6,0.0,5.0
+Sahibkei/zedxe,never stopped,1,1,,3.0,,False,,152.0,-78.0,0.99,-0.03,6.21,0.01,0.4,0.0,1.0
+SaiDotFun/nibiru,stopped,22,19,21.7,23.7,gemini-code-assist,False,gemini-code-assist,55.0,-5.0,0.95,0.0,5.68,0.05,1.2,0.0,10.0
+SammyOina/cocos-ai,never stopped,2,2,,9.9,,False,,33.5,8.5,1.0,0.0,8.65,0.0,0.0,0.0,1.0
+Sanchitbajaj02/palettegram,never stopped,1,1,,3.0,,False,,27.0,-5.0,0.96,-0.09,7.46,0.0,0.2,0.0,9.0
+School-of-Company/Expo-Android,never stopped,3,3,,4.9,,False,,84.0,-20.0,0.93,0.07,7.46,0.01,2.4,0.0,2.0
+ScoopInstaller/Versions,never stopped,10,10,,11.8,,False,,43.0,-1.5,0.98,0.0,3.18,0.01,2.2,1.0,23.0
+SeeATheater/CC_Backend,never stopped,2,2,,4.9,,False,,21.0,-11.0,1.0,0.0,6.7,0.0,23.15,0.0,3.0
+SemanticMediaWiki/SemanticMediaWiki,never stopped,22,22,,25.6,,False,,61.0,0.0,0.94,0.0,2.81,0.02,0.6,0.0,10.0
+Sewer56/dxt-lossless-transform,never stopped,1,1,,6.9,,False,,15.0,-15.0,0.73,,3.18,0.27,89.0,0.0,1.0
+Simple-Station/Einstein-Engines,final 30 days,5,3,5.9,6.9,,False,,288.0,-186.0,0.83,-0.08,5.23,0.01,1.9,1.0,45.0
+Southclaws/storyden,never stopped,25,25,,26.6,,False,copilot-pull-request-reviewer,36.0,3.0,0.94,-0.02,8.58,0.06,1.9,1.0,2.0
+SpaceStationUA/Goob-Station,never stopped,13,13,,14.8,,False,,163.0,2.0,0.86,-0.01,9.68,0.14,0.3,0.0,15.0
+SpareCores/sc-www,never stopped,12,12,,27.6,,False,,36.5,1.0,0.94,0.01,9.57,0.04,1.7,0.0,3.0
+SpecterOps/bloodhound-docs,never stopped,13,13,,14.8,,False,,62.0,4.0,0.9,0.0,3.87,0.1,0.3,0.0,9.0
+Stadt-Geschichte-Basel/forschung.stadtgeschichtebasel.ch,never stopped,5,5,,7.9,,False,,24.0,-13.0,0.9,-0.06,4.96,0.1,6.7,0.0,3.0
+Stadt-Geschichte-Basel/stadtgeschichtebasel.ch,never stopped,3,3,,4.9,,False,,32.0,2.0,0.91,0.0,6.18,0.05,1.0,0.0,3.0
+Stair-Crusher-Club/scc-app,never stopped,9,9,,12.8,,False,,49.0,3.0,0.93,0.0,5.91,0.04,2.8,0.0,2.0
+StarNumber12046/starnumber12046.github.io,never stopped,3,3,,4.9,,False,,79.0,0.0,0.89,-0.06,1.52,0.09,6.8,0.0,1.0
+Stellar-Rent/stellar-rent,never stopped,2,2,,6.9,,False,,43.0,-26.0,1.0,0.0,9.41,0.0,26.45,0.0,26.0
+Student-Center/3days-oas,never stopped,1,1,,4.9,,False,,12.0,-6.0,1.0,0.0,3.75,0.0,12.1,0.0,1.0
+Super-Protocol/docs,never stopped,6,6,,7.9,,False,,26.0,3.0,1.0,0.0,3.01,0.0,8.2,0.0,2.5
+SuperteamDAO/earn,never stopped,16,16,,17.7,,False,,54.0,-2.5,0.94,-0.02,6.48,0.04,1.65,0.0,7.5
+Sylius/Sylius,stopped,7,4,6.9,8.9,,False,,73.0,1.0,0.87,0.03,4.36,0.1,0.65,0.0,10.5
+Synesthesias/PLATEAU-SDK-for-Unity,never stopped,6,6,,7.9,,False,,23.0,1.0,0.91,0.0,15.38,0.08,2.3,1.0,6.0
+TEAM-HOUME/HOUME-CLIENT,never stopped,11,11,,12.8,,False,,45.0,-1.0,0.95,0.03,14.84,0.05,1.4,0.0,5.0
+TEAM-HOUME/HOUME-SERVER,never stopped,13,13,,14.8,,False,,46.0,-1.0,0.96,0.0,7.02,0.0,2.9,0.0,3.0
+TEAM-ROMROM/RomRom-BE,never stopped,11,11,,14.8,,False,,54.0,-4.0,0.95,0.03,4.03,0.0,1.8,0.0,4.0
+TanStack/query,never stopped,11,11,,12.8,,False,,280.0,6.0,0.97,0.0,2.22,0.01,0.2,1.0,71.0
+TanStack/router,never stopped,10,10,,11.8,,False,,409.0,2.0,0.96,0.0,3.88,0.03,0.15,1.0,122.5
+Tave-Makers/SURF-FE,never stopped,8,8,,9.9,,False,,110.0,-8.0,0.98,-0.0,9.48,0.02,0.4,0.0,5.0
+Team-SSEUDAM/Sseudam-Server,never stopped,3,3,,4.9,,False,,70.0,-14.0,0.98,-0.01,5.93,0.01,1.9,0.0,1.0
+Team-TicketMate/ticketmate-client,never stopped,4,4,,5.9,,False,,21.0,-1.0,0.95,0.0,11.48,0.0,5.4,0.0,3.0
+Team-TicketMate/ticketmate-server,never stopped,4,4,,5.9,,False,,58.0,-6.0,0.86,-0.02,2.01,0.11,6.1,0.0,3.0
+Team-Wable/WABLE-iOS,final 30 days,3,2,4.9,4.9,copilot-pull-request-reviewer,False,copilot-pull-request-reviewer,44.5,3.5,1.0,0.0,5.28,0.0,11.1,0.0,2.0
+Team-inglo/Giggle-Web,never stopped,1,1,,3.0,,False,,20.0,-12.0,1.0,0.0,4.9,0.0,17.2,0.0,2.0
+Team-return/JOBIS-ANDROID-V2,final 30 days,2,1,18.7,18.7,,False,,13.0,7.0,1.0,0.0,10.92,0.0,8.8,0.0,1.0
+Teamie71/folioo-ai,never stopped,3,3,,5.9,,False,,55.0,29.0,1.0,0.0,3.48,0.0,1.7,1.0,2.0
+Techeer-Hogwarts/frontend,never stopped,2,2,,3.9,,False,,20.0,-4.0,1.0,0.0,7.7,0.0,4.25,0.0,5.5
+Teton-ai/smith,never stopped,12,12,,13.8,,False,,97.0,11.0,0.97,-0.02,3.08,0.0,1.4,0.0,5.0
+Texarkanine/devblog,never stopped,8,8,,9.9,,False,,28.0,1.5,0.94,0.0,4.42,0.06,0.35,0.0,1.0
+TheOrcDev/8bitcn-ui,never stopped,14,14,,15.8,,False,,75.5,3.5,0.87,0.06,2.02,0.03,1.9,0.0,7.5
+Thomas-Martins/psl-app,never stopped,1,1,,3.0,,False,,34.0,4.0,0.97,0.07,6.91,0.03,5.0,0.0,1.0
+TiendaNube/nimbus-design-system,never stopped,11,11,,16.8,,False,,33.0,0.0,1.0,0.0,15.7,0.0,1.0,0.0,5.0
+TiendaNube/nube-sdk,never stopped,14,14,,15.8,,False,,40.0,0.0,0.98,0.0,2.4,0.0,2.25,0.0,4.5
+TimKleindick/general_manager,never stopped,14,14,,15.8,,False,,31.5,1.0,0.97,-0.01,9.48,0.03,2.0,0.0,1.0
+TobiasLaross/IntelliNest,never stopped,8,8,,34.5,,False,,29.0,2.0,1.0,0.0,3.36,0.0,12.05,0.0,1.0
+TogetherCrew/airflow-dags,never stopped,6,6,,8.9,,False,,64.5,-10.0,0.94,-0.02,5.42,0.04,4.75,0.0,3.0
+TogetherCrew/hivemind-bot,never stopped,8,8,,15.8,,False,,22.0,0.5,0.92,-0.04,3.37,0.07,6.6,0.0,1.0
+TrainLCD/MobileApp,never stopped,18,18,,19.7,,False,,163.0,9.0,0.97,0.01,4.07,0.01,1.0,0.0,1.0
+TraitForge/traitforge-client,never stopped,6,6,,5.9,,False,,77.0,-1.0,0.97,-0.03,4.45,0.03,5.4,0.0,4.0
+TrogonStack/trogonai,never stopped,5,5,,6.9,,False,copilot-pull-request-reviewer,233.0,-32.0,0.92,-0.03,5.27,0.08,0.5,1.0,2.0
+TryGhost/ActivityPub,never stopped,16,16,,17.7,,False,,69.5,-7.0,0.94,0.0,3.8,0.05,1.4,0.0,7.0
+TryGhost/Ghost,never stopped,18,18,,19.7,,False,,900.0,68.5,0.97,0.0,3.6,0.02,0.1,1.0,64.0
+TyRoXx/NonlocalityOS,final 30 days,11,9,11.8,14.8,,False,copilot-pull-request-reviewer,21.0,-5.0,0.74,0.0,8.0,0.26,2.9,1.0,2.0
+UbiquitousLearning/mllm,never stopped,6,6,,7.9,,False,,29.0,-1.0,0.98,0.01,9.59,0.0,5.1,0.0,11.0
+Ultimate-Multisite/ultimate-multisite,never stopped,8,8,,11.8,,False,,135.5,-13.0,0.92,0.08,6.65,0.08,0.75,0.0,4.5
+Undertone0809/promptulate,never stopped,3,3,,4.9,,False,,25.0,0.0,0.96,-0.06,5.76,0.04,1.0,0.0,5.0
+Urigo/accounter-fullstack,stopped,4,1,3.9,5.9,gemini-code-assist,False,gemini-code-assist,97.0,-29.0,1.0,0.0,4.43,0.0,4.3,1.0,2.0
+Usehybrid/charizard,never stopped,9,9,,11.8,,False,,21.0,-1.0,1.0,0.0,2.9,0.0,8.0,0.0,3.0
+VilnaCRM-Org/user-service,never stopped,1,1,,3.0,,False,,20.0,0.0,1.0,0.0,31.3,0.0,0.0,0.0,2.0
+VilnaCRM-Org/website,final 30 days,5,2,9.9,17.7,,False,,15.5,-1.5,0.97,0.04,30.76,0.03,8.95,0.0,4.0
+Viren070/AIOStreams,never stopped,16,16,,19.7,,False,,80.0,5.5,0.82,0.0,4.3,0.18,0.65,1.0,26.5
+WJQSERVER-STUDIO/ghproxy,never stopped,4,4,,5.9,,False,,27.5,-0.5,1.0,0.0,5.12,0.0,1.95,1.0,2.0
+WMD-group/SMACT,never stopped,1,1,,21.7,,False,,20.0,16.0,0.9,-0.11,3.17,0.1,4.1,1.0,2.0
+WWhiteDreamProject/wwdpublic,never stopped,22,22,,23.7,,False,,100.0,-17.0,0.93,0.01,5.99,0.06,0.35,0.0,15.0
+WeatherXM/wxm-ios,never stopped,10,10,,11.8,,False,,23.5,-3.0,0.92,-0.0,5.41,0.06,4.1,0.0,1.0
+WebFirstLanguage/wfl,never stopped,10,10,,12.8,,False,copilot-pull-request-reviewer,111.5,8.0,0.97,0.0,4.11,0.02,0.15,1.0,1.0
+XCSoar/XCSoar,never stopped,12,12,,13.8,,False,,147.0,14.0,0.97,-0.0,8.57,0.02,0.25,0.0,14.0
+XRPLF/xrpl-py,never stopped,22,22,,23.7,,False,,15.0,0.0,1.0,0.0,6.26,0.0,2.75,0.0,7.5
+XRPLF/xrpl.js,never stopped,22,22,,23.7,,False,,22.0,1.0,1.0,0.0,5.74,0.0,1.6,1.0,9.0
+Y-edu/Y-edu-backend,never stopped,2,2,,4.9,,False,,22.5,-15.5,0.98,0.05,2.67,0.02,47.3,0.0,2.0
+Y-edu/Y-edu-front,never stopped,3,3,,4.9,,False,,94.0,6.0,0.99,0.01,3.48,0.0,0.2,0.0,4.0
+YAPP-Github/26th-Web-Team-2-BE,never stopped,1,1,,3.0,,False,,77.0,25.0,0.99,0.04,7.29,0.01,16.0,1.0,2.0
+YAPP-Github/Reed-Android,never stopped,4,4,,5.9,,False,,48.0,-3.0,0.98,-0.02,8.24,0.02,10.05,0.0,3.0
+YOGIITSU-App/YOGIITSU_back,never stopped,6,6,,7.9,,False,,33.0,-3.0,0.97,0.0,4.8,0.02,2.25,0.0,3.0
+Young-Flow/server,never stopped,1,1,,3.9,,False,,36.0,-30.0,0.94,0.06,4.44,0.0,32.2,0.0,2.0
+ZSWatch/ZSWatch,never stopped,4,4,,5.9,,False,,26.5,-4.0,0.98,0.0,6.61,0.0,1.45,1.0,2.0
+abhi-kr-2100/CatLauncher,never stopped,6,6,,10.8,,False,greptile-apps,91.0,-30.5,0.95,0.0,6.22,0.03,2.25,1.5,1.5
+abhi-kr-2100/Lingetic,never stopped,2,2,,3.9,,False,,224.5,38.5,0.9,-0.06,6.14,0.11,0.3,2.0,2.0
+ably/ably-chat-swift,never stopped,10,10,,11.8,,False,,35.0,-1.5,0.97,0.0,5.43,0.02,3.1,0.0,4.0
+ably/ably-cli,stopped,10,1,3.9,11.8,copilot-pull-request-reviewer,False,,41.0,15.0,0.95,0.04,3.49,0.05,2.1,1.0,7.0
+ably/ably-pubsub-java,never stopped,14,14,,17.7,,False,copilot-pull-request-reviewer,16.0,1.5,1.0,0.0,8.24,0.0,2.4,0.0,3.0
+ably/ably-pubsub-js,never stopped,22,22,,23.7,,False,,23.5,0.5,0.96,0.0,3.72,0.04,5.2,0.0,6.5
+acts-project/acts,final 30 days,5,3,5.9,6.9,,False,,164.0,-2.0,0.95,-0.07,4.41,0.04,0.1,1.0,21.0
+actualbudget/actual,never stopped,22,22,,23.7,,False,,334.0,-5.5,0.87,-0.01,5.61,0.0,0.45,1.0,77.5
+adamsarok/perfume-tracker,final 30 days,2,1,9.9,9.9,,False,,13.0,-5.0,1.0,0.0,12.46,0.0,2.0,0.0,1.0
+agentfront/frontmcp,never stopped,8,8,,9.9,,False,,55.5,-16.5,0.98,0.02,19.46,0.0,9.4,1.0,2.0
+agentuity/cli,never stopped,1,1,,3.0,,False,,76.0,-44.0,1.0,0.0,3.41,0.0,0.8,0.0,7.0
+agentuity/sdk,never stopped,3,3,,4.9,,False,,625.0,-113.0,0.98,0.01,4.82,0.02,0.1,0.0,8.0
+agentuity/sdk-js,never stopped,2,2,,3.9,,False,,24.0,-3.0,0.96,-0.02,5.93,0.04,9.25,0.0,5.5
+ai-shifu/ai-shifu,never stopped,15,15,,16.8,,False,gemini-code-assist,288.0,-5.0,0.9,-0.01,4.79,0.09,0.1,2.0,7.0
+aicers/review-database,stopped,3,0,3.0,4.9,,False,,,,,,,,,,
+aipictors/aipictors,never stopped,6,6,,7.9,,False,,75.5,5.5,0.85,0.03,2.51,0.03,2.7,0.0,7.0
+aipotheosis-labs/aci,never stopped,5,5,,6.9,,False,,248.0,-51.0,0.99,-0.01,3.11,0.01,0.2,1.0,20.0
+air-hand/dotfiles,never stopped,19,19,,25.6,,False,,17.0,0.0,0.86,0.02,1.86,0.14,6.7,0.0,1.0
+airbytehq/PyAirbyte,final 30 days,25,23,25.6,26.6,,False,copilot-pull-request-reviewer,38.0,0.0,1.0,0.0,6.8,0.0,2.7,1.0,5.0
+airqo-platform/AirQo-api,never stopped,25,25,,26.6,,False,copilot-pull-request-reviewer,254.0,4.0,0.93,0.01,4.64,0.06,0.6,1.0,6.0
+airqo-platform/AirQo-frontend,never stopped,25,25,,26.6,,False,copilot-pull-request-reviewer,108.0,6.0,0.97,0.01,8.2,0.03,0.7,0.0,9.0
+akash-network/chain-sdk,never stopped,11,11,,12.8,,False,,61.0,-4.0,0.94,0.01,4.32,0.03,1.1,0.0,7.0
+akiojin/gwt,never stopped,9,9,,13.8,,False,,137.0,-37.0,0.64,0.1,3.78,0.34,1.7,0.0,1.0
+akitorahayashi/mev,never stopped,6,6,,7.9,,False,,93.0,10.0,0.92,-0.06,5.02,0.08,1.9,1.0,1.0
+alauda/aml-docs,stopped,11,7,9.9,12.8,,False,,28.0,8.0,1.0,0.0,4.07,0.0,1.0,0.0,7.0
+alauda/knowledge,never stopped,7,7,,8.9,,False,,41.0,-6.0,0.96,0.0,8.02,0.03,2.7,1.0,18.0
+aldinokemal/go-whatsapp-web-multidevice,never stopped,14,14,,28.6,,False,"gemini-code-assist, greptile-apps",31.5,-3.0,1.0,0.0,6.14,0.0,1.75,1.0,16.5
+alkem-io/client-web,never stopped,22,22,,23.7,,False,copilot-pull-request-reviewer,140.5,-3.0,0.94,0.02,5.98,0.05,0.8,1.0,10.0
+alkem-io/test-suites,never stopped,16,16,,21.7,,False,,29.5,0.5,0.9,0.01,7.39,0.07,1.2,0.0,4.5
+alleslabs/celatone-frontend,never stopped,13,13,,14.8,,False,,44.0,-9.0,0.96,0.0,4.93,0.04,2.1,0.0,4.0
+alphaonelabs/website,never stopped,10,10,,11.8,,False,"copilot-pull-request-reviewer, gemini-code-assist",30.0,-5.0,0.99,0.0,14.76,0.0,1.25,2.0,12.0
+alzin/Mac-Hadis,never stopped,11,11,,12.8,,False,,36.0,-4.0,0.97,0.0,1.97,0.0,2.3,0.0,2.0
+analytica-ensino/analytica-frontend-lib,final 30 days,13,12,14.8,14.8,,False,,109.5,-5.5,0.98,0.0,5.72,0.02,0.6,0.0,5.0
+andrewgari/starbunk-js,stopped,7,2,4.9,8.9,gemini-code-assist,False,,57.5,-15.5,0.87,0.04,15.82,0.13,7.4,1.0,1.0
+android-sms-gateway/docs-web,never stopped,13,13,,19.7,,False,,21.0,-1.0,0.94,0.0,5.59,0.04,5.0,0.0,1.0
+ant-design/ant-design,never stopped,15,15,,16.8,,False,"copilot-pull-request-reviewer, gemini-code-assist",360.0,-1.0,0.97,0.0,2.66,0.03,0.1,2.0,81.0
+ant-design/pro-components,never stopped,10,10,,11.8,,False,copilot-pull-request-reviewer,32.0,2.0,0.96,0.0,3.8,0.04,4.3,2.0,10.5
+ant-design/x,never stopped,23,23,,24.6,,False,gemini-code-assist,64.0,-1.0,0.93,0.03,3.29,0.05,2.3,1.0,19.0
+antiwork/gumroad,stopped,2,0,3.0,3.9,,False,,,,,,,,,,
+anton-makarevich/MakaMek,never stopped,13,13,,14.8,,False,,113.0,1.0,0.98,-0.01,6.25,0.01,0.2,0.0,1.0
+apibara/typescript-sdk,never stopped,5,5,,16.8,,False,,27.0,1.0,1.0,0.0,3.39,0.0,2.7,0.0,2.0
+apolloconfig/apollo,never stopped,23,23,,24.6,,False,copilot-pull-request-reviewer,21.0,-2.0,1.0,0.0,7.19,0.0,3.3,1.0,9.0
+appsmithorg/appsmith,never stopped,32,32,,33.5,,False,copilot-pull-request-reviewer,410.5,-8.0,0.97,-0.0,4.14,0.02,0.1,0.0,42.0
+ar-io/ar-io-node,never stopped,26,26,,27.6,,False,copilot-pull-request-reviewer,52.0,-1.0,0.97,0.0,5.4,0.01,1.95,1.0,4.5
+arana-db/kiwi,never stopped,8,8,,13.8,,False,copilot-pull-request-reviewer,32.0,1.0,1.0,0.0,9.94,0.0,1.6,1.0,7.5
+architecture-building-systems/CityEnergyAnalyst,never stopped,13,13,,14.8,,False,,24.0,-3.0,0.95,0.0,9.83,0.0,1.0,1.0,4.0
+architecture-building-systems/CityEnergyAnalyst-GUI,never stopped,1,1,,3.0,,False,,29.0,7.0,1.0,0.0,5.97,0.0,0.4,0.0,2.0
+argoproj-labs/argocd-image-updater,never stopped,8,8,,9.9,,False,,53.5,-2.5,1.0,0.0,5.08,0.0,1.1,0.0,17.5
+aristotle-ai/RagaAI-Catalyst,never stopped,1,1,,3.0,,False,,132.0,-46.0,0.98,0.02,4.69,0.01,3.8,0.0,11.0
+arkade-os/ts-sdk,never stopped,12,12,,13.8,,False,,63.0,14.0,0.95,0.0,5.67,0.04,1.0,1.0,9.5
+arkade-os/wallet,never stopped,12,12,,13.8,,False,,104.0,2.5,0.96,0.0,4.99,0.04,0.8,1.0,10.0
+arkivanov/Decompose,never stopped,13,13,,18.7,,False,,19.0,-1.0,0.96,0.0,3.57,0.0,3.7,0.0,2.0
+armbian/armbian.github.io,never stopped,7,7,,8.9,,False,,76.0,-4.0,0.62,-0.06,2.24,0.38,1.2,0.0,14.0
+armbian/configng,never stopped,15,15,,16.8,,False,,43.0,-5.0,0.88,-0.11,4.21,0.12,4.0,0.0,3.0
+armbian/documentation,never stopped,15,15,,16.8,,False,,16.0,1.0,0.93,0.0,3.33,0.05,2.6,0.0,6.0
+ashish921998/Vinesight,never stopped,1,1,,5.9,,False,,18.0,-16.0,1.0,0.0,8.89,0.0,35.9,1.0,1.0
+assistant-ui/assistant-ui,final 30 days,12,8,6.9,7.9,,False,copilot-pull-request-reviewer,285.0,-15.0,0.92,0.0,5.39,0.02,1.25,2.0,24.0
+ast-grep/ast-grep,never stopped,29,29,,32.5,,False,copilot-pull-request-reviewer,23.0,-1.0,0.96,0.0,4.68,0.0,2.6,0.0,8.0
+astrskai/astrsk,never stopped,1,1,,3.0,,False,,144.0,24.0,0.96,0.05,5.67,0.03,0.0,0.0,5.0
+asyncapi/community,never stopped,15,15,,16.8,,False,,60.0,-8.0,0.88,0.0,2.54,0.1,1.0,0.0,16.0
+asyncapi/generator,never stopped,17,17,,18.7,,False,,66.0,-5.0,0.95,0.0,4.5,0.02,1.2,0.0,18.0
+asyncapi/website,never stopped,21,21,,22.7,,False,,199.0,-9.0,0.95,0.0,4.0,0.04,0.3,1.0,63.0
+athina-ai/athina-evals,never stopped,12,12,,13.8,,False,,33.5,-1.5,0.97,0.02,4.19,0.03,4.0,0.0,4.0
+atlas-kit/atlas,never stopped,5,5,,6.9,,False,greptile-apps,51.0,-14.0,0.84,0.09,4.31,0.16,1.4,1.0,8.0
+aurora-is-near/aurora-launchpad-contracts,never stopped,1,1,,3.0,,False,,65.0,-21.0,1.0,0.0,4.11,0.0,0.0,1.0,3.0
+aurora-is-near/intents-swap-widget,never stopped,5,5,,6.9,,False,copilot-pull-request-reviewer,92.0,12.0,0.98,-0.04,4.85,0.02,3.2,0.0,6.0
+authelia/authelia,never stopped,30,30,,31.5,,False,,136.5,0.5,0.81,0.0,4.14,0.19,1.1,0.0,26.0
+autobrr/qui,never stopped,7,7,,8.9,,False,greptile-apps,206.0,12.0,0.99,0.0,5.4,0.01,0.2,0.0,23.0
+autolab/Autolab,never stopped,8,8,,15.8,,False,,21.0,0.0,0.93,-0.03,6.48,0.03,2.1,0.0,8.5
+axolotl-ai-cloud/axolotl,never stopped,14,14,,15.8,,False,,191.5,-7.0,0.9,-0.02,3.39,0.1,0.35,1.0,26.5
+axone-protocol/docs,never stopped,9,9,,12.8,,False,,18.0,-2.0,0.87,0.0,6.0,0.1,2.7,0.0,5.0
+ballerine-io/ballerine,never stopped,11,11,,12.8,,False,,172.0,-7.0,0.95,0.0,5.96,0.05,0.2,0.0,12.0
+bandohq/widget,never stopped,2,2,,3.9,,False,,37.5,-10.5,1.0,0.0,3.96,0.0,0.65,1.0,2.0
+baneeishaque/attentive-gan-derainnet,never stopped,10,10,,11.8,,False,,44.5,1.0,0.99,0.0,2.85,0.0,0.4,1.0,1.0
+baptisteArno/typebot.io,final 30 days,4,2,4.9,5.9,,False,,24.0,1.0,0.88,0.1,5.88,0.11,1.35,0.0,8.0
+beenycool/bedwars-level-head,never stopped,3,3,,4.9,,False,,84.0,12.0,0.85,-0.22,4.69,0.13,1.0,1.0,1.0
+belgattitude/httpx,never stopped,11,11,,15.8,,False,,26.0,-5.0,0.86,-0.04,5.03,0.14,5.5,0.0,1.0
+berachain/beacon-kit,stopped,4,1,3.9,5.9,,False,,302.0,-92.0,0.95,0.01,8.1,0.04,0.1,0.0,35.0
+berops/claudie,never stopped,13,13,,14.8,,False,,38.0,1.0,1.0,0.0,6.36,0.0,1.8,0.0,5.0
+betaflight/betaflight,never stopped,14,14,,15.8,,False,copilot-pull-request-reviewer,120.0,-1.0,0.99,0.0,8.43,0.0,0.1,1.0,34.0
+betaflight/betaflight-app,never stopped,14,14,,15.8,,False,copilot-pull-request-reviewer,100.5,14.0,1.0,0.0,8.74,0.0,0.45,1.0,14.0
+bhklab/med-imagetools,never stopped,3,3,,6.9,,False,,28.0,-9.0,0.91,-0.12,6.68,0.09,35.8,0.0,3.0
+bigbio/pmultiqc,never stopped,9,9,,10.8,,False,,33.0,1.0,0.91,0.02,5.73,0.03,2.4,1.0,3.0
+bigbluebutton/bigbluebutton,never stopped,3,3,,4.9,,False,,148.0,18.0,0.91,0.2,3.49,0.09,0.5,1.0,14.0
+binbashar/le-tf-infra-aws,never stopped,11,11,,12.8,,False,gemini-code-assist,23.0,-3.0,1.0,0.0,6.24,0.0,2.0,1.0,6.0
+binnmti/Pinetree,never stopped,1,1,,3.9,,False,,62.0,40.0,1.0,0.0,6.76,0.0,0.0,1.0,1.0
+biomejs/gritql,stopped,5,2,4.9,6.9,greptile-apps,False,greptile-apps,146.5,-77.5,0.88,-0.06,3.78,0.07,1.7,1.0,13.5
+bisq-network/bisq-mobile,never stopped,15,15,,16.8,,False,,154.0,12.0,0.97,0.01,6.49,0.03,0.2,0.0,5.0
+bisq-network/bisq2,never stopped,15,15,,16.8,,False,copilot-pull-request-reviewer,191.0,-15.0,0.94,-0.02,5.75,0.06,0.4,1.0,13.0
+bitfoundation/bitplatform,never stopped,20,20,,21.7,,False,copilot-pull-request-reviewer,221.5,-10.0,0.92,-0.01,3.18,0.07,0.6,1.0,4.0
+biyard/rust-sdk,never stopped,1,1,,3.0,,False,,116.0,-30.0,0.95,0.05,4.13,0.05,3.1,0.0,6.0
+blankdotspace/space-system,never stopped,4,4,,5.9,,False,copilot-pull-request-reviewer,94.5,-4.5,0.96,0.02,6.15,0.04,0.35,1.0,5.0
+blockscout/blockscout,never stopped,19,19,,20.7,,False,,143.0,-8.0,0.98,0.01,4.92,0.02,0.1,1.0,19.0
+blockscout/blockscout-rs,never stopped,3,3,,15.8,,False,,106.0,-8.0,0.57,-0.46,4.48,0.42,14.8,1.0,17.0
+boarlabsxyz/Kavoon,never stopped,1,1,,3.0,,False,,75.0,-25.0,0.99,0.02,8.76,0.01,1.8,0.0,6.0
+boarlabsxyz/razom,never stopped,2,2,,3.9,,False,,21.5,-1.5,0.95,0.02,17.42,0.05,2.75,0.0,4.0
+bob-collective/bob,stopped,10,5,7.9,11.8,,False,gemini-code-assist,54.0,-3.0,0.96,0.03,4.42,0.04,2.0,1.0,15.0
+bomfather/minefield,never stopped,1,1,,3.0,,False,,59.0,-31.0,0.92,0.11,5.8,0.08,3.0,0.0,3.0
+bootstrap-vue-next/bootstrap-vue-next,final 30 days,13,8,10.8,16.8,,False,copilot-pull-request-reviewer,34.0,-4.0,0.97,-0.04,5.95,0.03,0.85,1.0,12.5
+bpg/terraform-provider-proxmox,stopped,7,4,6.9,8.9,gemini-code-assist,False,,47.0,9.5,0.8,0.07,3.52,0.0,0.75,1.0,8.5
+btcpayserver/btcpayserver,never stopped,14,14,,15.8,,False,,90.5,2.5,0.98,0.0,5.14,0.0,0.45,0.0,22.0
+btcpayserver/btcpayserver-plugin-builder,never stopped,10,10,,11.8,,False,,27.0,-4.0,0.98,0.0,5.82,0.02,2.6,0.0,8.5
+bufferings/kori,never stopped,1,1,,3.0,,False,,50.0,-8.0,0.86,-0.09,4.86,0.12,0.8,1.0,1.0
+buku-buku/notiyou,never stopped,1,1,,3.0,,False,,31.0,-1.0,0.94,0.12,6.21,0.03,0.8,0.0,4.0
+bytedeck/bytedeck,never stopped,5,5,,27.6,,False,,63.0,21.0,1.0,0.0,4.27,0.0,0.5,0.0,1.0
+c15t/c15t,never stopped,7,7,,15.8,,False,,54.0,7.0,0.97,0.03,6.67,0.03,2.8,0.0,7.0
+call-0f-code/COC-Admin,never stopped,1,1,,3.0,,False,,17.0,1.0,1.0,0.0,11.24,0.0,7.0,0.0,6.0
+canopas/khelo,never stopped,5,5,,6.9,,False,,55.0,2.0,1.0,0.0,4.62,0.0,1.7,0.0,3.0
+cansadadeserfeliz/desparchado,never stopped,9,9,,12.8,,False,,45.0,-2.0,0.96,-0.02,3.8,0.04,5.5,0.0,2.0
+capcom6/android-sms-gateway,stopped,6,2,12.8,15.8,greptile-apps,False,greptile-apps,20.0,7.0,1.0,0.0,10.44,0.0,1.4,0.0,2.0
+carrot-foundation/methodology-rules,never stopped,23,23,,26.6,,False,,34.0,-6.0,0.98,0.01,4.67,0.02,2.8,0.0,4.0
+ccusage/ccusage,never stopped,13,13,,14.8,,False,copilot-pull-request-reviewer,113.0,-13.0,0.89,0.01,4.36,0.11,0.7,1.0,46.0
+celestiaorg/celestia-app,stopped,17,13,15.8,18.7,,False,,102.0,-4.0,0.92,-0.03,2.94,0.04,0.3,0.0,17.0
+celestiaorg/docs,stopped,16,12,14.8,17.7,gemini-code-assist,False,copilot-pull-request-reviewer,86.0,0.5,0.96,0.0,2.54,0.04,0.3,0.0,30.0
+celestiaorg/knuu,never stopped,4,4,,5.9,,False,,26.5,-6.5,0.98,0.02,6.3,0.02,1.6,0.0,4.0
+celestiaorg/tastora,never stopped,5,5,,6.9,,False,,21.0,-4.0,0.95,-0.01,4.5,0.0,2.2,0.0,3.0
+centreon/centreon,never stopped,28,28,,29.6,,False,,247.0,-11.5,0.95,-0.02,4.96,0.01,0.7,0.0,30.5
+chain4travel/camino-messenger-bot,never stopped,9,9,,10.8,,False,,33.0,-7.0,0.97,0.0,5.62,0.03,3.3,0.0,3.0
+chainstack/dev-portal,stopped,15,12,14.8,16.8,,False,,65.5,-3.5,0.88,-0.03,3.08,0.06,0.25,0.0,4.0
+chairemobilite/evolution,never stopped,11,11,,12.8,,False,,67.0,-3.0,0.97,0.0,9.12,0.02,1.1,0.0,5.0
+chanheess/calendar,never stopped,2,2,,3.9,,False,,29.0,0.0,0.9,-0.06,7.47,0.07,5.5,0.0,1.0
+checkly/checkly-cli,stopped,2,0,3.0,3.9,,False,,,,,,,,,,
+civictheme/monorepo-drupal,never stopped,14,14,,15.8,,False,,25.0,-1.0,0.94,0.0,4.37,0.06,2.9,0.0,4.0
+clerk/javascript,never stopped,13,13,,14.8,,False,,467.0,-27.0,0.92,-0.02,4.08,0.03,0.0,1.0,55.0
+clice-io/kotatsu,never stopped,5,5,,6.9,,False,,82.0,-14.0,0.94,-0.05,7.89,0.06,6.6,0.0,3.0
+cnpm/unpkg-white-list,never stopped,26,26,,27.6,,False,"copilot-pull-request-reviewer, gemini-code-assist",32.5,2.5,0.98,0.0,1.84,0.0,2.6,2.0,24.5
+codecombat/codecombat,never stopped,25,25,,26.6,,False,copilot-pull-request-reviewer,78.0,1.0,0.99,0.0,3.92,0.01,0.8,1.0,5.0
+coderabbit-test/pr-reviewer,never stopped,1,1,,3.0,,False,,24.0,-12.0,1.0,0.0,5.38,0.0,8.9,2.0,5.0
+coderabbitai/ast-grep-essentials,never stopped,2,2,,3.9,,False,,86.0,16.0,0.98,-0.02,7.66,0.02,0.55,0.0,2.5
+codespecs/daikon,never stopped,10,10,,11.8,,False,,34.0,4.5,0.94,-0.06,5.12,0.04,1.9,0.0,2.0
+codu-code/codu,final 30 days,7,5,10.8,11.8,,False,,130.0,-28.0,0.78,-0.06,6.45,0.22,4.1,0.0,33.0
+colinhacks/zod,stopped,2,0,3.0,3.9,,False,,,,,,,,,,
+container-registry/harbor-satellite,final 30 days,13,11,22.7,23.7,copilot-pull-request-reviewer,False,,48.0,-11.0,0.91,0.0,8.23,0.09,2.0,1.0,9.0
+coralogix/cx-ios-sdk,stopped,13,9,11.8,14.8,,False,,31.0,5.0,1.0,0.0,7.38,0.0,2.0,0.0,3.0
+cosmos/cosmos-sdk,stopped,23,19,21.7,24.6,,False,,373.0,8.0,0.94,-0.02,5.47,0.03,0.1,0.0,87.0
+cosmos/interchain-security,stopped,2,0,3.0,3.9,,False,,,,,,,,,,
+covoiturage-gouv-fr/mono,stopped,19,16,18.7,20.7,,False,,65.5,-2.5,0.96,0.01,5.2,0.04,0.35,0.0,5.5
+cowprotocol/cow-sdk,never stopped,16,16,,17.7,,False,,55.0,3.5,0.88,-0.02,4.58,0.08,1.7,0.0,13.0
+cowprotocol/cowswap,never stopped,17,17,,18.7,,False,,206.0,2.0,0.91,-0.01,4.91,0.09,0.5,1.0,17.0
+cowprotocol/docs,never stopped,14,14,,15.8,,False,,26.0,0.0,0.8,0.06,5.45,0.2,3.2,0.0,14.0
+coze-dev/coze-go,never stopped,4,4,,5.9,,False,,20.5,1.0,1.0,0.0,3.13,0.0,1.8,1.0,11.5
+coze-dev/coze-js,never stopped,6,6,,7.9,,False,,64.0,-7.0,0.98,-0.02,7.78,0.02,0.9,0.0,6.5
+cozy-corner/y-junctions,never stopped,4,4,,7.9,,False,,48.0,-19.5,0.88,-0.05,2.74,0.12,14.9,0.0,1.0
+cozy-mate/cozymate-AOS,never stopped,2,2,,3.9,,False,,22.5,-3.5,0.98,0.02,7.64,0.02,1.95,0.0,3.0
+cozystack/cozystack,never stopped,44,44,,23.7,,False,gemini-code-assist,219.5,9.0,0.94,0.01,4.6,0.06,0.45,1.0,14.5
+cozystack/website,never stopped,19,19,,20.7,,False,gemini-code-assist,69.0,2.0,0.91,0.01,3.54,0.09,1.2,1.0,9.0
+cpvalente/ontime,never stopped,2,2,,3.9,,False,,82.0,5.0,0.59,-0.16,5.56,0.28,7.0,0.0,5.5
+craftercms/studio,never stopped,11,11,,13.8,,False,,26.0,0.0,0.97,0.0,7.43,0.03,1.6,0.0,3.0
+crate/cratedb-toolkit,final 30 days,6,0,3.0,13.8,,False,,,,,,,,,,
+crypto-org-chain/cronos,never stopped,32,32,,33.5,,False,,33.5,1.0,0.98,0.0,4.3,0.02,1.5,0.0,6.0
+cryptomator/cryptomator,never stopped,20,20,,23.7,,False,copilot-pull-request-reviewer,16.0,0.5,0.83,0.02,6.38,0.0,3.6,1.0,8.0
+csg-org/CompactConnect,never stopped,8,8,,9.9,,False,,34.0,2.0,0.9,0.05,11.64,0.1,0.85,0.0,3.0
+ctrlplanedev/cli,final 30 days,1,0,11.8,11.8,,False,,,,,,,,,,
+ctrlplanedev/ctrlplane,never stopped,15,15,,16.8,,False,copilot-pull-request-reviewer,86.0,-2.0,0.98,0.0,5.92,0.01,0.3,0.0,4.0
+cuhacking/2025,never stopped,2,2,,3.9,,False,,32.0,6.0,0.94,-0.1,24.04,0.06,0.75,0.0,10.0
+customeros/customeros,stopped,8,5,7.9,9.9,,False,,722.0,25.0,0.91,0.0,4.54,0.07,0.0,0.0,10.0
+cvat-ai/cvat,stopped,7,4,6.9,8.9,,False,,158.0,-19.5,0.94,-0.02,3.04,0.04,0.5,0.0,21.0
+daaain/claude-code-log,never stopped,9,9,,10.8,,False,,38.0,2.0,0.97,-0.03,6.25,0.02,0.9,0.0,8.0
+daangn/seed-design,never stopped,15,15,,16.8,,False,,112.0,9.0,0.96,-0.01,4.41,0.04,0.8,0.0,5.0
+dacadeorg/dacade-frontend-app,never stopped,3,3,,4.9,,False,,39.0,-2.0,0.97,-0.04,7.97,0.03,1.7,0.0,9.0
+damongolding/immich-kiosk,never stopped,17,17,,20.7,,False,,15.0,0.0,1.0,0.0,4.93,0.0,3.1,0.0,5.0
+danielgtaylor/huma,stopped,5,1,3.9,6.9,copilot-pull-request-reviewer,False,,31.0,5.0,0.97,-0.06,3.0,0.03,2.9,0.0,14.0
+darvaza-proxy/x,never stopped,8,8,,23.7,,False,,25.5,-9.5,0.98,0.0,6.26,0.0,4.9,0.0,1.0
+dashpay/dash-wallet,never stopped,17,17,,18.7,,False,,20.0,-2.0,0.95,0.0,10.53,0.05,1.3,0.0,2.0
+dashpay/rust-dashcore,never stopped,2,2,,3.9,,False,,117.5,20.5,1.0,0.02,5.42,0.0,0.85,0.0,11.5
+data-mermaid/mermaid-webapp,never stopped,29,29,,30.6,,False,copilot-pull-request-reviewer,50.0,1.0,0.94,0.0,4.08,0.06,1.8,1.0,5.0
+datahub-project/datahub,final 30 days,1,0,3.0,3.0,,False,,,,,,,,,,
+dataquest-dev/DSpace,stopped,7,2,4.9,16.8,,False,,41.0,-3.0,0.96,-0.08,4.03,0.04,0.15,1.0,4.5
+david-loe/abrechnung,never stopped,17,17,,23.7,,False,,20.0,-2.0,1.0,0.0,8.68,0.0,3.9,0.0,2.0
+debate-timer/debate-timer-fe,never stopped,9,9,,14.8,,False,gemini-code-assist,11.0,-1.0,1.0,0.0,6.46,0.0,1.0,1.0,3.0
+decocms/studio,stopped,2,0,3.0,3.9,,False,,,,,,,,,,
+deepgram/deepgram-dotnet-sdk,never stopped,5,5,,6.9,,False,,17.0,-4.0,0.88,-0.09,12.47,0.12,4.0,0.0,4.0
+deepgram/deepgram-js-sdk,never stopped,2,2,,3.9,,False,,12.5,3.5,1.0,0.0,3.4,0.0,1.6,0.5,3.0
+deepmodeling/deepmd-kit,never stopped,6,6,,7.9,,False,,152.5,7.0,0.99,0.0,7.14,0.0,0.85,1.0,15.5
+deepmodeling/dpdata,never stopped,4,4,,5.9,,False,,33.0,0.5,1.0,0.0,3.49,0.0,8.1,1.0,9.0
+deepnote/vscode-deepnote,never stopped,9,9,,10.8,,False,,28.0,-7.0,1.0,0.0,11.11,0.0,1.4,0.0,4.0
+deepple-dev/deepple-api,never stopped,6,6,,7.9,,False,,44.0,2.5,1.0,0.0,8.72,0.0,2.6,0.0,3.0
+defuse-protocol/defuse-frontend,never stopped,7,7,,8.9,,False,,133.0,-21.0,0.94,-0.05,4.1,0.04,2.0,0.0,8.0
+deltadevsde/prism,never stopped,12,12,,13.8,,False,,43.5,5.5,1.0,0.0,7.08,0.0,1.55,0.0,9.5
+dennis-adrian/glitter-nextjs,final 30 days,13,2,5.9,15.8,,False,,18.0,-7.0,0.69,0.06,5.94,0.31,7.55,0.0,1.0
+depromeet/globber-client,never stopped,8,8,,9.9,,False,,22.5,3.0,0.92,0.0,4.82,0.04,6.2,0.0,5.0
+depromeet/ssolv-server,never stopped,5,5,,6.9,,False,,26.0,-12.0,0.96,0.0,6.25,0.03,4.0,0.0,3.0
+deronek/poe-disenchant-tool,never stopped,7,7,,11.8,,False,,33.0,-9.0,0.94,0.0,3.47,0.06,6.0,0.0,1.0
+desci-labs/nodes,never stopped,8,8,,9.9,,False,,71.5,-3.0,0.96,0.0,5.08,0.0,1.4,0.0,5.0
+diggerhq/digger,stopped,6,3,5.9,7.9,,False,,38.0,0.0,1.0,0.0,3.85,0.0,1.7,1.0,9.0
+digital-land/submit,never stopped,15,15,,21.7,,False,,30.0,-2.0,1.0,0.0,6.1,0.0,1.9,0.0,6.0
+digiteinfotech/kairon,never stopped,31,31,,32.5,,False,,86.0,1.0,0.99,0.0,7.73,0.0,1.2,0.0,6.0
+digitomize/digitomize,never stopped,3,3,,4.9,,False,,53.0,-18.0,0.96,-0.03,7.18,0.02,1.0,0.0,25.0
+dimagi/commcare-android,never stopped,19,19,,20.7,,False,,94.0,3.0,0.98,0.0,5.03,0.0,0.7,0.0,6.0
+dimagi/open-chat-studio,never stopped,9,9,,22.7,,False,,240.0,39.0,0.92,-0.01,3.9,0.01,0.5,1.0,10.0
+dkuaegis/aegis-study,never stopped,2,2,,6.9,,False,,24.5,-3.5,0.98,0.02,3.51,0.02,7.3,0.5,1.0
+docmost/docmost,final 30 days,3,1,3.9,4.9,,False,,49.0,-7.0,0.98,-0.05,7.6,0.0,1.6,1.0,19.0
+documenso/documenso,final 30 days,7,5,7.9,8.9,,False,,102.0,0.0,0.96,0.06,5.3,0.04,0.2,1.0,22.0
+drevops/vortex,never stopped,7,7,,8.9,,False,,124.0,2.0,0.99,-0.01,5.11,0.0,1.9,0.0,1.0
+dubinc/dub.link,never stopped,13,13,,14.8,,False,,344.0,-6.0,0.99,0.0,7.44,0.01,0.1,1.0,16.0
+easyops-cn/next-basics,never stopped,21,21,,22.7,,False,,22.0,-3.0,0.97,0.0,2.78,0.0,5.1,0.0,7.0
+easyops-cn/next-bricks,final 30 days,12,9,11.8,13.8,,False,,23.0,-4.0,0.75,0.02,4.0,0.25,7.7,1.0,6.0
+eco-dessert-platform/dessert-front,stopped,1,0,3.0,3.0,,False,,,,,,,,,,
+ecp-eth/comments-monorepo,never stopped,4,4,,5.9,,False,,129.5,-15.5,0.9,-0.05,7.88,0.08,0.4,0.0,3.0
+egovernments/DIGIT-Frontend,never stopped,21,21,,26.6,,False,,57.0,5.0,0.87,0.04,9.09,0.1,2.9,0.0,8.0
+egovernments/health-campaign-services,final 30 days,21,15,22.7,27.6,,False,,31.0,-2.0,0.73,-0.01,18.94,0.27,2.1,0.0,9.0
+elabftw/elabftw,never stopped,4,4,,5.9,,False,,182.5,28.5,0.98,0.0,3.59,0.02,0.15,1.0,11.5
+elie222/inbox-zero,stopped,18,15,17.7,19.7,,False,,75.0,3.0,0.96,-0.02,7.5,0.04,0.5,0.0,9.0
+elimu-ai/analytics,never stopped,4,4,,9.9,,False,,48.5,16.5,0.96,-0.04,3.92,0.05,2.1,0.0,3.5
+elimu-ai/appstore,never stopped,1,1,,3.0,,False,,44.0,14.0,0.93,0.1,4.49,0.07,6.9,0.0,2.0
+eloqdata/tx_service,final 30 days,9,7,9.9,10.8,,False,,95.0,-17.0,0.97,0.01,5.37,0.03,0.4,1.0,9.0
+elysiajs/documentation,never stopped,9,9,,12.8,,False,,57.0,-3.0,0.92,0.01,2.0,0.05,1.8,1.0,40.0
+enviodev/hyperindex,never stopped,14,14,,15.8,,False,,115.5,9.0,0.95,0.01,4.56,0.05,0.6,0.0,8.5
+enzonotario/vitepress-openapi,never stopped,1,1,,23.7,,False,,10.0,2.0,1.0,0.0,4.8,0.0,0.9,0.0,3.0
+epinowcast/baselinenowcast,never stopped,8,8,,11.8,,False,,28.0,-6.5,0.86,-0.18,3.22,0.09,3.6,0.0,3.0
+erxes/erxes-next,never stopped,6,6,,7.9,,False,,93.5,17.0,0.92,-0.04,5.98,0.08,1.35,1.0,9.5
+esphome/esphome.io,final 30 days,26,25,27.6,27.6,,False,copilot-pull-request-reviewer,121.0,-3.0,0.84,0.0,2.37,0.02,1.1,1.0,58.0
+espressif/idf-eclipse-plugin,never stopped,35,35,,36.5,,False,,32.0,-2.0,0.97,0.0,5.22,0.0,1.1,0.0,4.0
+ethereum-optimism/optimism,final 30 days,5,2,4.9,6.9,,False,,778.5,-32.5,0.84,0.0,3.93,0.09,0.45,0.0,92.0
+eukarya-inc/PLATEAU-VIEW,never stopped,5,5,,6.9,,False,,53.0,-13.0,0.94,0.04,3.03,0.06,3.3,0.0,10.0
+ever-co/gauzy,never stopped,21,21,,22.7,,False,greptile-apps,91.0,0.0,0.95,0.01,16.72,0.04,0.5,1.0,8.0
+ever-co/teams,never stopped,16,16,,22.7,,False,"copilot-pull-request-reviewer, greptile-apps",110.0,0.5,0.94,0.01,6.17,0.04,0.7,1.0,6.0
+ever-works/directory-web-template,never stopped,14,14,,15.8,,False,greptile-apps,145.5,-3.0,0.94,-0.02,6.22,0.02,0.75,1.0,5.0
+evmos/evmos,never stopped,3,3,,4.9,,False,,62.0,-5.0,0.94,0.0,8.19,0.03,1.7,0.0,12.0
+evstack/docs,never stopped,10,10,,11.8,,False,,37.0,-1.5,0.97,-0.0,5.28,0.02,0.4,0.0,9.5
+evstack/ev-abci,stopped,3,0,3.0,4.9,,False,,,,,,,,,,
+evstack/ev-node,stopped,25,17,19.7,34.5,gemini-code-assist,True,"copilot-pull-request-reviewer, gemini-code-assist",44.0,0.0,0.96,0.0,5.73,0.04,1.9,0.0,16.0
+exogee-technology/graphweaver,stopped,3,0,3.0,4.9,,False,,,,,,,,,,
+ezcode-my/backend,never stopped,1,1,,4.9,,False,,21.0,-1.0,0.9,-0.2,4.26,0.05,4.4,0.0,4.0
+fastrepl/anarlog,stopped,6,2,4.9,7.9,,False,,301.5,-32.5,0.86,-0.04,5.46,0.15,0.0,0.0,11.0
+featureform/featureform,never stopped,1,1,,3.0,,False,,65.0,17.0,0.97,0.02,12.22,0.03,0.2,0.0,5.0
+fennsaji/disciplefy,never stopped,3,3,,4.9,,False,,51.0,-24.0,0.88,0.15,3.65,0.12,4.0,0.0,1.0
+ferriskey/ferriskey,never stopped,5,5,,6.9,,False,,151.0,5.0,0.99,-0.02,4.43,0.01,0.7,1.0,15.0
+few-letter/few-be,never stopped,14,14,,17.7,,False,gemini-code-assist,29.0,-2.0,1.0,0.0,5.18,0.0,1.75,1.0,2.0
+ff14-advanced-market-search/AzerothAuctionAssassin,never stopped,6,6,,11.8,,False,,15.0,0.0,0.94,0.0,8.64,0.04,3.0,0.0,2.0
+ff14-advanced-market-search/saddlebag-with-pockets,never stopped,20,20,,27.6,,False,,20.0,-1.0,1.0,0.0,6.06,0.0,4.45,0.0,2.0
+ffortier/mono,never stopped,12,12,,13.8,,False,,147.5,-1.5,0.97,-0.01,1.52,0.02,0.35,0.0,1.0
+fighthealthinsurance/fighthealthinsurance,never stopped,16,16,,17.7,,False,copilot-pull-request-reviewer,73.5,-8.0,0.98,0.0,6.34,0.01,2.3,1.0,3.0
+fireproof-storage/fireproof,never stopped,12,12,,13.8,,False,,46.0,3.5,0.88,-0.05,8.3,0.02,1.95,1.0,5.0
+firoorg/firo,never stopped,25,25,,29.6,,False,,30.0,0.0,0.88,-0.01,4.76,0.08,2.9,0.0,7.0
+firstBitSportivnaya/PSSL,never stopped,11,11,,13.8,,False,,21.0,0.0,1.0,0.0,9.35,0.0,1.9,0.0,3.0
+fla-org/flash-linear-attention,stopped,13,9,11.8,14.8,,False,gemini-code-assist,81.0,-11.0,0.97,-0.01,5.11,0.02,0.9,1.0,22.0
+flanksource/config-db,never stopped,7,7,,8.9,,False,,124.0,9.0,0.77,-0.04,4.07,0.22,0.8,0.0,4.0
+flashinfer-ai/flashinfer,never stopped,9,9,,10.8,,False,,523.0,52.0,0.99,0.0,6.09,0.01,0.0,2.0,167.0
+flashinfer-ai/flashinfer-bench,never stopped,4,4,,5.9,,False,,68.5,16.0,0.92,0.02,6.24,0.02,1.0,1.5,10.0
+flightctl/flightctl,never stopped,18,18,,19.7,,False,,311.0,0.0,0.97,-0.0,7.31,0.02,0.0,1.0,27.0
+flipkart-incubator/varadhi,never stopped,4,4,,16.8,,False,,16.0,0.5,0.83,0.06,10.03,0.17,4.05,0.0,3.5
+flixOpt/flixopt,never stopped,7,7,,8.9,,False,,29.0,-9.0,0.98,0.02,8.57,0.02,8.0,0.0,1.0
+fluent/fluent-bit,never stopped,11,11,,12.8,,False,,185.0,4.0,0.98,0.0,6.27,0.01,0.3,1.0,52.0
+formancehq/ledger,final 30 days,16,14,19.7,20.7,,False,,62.0,2.0,0.77,-0.06,4.84,0.22,1.5,0.0,8.0
+formancehq/payments,stopped,18,14,16.8,20.7,,False,,57.0,-5.0,0.82,-0.04,6.21,0.18,1.1,0.0,8.0
+formbricks/formbricks,never stopped,21,21,,22.7,,False,,331.0,18.0,0.95,-0.01,4.42,0.01,0.4,1.0,25.0
+forntoh/LcdMenu,never stopped,5,5,,6.9,,False,,19.0,2.0,1.0,0.0,13.12,0.0,3.9,0.0,3.0
+gabber235/Typewriter,never stopped,9,9,,17.7,,False,copilot-pull-request-reviewer,21.0,2.0,0.88,0.02,4.96,0.12,3.2,1.0,7.0
+galacean/effects-runtime,never stopped,30,30,,33.5,,False,copilot-pull-request-reviewer,26.5,-1.0,0.95,0.0,3.1,0.04,4.35,0.0,4.0
+galacean/engine,never stopped,15,15,,17.7,,False,,49.0,-2.0,0.94,0.03,4.69,0.06,1.0,0.0,10.0
+gdg-hongik-univ/gdsc-server,never stopped,17,17,,19.7,,False,gemini-code-assist,33.0,-8.0,0.98,0.0,4.2,0.02,2.0,0.0,4.0
+getmaxun/maxun,never stopped,19,19,,20.7,,False,,83.0,0.0,0.94,0.0,4.0,0.03,1.6,0.0,7.0
+git-goods/git-animal-client,never stopped,5,5,,6.9,,False,,33.0,5.0,0.93,0.08,5.35,0.07,5.0,0.0,5.0
+gitroomhq/postiz-app,final 30 days,7,3,5.9,8.9,copilot-pull-request-reviewer,False,,45.0,-10.0,1.0,0.0,2.62,0.0,1.7,0.0,24.0
+givtnl/givt-app,final 30 days,11,9,11.8,12.8,,False,,179.0,-9.0,0.98,0.01,4.77,0.02,0.8,0.0,4.0
+glific/glific,never stopped,15,15,,16.8,,False,,62.0,-1.0,0.98,0.0,5.6,0.02,0.5,0.0,6.0
+glific/glific-frontend,never stopped,15,15,,16.8,,False,,65.0,-3.0,0.85,0.02,4.58,0.15,1.2,0.0,8.0
+gnosis/prediction-market-agent-tooling,never stopped,23,23,,24.6,,False,,60.0,-2.0,0.91,0.0,5.2,0.08,1.9,0.0,3.0
+goravel/framework,final 30 days,6,4,6.9,7.9,copilot-pull-request-reviewer,False,copilot-pull-request-reviewer,63.0,7.0,0.78,-0.01,12.05,0.2,1.0,0.0,7.0
+grafana/augurs,never stopped,9,9,,12.8,,False,,36.0,0.0,0.94,0.06,4.42,0.06,1.1,0.0,3.0
+graphql-hive/console,final 30 days,1,0,3.0,3.0,,False,,,,,,,,,,
+grendel-consulting/steampipe-plugin-kolide,never stopped,6,6,,15.8,,False,,12.5,-3.5,0.88,0.16,1.34,0.12,5.85,0.0,1.0
+gridaco/grida,never stopped,16,16,,17.7,,False,,80.0,6.5,0.97,-0.01,7.65,0.03,1.0,0.0,2.5
+gruntwork-io/terragrunt,never stopped,17,17,,18.7,,False,,215.0,-9.0,0.98,-0.01,3.46,0.02,0.1,0.0,27.0
+gsainfoteam/account-be,never stopped,4,4,,8.9,,False,,15.5,-1.5,1.0,0.0,11.12,0.0,13.75,0.0,3.0
+gsainfoteam/account-fe,never stopped,6,6,,10.8,,False,,17.0,1.5,1.0,0.0,10.01,0.0,3.9,0.5,2.0
+gsainfoteam/groups-fe,never stopped,2,2,,3.9,,False,copilot-pull-request-reviewer,15.0,3.0,0.97,0.07,11.64,0.0,12.05,0.0,4.0
+gsainfoteam/ziggle-flutter,never stopped,10,10,,14.8,,False,,19.5,-7.0,1.0,0.0,6.64,0.0,5.35,0.0,3.0
+guarzo/wanderer-notifier,never stopped,2,2,,10.8,,False,,38.0,-16.0,0.98,0.03,27.4,0.02,6.55,0.5,1.0
+guibranco/gstraccini-bot-service,never stopped,8,8,,23.7,,False,sourcery-ai,65.5,-9.5,0.92,0.05,2.82,0.07,6.35,1.0,1.5
+guibranco/gstraccini-bot-website,never stopped,6,6,,22.7,,False,sourcery-ai,93.0,-42.0,0.96,0.06,2.44,0.04,13.5,1.0,1.0
+guibranco/projects-monitor,never stopped,7,7,,23.7,,False,sourcery-ai,27.0,-4.0,0.96,0.0,2.77,0.04,3.9,1.0,1.0
+hackerai-tech/hackerai,never stopped,11,11,,12.8,,False,,160.0,23.0,1.0,0.0,6.48,0.0,0.1,0.0,3.0
+hacs/integration,final 30 days,1,0,16.8,16.8,,False,,,,,,,,,,
+haidertm/bathroom-planner-3d-vuejs,never stopped,3,3,,4.9,,False,,53.0,-21.0,0.98,0.01,10.8,0.02,6.1,0.0,2.0
+halfdomelabs/baseplate,final 30 days,19,17,19.7,20.7,,False,,71.0,-1.0,0.91,0.02,5.49,0.07,3.0,0.0,1.0
+hatayama/unity-cli-loop,never stopped,12,12,,13.8,,False,,101.0,4.0,0.9,-0.01,5.22,0.07,2.35,0.0,2.5
+hats-finance/hats,never stopped,7,7,,9.9,,False,,23.0,2.0,1.0,0.0,5.71,0.0,7.2,0.0,3.0
+hcavarsan/kftray,final 30 days,13,12,28.6,28.6,greptile-apps,False,,15.5,0.0,1.0,0.0,9.46,0.0,9.65,0.0,2.0
+hermetoproject/hermeto,final 30 days,5,0,3.0,13.8,gemini-code-assist,False,,,,,,,,,,
+hexabot-ai/Hexabot,stopped,7,5,12.8,13.8,,False,,111.0,-8.0,0.97,-0.01,3.55,0.03,0.8,0.0,4.0
+hiqdev/hipanel-module-finance,never stopped,21,21,,29.6,,False,copilot-pull-request-reviewer,15.0,1.0,1.0,0.0,4.72,0.0,2.4,0.0,4.0
+hit-pay/orchid,stopped,4,0,3.0,5.9,,False,,,,,,,,,,
+holdex/trial,never stopped,10,10,,17.7,,False,,46.5,-7.0,0.78,-0.07,1.94,0.22,3.75,0.5,43.0
+holochain/holochain,never stopped,11,11,,12.8,,False,,82.0,-2.0,0.81,0.01,5.93,0.19,0.8,0.0,9.0
+home-assistant/developers.home-assistant,never stopped,24,24,,25.6,,False,,85.0,4.0,0.97,0.0,2.94,0.02,0.55,1.0,41.5
+home-assistant/frontend,final 30 days,2,1,3.9,3.9,,False,,270.0,-14.0,0.93,-0.01,3.3,0.04,0.5,0.0,46.0
+home-assistant/supervisor,stopped,12,9,11.8,13.8,,False,,47.0,4.0,0.94,0.04,3.21,0.04,1.2,0.0,8.0
+hoprnet/blokli,never stopped,10,10,,11.8,,False,copilot-pull-request-reviewer,72.5,-6.0,0.98,0.0,7.01,0.0,1.0,1.0,5.5
+hoprnet/ct-research,never stopped,8,8,,9.9,,False,,22.0,-0.5,0.82,-0.03,10.4,0.18,5.15,0.0,2.0
+hoprnet/hoprnet,never stopped,27,27,,28.6,,False,copilot-pull-request-reviewer,90.0,3.0,0.94,0.0,7.36,0.06,0.4,1.0,8.0
+hoprnet/rfc,never stopped,1,1,,4.9,,False,,10.0,8.0,0.9,-0.11,14.78,0.1,2.0,1.0,4.0
+hrzlgnm/mdns-browser,never stopped,15,15,,16.8,,False,gemini-code-assist,72.0,-14.0,0.86,0.0,4.26,0.06,5.9,0.0,1.0
+hugegraph/hugegraph,never stopped,3,3,,14.8,,False,gemini-code-assist,15.0,11.0,1.0,0.0,12.78,0.0,2.3,3.0,7.0
+hugegraph/hugegraph-ai,never stopped,1,1,,14.8,,False,,10.0,0.0,1.0,0.0,19.6,0.0,3.0,3.0,7.0
+hyochan/expo-iap,never stopped,2,2,,3.9,,False,,32.0,-11.0,1.0,0.0,6.15,0.0,4.25,1.0,4.0
+hyperlane-xyz/hyperlane-registry,never stopped,12,12,,13.8,,False,,117.0,3.5,0.6,0.06,2.97,0.06,0.35,0.0,23.5
+hypha-dao/hypha-web,never stopped,15,15,,16.8,,False,,160.0,-5.0,0.98,0.0,10.77,0.02,0.1,0.0,6.0
+icereed/paperless-gpt,never stopped,12,12,,19.7,,False,,24.0,0.0,1.0,0.0,5.54,0.0,4.45,0.0,11.5
+idivarts/trendly-brands,never stopped,8,8,,9.9,,False,,32.0,2.5,0.9,-0.04,1.63,0.1,3.35,0.0,1.0
+imua-xyz/imua-contracts,never stopped,5,5,,6.9,,False,,24.0,-4.0,1.0,0.0,15.29,0.0,1.3,0.0,4.0
+imua-xyz/imuachain,never stopped,27,27,,17.7,,False,,28.0,-3.0,0.96,0.0,12.08,0.02,1.0,0.0,6.0
+inboundemail/inbound,final 30 days,8,6,5.9,5.9,,False,greptile-apps,66.0,-4.0,0.97,-0.03,8.56,0.0,0.7,1.0,11.0
+incmixlabs/backend,never stopped,1,1,,3.0,,False,,24.0,-4.0,1.0,0.0,13.08,0.0,0.6,0.0,3.0
+initech-eng/y2k,never stopped,15,15,,16.8,,False,,178.0,0.0,0.85,0.0,1.24,0.0,1.0,0.0,1.0
+initia-labs/initia,never stopped,23,23,,24.6,,False,,36.0,-1.0,0.89,-0.01,4.02,0.11,1.9,0.0,7.0
+initia-labs/initia-registry,never stopped,18,18,,19.7,,False,,49.0,-3.5,0.96,0.01,2.06,0.04,2.55,0.0,17.0
+initia-labs/interwovenkit,never stopped,12,12,,13.8,,False,,32.5,0.5,1.0,0.0,5.04,0.0,2.25,0.0,4.0
+initia-labs/minievm,never stopped,15,15,,19.7,,False,,49.0,1.0,0.98,0.0,3.91,0.02,1.2,0.0,7.0
+initia-labs/movevm,never stopped,12,12,,20.7,,False,,31.5,-4.0,0.97,0.0,6.78,0.03,2.95,0.0,6.0
+initia-labs/rollytics,never stopped,3,3,,5.9,,False,,52.0,-10.0,0.95,-0.07,7.86,0.02,1.1,1.0,5.0
+innovateorange/DiscordBot,never stopped,2,2,,4.9,,False,copilot-pull-request-reviewer,27.5,-13.5,0.9,0.03,6.04,0.1,4.2,1.0,5.0
+iseruuuuu/food_gram_app,never stopped,14,14,,15.8,,False,,43.0,4.5,0.99,0.0,5.59,0.0,1.8,0.0,1.0
+ishinova/tobe-app-bak,never stopped,4,4,,5.9,,False,,65.0,11.0,0.88,-0.05,2.7,0.12,0.5,0.0,2.0
+island-is/island.is,never stopped,28,28,,29.6,,False,,734.0,17.0,0.98,0.0,5.64,0.01,0.25,0.0,45.0
+it-at-m/helm-charts,never stopped,17,17,,18.7,,False,,19.0,-2.0,0.91,0.02,6.18,0.09,3.8,0.0,7.0
+it-at-m/lhm_actions,never stopped,5,5,,18.7,,False,,18.0,4.0,0.9,0.0,6.6,0.1,1.0,0.0,3.0
+it-at-m/refarch,never stopped,12,12,,20.7,,False,,33.0,0.0,0.97,0.0,3.74,0.03,3.35,0.0,4.0
+it-at-m/refarch-templates,never stopped,12,12,,20.7,,False,,37.5,1.5,1.0,0.0,5.38,0.0,3.3,0.0,5.0
+it-at-m/sitzverteilung,never stopped,3,3,,5.9,,False,,32.0,6.0,1.0,0.0,11.53,0.0,1.8,0.0,2.0
+it-at-m/swim,never stopped,4,4,,19.7,,False,,28.5,0.5,1.0,0.0,4.62,0.0,3.75,0.0,1.0
+ita-social-projects/GreenCity,never stopped,7,7,,8.9,,False,,41.0,-3.0,0.9,0.03,5.36,0.08,0.9,0.0,11.0
+ita-social-projects/OoS-Backend,never stopped,6,6,,7.9,,False,,69.5,1.5,0.96,0.01,5.32,0.04,0.6,0.0,10.0
+ita-social-projects/OoS-Frontend,never stopped,6,6,,7.9,,False,,90.0,-10.5,0.94,0.02,4.58,0.06,1.05,0.0,9.5
+ita-social-projects/VictoryCenter-Client,never stopped,13,13,,14.8,,False,copilot-pull-request-reviewer,114.0,4.0,0.89,0.01,6.95,0.11,0.2,1.0,18.0
+ixartz/Next-js-Boilerplate,never stopped,8,8,,9.9,,False,,30.0,0.5,0.93,-0.06,3.7,0.04,3.35,0.0,6.5
+jayvicsanantonio/jayvicsanantonio.dev,never stopped,7,7,,16.8,,False,gemini-code-assist,31.0,-3.0,0.97,0.01,3.42,0.03,2.8,1.0,1.0
+jetthoughts/jetthoughts.github.io,never stopped,3,3,,21.7,,False,,64.0,26.0,0.55,-0.04,6.46,0.45,4.6,0.0,1.0
+jnsahaj/tweakcn,final 30 days,7,6,8.9,8.9,,False,,17.0,-1.5,0.98,0.0,4.7,0.0,3.6,0.0,11.5
+jpudysz/react-native-unistyles,never stopped,15,15,,16.8,,False,,32.0,-1.0,0.96,0.0,2.3,0.0,1.8,0.0,8.0
+jsdelivr/globalping,never stopped,15,15,,16.8,,False,,29.0,1.0,1.0,0.0,4.62,0.0,1.8,0.0,4.0
+jsdelivr/globalping-dash,never stopped,10,10,,16.8,,False,,14.0,-4.0,1.0,0.0,7.66,0.0,4.9,0.0,3.0
+jsonresume/jsonresume.org,never stopped,8,8,,33.5,,False,,34.5,-8.0,0.94,0.0,5.7,0.06,5.25,0.0,5.5
+juspay/neurolink,never stopped,11,11,,12.8,,False,,146.0,12.0,0.96,0.0,9.22,0.03,0.4,1.0,24.0
+jyourstone/jellyfin-smartlists-plugin,never stopped,12,12,,13.8,,False,greptile-apps,49.0,-2.5,1.0,0.0,4.64,0.0,3.65,1.0,2.0
+kamiazya/web-csv-toolbox,never stopped,4,4,,5.9,,False,,20.0,-6.0,0.88,0.04,3.14,0.12,8.25,0.0,2.0
+kashifkhan0771/utils,never stopped,4,4,,8.9,,False,,23.5,2.0,0.98,0.0,6.78,0.0,6.1,0.0,9.5
+kazupon/gunshi,never stopped,8,8,,15.8,,False,,15.0,-4.0,0.97,0.0,4.11,0.04,7.55,0.0,3.0
+kdleonard93/creatures-of-habit,never stopped,6,6,,7.9,,False,,22.0,1.0,0.98,0.0,6.6,0.0,3.45,0.0,1.0
+keycloakify/oidc-spa,never stopped,2,2,,3.9,,False,,20.5,-0.5,1.0,0.0,9.55,0.0,2.1,0.0,3.5
+kgu-developers/aics-server,never stopped,5,5,,13.8,,False,,15.0,3.0,0.95,0.0,6.0,0.05,3.5,0.0,3.0
+kimkulling/osre,never stopped,7,7,,8.9,,False,,27.0,-1.0,0.86,-0.02,5.54,0.11,1.8,0.0,1.0
+kinde-oss/js-utils,never stopped,6,6,,7.9,,False,,19.0,1.5,1.0,0.0,5.2,0.0,2.85,0.0,3.0
+kinde-oss/kinde-auth-nextjs,never stopped,12,12,,28.6,,False,,21.5,-0.5,0.88,0.08,5.18,0.1,4.15,0.0,5.0
+kinde-oss/kinde-python-sdk,never stopped,5,5,,6.9,,False,,20.0,0.0,0.94,0.0,10.95,0.06,6.7,0.0,6.0
+kinde-oss/kinde-translations,never stopped,4,4,,5.9,,False,,13.5,3.0,1.0,0.0,1.85,0.0,5.0,0.0,11.5
+kindfi-org/kindfi,never stopped,16,16,,19.7,,False,,45.0,-1.5,0.98,0.0,20.96,0.02,3.75,1.0,20.0
+kinotiodotdev/drowser-studio,never stopped,3,3,,6.9,,False,,111.0,23.0,0.84,0.02,2.77,0.16,2.0,0.0,1.0
+kirilklein/bonsai-causal,never stopped,2,2,,3.9,,False,,46.5,0.5,1.0,0.0,7.8,0.0,0.6,0.0,1.0
+kleros/kleros-v2,never stopped,25,25,,26.6,,False,,28.0,-3.0,1.0,0.0,8.7,0.0,1.9,0.0,6.0
+kleros/kleros-website-v2,never stopped,1,1,,3.0,,False,,40.0,24.0,1.0,0.0,8.22,0.0,7.7,0.0,3.0
+klever-io/kleverscan,never stopped,18,18,,26.6,,False,copilot-pull-request-reviewer,24.5,-0.5,1.0,0.0,5.56,0.0,1.95,0.0,3.0
+klever-io/kos-rs,never stopped,13,13,,16.8,,False,,20.0,-1.0,1.0,0.0,5.21,0.0,2.2,0.0,5.0
+kommitters/bas_use_cases,never stopped,3,3,,4.9,,False,,59.0,-15.0,1.0,0.0,9.57,0.0,2.2,0.0,6.0
+konturio/disaster-ninja-be,never stopped,3,3,,4.9,,False,,23.0,-3.0,0.96,0.0,3.48,0.04,3.9,0.0,4.0
+konturio/disaster-ninja-cd,never stopped,16,16,,17.7,,False,,257.5,8.5,0.92,-0.02,1.36,0.06,0.45,0.0,10.0
+konturio/disaster-ninja-fe,never stopped,16,16,,17.7,,False,,63.5,3.5,0.96,0.0,9.09,0.04,0.35,0.0,7.0
+konveyor/analyzer-lsp,never stopped,10,10,,12.8,,False,,40.0,-2.0,0.95,0.04,6.04,0.05,2.5,0.0,9.0
+konveyor/kai,never stopped,2,2,,3.9,,False,,24.0,5.0,0.94,-0.02,7.5,0.02,2.0,0.0,9.0
+konveyor/kantra,never stopped,9,9,,13.8,,False,,33.0,0.0,0.97,-0.05,6.02,0.03,4.0,0.0,7.0
+konveyor/tackle-ui-tests,never stopped,1,1,,3.0,,False,,88.0,8.0,1.0,0.0,3.43,0.0,0.7,0.0,8.0
+konveyor/tackle2-hub,final 30 days,12,4,6.9,13.8,,False,,31.0,-3.5,0.96,-0.02,8.34,0.04,0.85,0.0,5.5
+konveyor/tackle2-ui,never stopped,12,12,,13.8,,False,copilot-pull-request-reviewer,78.0,-2.0,0.96,-0.01,5.78,0.04,0.7,1.0,8.0
+koupleless/docs,never stopped,8,8,,9.9,,False,,30.0,-3.5,0.84,-0.03,4.76,0.16,6.65,0.0,5.0
+koupleless/runtime,never stopped,6,6,,8.9,,False,,63.0,2.5,0.91,0.02,5.11,0.06,1.15,0.0,7.5
+kpi-ua/ecampus.kpi.ua,final 30 days,2,1,9.9,9.9,,False,,13.0,-11.0,1.0,0.0,4.15,0.0,8.5,1.0,4.0
+ktorio/ktor-documentation,stopped,16,13,15.8,17.7,,False,,26.0,1.0,1.0,0.0,3.46,0.0,1.9,0.0,12.0
+kubb-labs/kubb,stopped,6,2,4.9,7.9,,False,,24.0,1.0,0.96,-0.08,4.34,0.04,3.5,0.0,13.5
+kubev2v/forklift,never stopped,6,6,,12.8,,False,,206.5,1.0,0.84,0.05,4.75,0.04,0.8,0.0,20.5
+lalinsky/zio,never stopped,9,9,,10.8,,False,,116.0,10.0,0.95,0.02,5.29,0.04,0.2,0.0,5.0
+lancedb/lancedb,stopped,1,0,3.0,3.0,,False,,,,,,,,,,
+lanelayer/core-lane,never stopped,3,3,,4.9,,False,,68.0,-15.0,1.0,0.0,5.97,0.0,2.1,0.0,4.0
+languagetool-org/languagetool,never stopped,22,22,,23.7,,False,,110.5,-1.0,0.99,0.0,2.38,0.0,0.45,0.0,12.5
+langwatch/langwatch,never stopped,16,16,,17.7,,False,copilot-pull-request-reviewer,245.0,14.0,0.94,0.0,7.26,0.04,0.0,1.0,8.0
+lantanagroup/link-cloud,never stopped,24,24,,25.6,,False,copilot-pull-request-reviewer,134.5,6.0,0.92,-0.0,6.32,0.07,0.9,0.0,10.0
+lastmile-ai/mcp-agent,never stopped,13,13,,14.8,,False,,28.0,0.0,0.99,0.0,5.13,0.01,2.6,1.0,16.0
+lavanet/lava,stopped,1,0,3.0,3.0,,False,,,,,,,,,,
+leynos/chutoro,never stopped,8,8,,11.8,,False,,27.0,-2.0,1.0,0.0,23.28,0.0,1.05,1.0,1.0
+leynos/cmd-mox,never stopped,8,8,,13.8,,False,,19.5,-7.0,1.0,0.0,7.52,0.0,0.85,1.0,1.0
+leynos/comenq,never stopped,2,2,,13.8,,False,,13.0,1.0,1.0,0.0,11.04,0.0,1.1,1.0,1.0
+leynos/ddlint,never stopped,9,9,,14.8,,False,,22.0,-8.0,0.95,0.0,19.08,0.04,0.7,1.0,1.0
+leynos/falcon-pachinko,never stopped,1,1,,3.0,,False,,65.0,-39.0,0.89,0.04,4.84,0.11,8.8,2.0,1.0
+leynos/lille,never stopped,4,4,,14.8,,False,,32.0,-15.0,0.98,0.02,13.82,0.02,6.45,2.0,1.0
+leynos/netsuke,never stopped,12,12,,13.8,,False,,41.5,-1.5,0.98,0.0,21.3,0.02,0.3,1.0,1.0
+leynos/wildside-engine,never stopped,1,1,,12.8,,False,,12.0,-6.0,1.0,0.0,5.67,0.0,0.3,1.0,1.0
+leynos/wireframe,never stopped,13,13,,14.8,,False,,46.0,-7.0,1.0,0.0,19.33,0.0,0.4,1.0,1.0
+lfdt-ibc/ibc-go,stopped,2,0,3.0,3.9,,False,,,,,,,,,,
+lfglabs-dev/app.starknet.id,never stopped,18,18,,10.8,,False,,27.0,0.0,0.97,0.0,5.11,0.03,1.2,0.0,12.0
+liam-hq/liam,never stopped,1,1,,3.0,,False,,521.0,-59.0,0.97,0.0,4.6,0.02,0.1,1.0,11.0
+lifinance/contracts,never stopped,22,22,,23.7,,False,,135.0,8.5,0.98,0.0,7.84,0.02,0.65,0.0,10.0
+lightningdevkit/rust-lightning,stopped,1,0,3.0,3.0,,False,,,,,,,,,,
+lightspeed-core/lightspeed-evaluation,never stopped,12,12,,13.8,,False,,67.0,3.0,1.0,0.0,8.36,0.0,1.35,0.0,9.0
+lightspeed-core/lightspeed-stack,never stopped,12,12,,13.8,,False,,427.5,3.0,0.84,-0.02,5.04,0.16,0.05,0.0,25.0
+linuxfoundation/crowd.dev,stopped,1,0,3.0,3.0,,False,,,,,,,,,,
+linuxfoundation/lfx-self-serve,never stopped,11,11,,12.8,,False,greptile-apps,143.0,9.0,0.99,0.0,7.13,0.0,0.3,1.0,11.0
+longhorn/longhorn-manager,never stopped,5,5,,6.9,,False,copilot-pull-request-reviewer,77.0,-3.0,0.91,-0.14,3.28,0.09,1.9,1.0,12.0
+loomi-labs/arco,never stopped,11,11,,19.7,,False,,17.0,-2.0,1.0,0.0,7.67,0.0,3.2,0.0,1.0
+ls1intum/Artemis,never stopped,31,31,,32.5,,False,copilot-pull-request-reviewer,338.0,8.0,0.96,-0.03,10.59,0.0,0.1,1.0,52.0
+lukevella/rallly,never stopped,31,31,,32.5,,False,,132.0,8.0,0.92,0.01,4.0,0.07,0.6,0.0,5.0
+lychen-lab/lychen,final 30 days,9,7,13.8,14.8,,False,,25.0,-1.0,0.95,0.06,8.09,0.05,1.8,0.0,1.0
+magicant/yash-rs,never stopped,31,31,,32.5,,False,copilot-pull-request-reviewer,21.0,-1.0,1.0,0.0,4.42,0.0,2.0,1.0,1.0
+magicblock-labs/magicblock-validator,never stopped,9,9,,10.8,,False,,195.0,-10.0,0.97,0.0,6.03,0.03,0.6,0.0,16.0
+mailpoet/mailpoet,never stopped,12,12,,13.8,,False,copilot-pull-request-reviewer,119.0,3.5,0.84,0.0,3.68,0.16,0.8,0.5,12.0
+makeplane/helm-charts,never stopped,9,9,,10.8,,False,,26.0,5.0,1.0,0.0,3.69,0.0,2.2,0.0,5.0
+makeplane/plane,never stopped,24,24,,25.6,,False,copilot-pull-request-reviewer,337.5,-1.5,0.96,-0.0,4.21,0.03,0.25,1.0,40.0
+makura-games/lust-station,never stopped,13,13,,14.8,,False,,45.0,-2.0,0.92,-0.04,6.98,0.07,1.7,1.0,15.0
+makura-games/project-fire,never stopped,13,13,,14.8,,False,,108.0,-6.0,0.84,-0.05,9.24,0.14,0.2,0.0,8.0
+manifest-network/manifest-app,stopped,8,5,7.9,9.9,,False,copilot-pull-request-reviewer,126.0,-31.0,0.94,0.04,4.49,0.06,1.3,1.0,3.0
+marko-js/marko,never stopped,9,9,,10.8,,False,,83.0,-1.0,0.97,-0.03,3.17,0.0,0.8,0.0,5.0
+marmot-protocol/whitenoise-archive,never stopped,1,1,,4.9,,False,,183.0,-21.0,0.61,0.67,8.24,0.01,0.1,1.0,8.0
+marmot-protocol/whitenoise-rs,never stopped,8,8,,11.8,,False,,71.5,-4.5,1.0,0.0,7.16,0.0,1.1,0.0,6.5
+martian-st/march,stopped,1,0,3.0,3.0,,False,,,,,,,,,,
+martin-augment/tokio,never stopped,4,4,,6.9,,False,gemini-code-assist,46.5,-1.0,0.98,-0.02,2.52,0.0,1.3,1.0,1.0
+martin-georgiev/postgresql-for-doctrine,never stopped,13,13,,16.8,,False,,31.0,5.0,0.93,0.04,7.04,0.05,3.1,0.0,3.0
+matfij/particle-simulator,never stopped,1,1,,3.0,,False,,43.0,-9.0,1.0,0.0,12.23,0.0,1.0,1.0,1.0
+matous-volf/political-leaning-prediction,never stopped,1,1,,3.0,,False,,36.0,-10.0,1.0,0.0,4.83,0.0,2.6,1.0,1.0
+matthiasn/lotti,never stopped,12,12,,13.8,,False,,298.5,51.5,0.97,-0.0,10.62,0.03,0.1,2.0,2.0
+maxi-blocks/maxi-blocks,never stopped,32,32,,33.5,,False,,49.0,-3.5,0.97,0.0,5.98,0.03,0.95,0.0,3.0
+maximhq/maxim-docs,never stopped,6,6,,7.9,,False,,53.5,-9.0,0.98,-0.02,6.16,0.02,3.6,0.0,8.5
+mazerunner70/housef3,never stopped,1,1,,3.0,,False,,70.0,-6.0,0.56,-0.11,13.79,0.43,2.8,1.0,1.0
+metaplex-foundation/cli,final 30 days,1,0,10.8,10.8,,False,,,,,,,,,,
+metriport/metriport,never stopped,4,4,,5.9,,False,,324.5,-9.0,0.98,0.02,7.22,0.02,0.1,0.0,7.5
+mheob/config,stopped,13,7,9.9,19.7,,False,,19.0,1.0,0.75,-0.25,3.58,0.25,11.1,0.0,2.0
+midea-lan/midea-local,stopped,3,0,3.0,4.9,,False,,,,,,,,,,
+ministation/mini-station-14,never stopped,2,2,,3.9,,False,,94.5,-8.5,0.87,0.03,3.0,0.13,1.05,0.0,14.5
+miquido/draive,never stopped,13,13,,15.8,,False,,23.0,-3.0,0.9,0.0,11.68,0.09,3.2,0.0,2.0
+miquido/haiway,never stopped,9,9,,12.8,,False,,30.0,-2.0,0.9,0.0,10.94,0.05,3.9,0.0,3.0
+mira-amm/mira-amm-web,never stopped,1,1,,5.9,,False,,13.0,-11.0,0.92,0.08,9.83,0.08,33.3,0.0,4.0
+montymobile1/devdox-ai-context,never stopped,1,1,,3.0,,False,,27.0,-15.0,0.85,0.19,15.96,0.15,0.0,0.0,2.0
+montymobile1/devdox-ai-portal-api,never stopped,1,1,,3.0,,False,,94.0,-68.0,0.93,0.09,8.67,0.06,0.1,0.0,3.0
+mostlygeek/llama-swap,never stopped,13,13,,14.8,,False,greptile-apps,53.0,1.0,0.98,-0.03,4.81,0.01,0.4,0.0,19.0
+munich-quantum-toolkit/core,never stopped,8,8,,9.9,,False,,72.5,7.5,0.91,-0.08,13.02,0.02,0.45,0.0,12.0
+mvdwetering/yamaha_ynca,never stopped,17,17,,24.6,,False,,23.0,1.0,1.0,0.0,3.27,0.0,3.2,0.0,2.0
+nanoframework/nf-interpreter,never stopped,22,22,,27.6,,False,,42.5,-1.5,0.97,0.0,5.33,0.03,2.35,0.0,6.0
+nanotaboada/Dotnet.Samples.AspNetCore.WebApi,never stopped,4,4,,12.8,,False,,25.5,6.0,0.94,-0.01,3.32,0.06,3.4,0.0,1.5
+napzakmarket/Napzak-BE,never stopped,3,3,,10.8,,False,,57.0,10.0,0.95,0.0,4.2,0.05,14.9,0.0,2.0
+ncc-erp/ncc-erp-project,stopped,5,2,5.9,8.9,,False,,24.5,1.5,1.0,0.0,3.93,0.0,1.65,0.0,2.0
+neilenns-projects/mobiflight-docs,never stopped,16,16,,19.7,,False,,26.0,-1.5,0.89,0.06,2.44,0.1,5.2,0.0,2.0
+neilenns/clearancelab,never stopped,1,1,,3.9,,False,,55.0,-51.0,0.85,0.15,4.81,0.15,6.0,0.0,1.0
+neko-dream/api,never stopped,4,4,,5.9,,False,copilot-pull-request-reviewer,67.0,3.0,0.96,0.02,2.46,0.04,1.75,1.0,1.0
+neotheprogramist/starknet-hive,never stopped,1,1,,3.0,,False,,73.0,7.0,0.96,-0.02,19.61,0.03,2.6,0.0,2.0
+netalertx/NetAlertX,never stopped,12,12,,13.8,,False,,45.0,5.0,0.96,-0.02,9.36,0.0,1.25,0.0,9.5
+netbirdio/netbird,never stopped,8,8,,9.9,,False,,351.5,39.0,0.98,0.0,5.28,0.01,0.0,1.0,62.0
+netease-lcap/lcap-template,never stopped,2,2,,4.9,,False,,36.5,-5.5,0.9,-0.05,5.28,0.1,20.35,1.0,4.0
+newton-physics/newton,never stopped,12,12,,13.8,,False,,499.0,7.0,0.98,0.01,6.74,0.02,0.0,1.0,48.5
+nextorders/roll-stack,never stopped,1,1,,3.0,,False,,207.0,-5.0,0.98,0.0,4.98,0.01,0.2,0.0,1.0
+nicotsx/zerobyte,never stopped,2,2,,3.9,,False,,151.0,-11.0,0.82,-0.26,5.76,0.18,5.85,2.0,12.0
+niklak/dom_smoothie,never stopped,6,6,,12.8,,False,,17.0,1.5,1.0,0.0,3.83,0.0,4.1,0.0,1.0
+nix-community/nh,never stopped,10,10,,11.8,,False,,42.0,0.5,0.98,0.0,3.62,0.01,0.65,0.0,11.0
+nixopus/nixopus,never stopped,7,7,,8.9,,False,,97.0,3.0,0.94,0.0,6.14,0.03,0.2,0.0,10.0
+nocodb/nocodb,stopped,13,10,12.8,14.8,,False,,371.5,-12.5,0.8,-0.0,7.87,0.18,0.05,0.0,28.5
+nongtiensonpro/Yellow_Cat_Web,never stopped,1,1,,3.0,,False,,115.0,59.0,0.99,-0.01,8.95,0.0,0.4,0.0,5.0
+noobaa/noobaa-core,never stopped,13,13,,14.8,,False,,93.0,1.0,0.99,0.0,7.58,0.01,0.5,0.0,14.0
+noobaa/noobaa-operator,never stopped,13,13,,14.8,,False,,42.0,6.0,1.0,0.0,5.05,0.0,1.0,0.0,12.0
+nottelabs/notte,never stopped,16,16,,17.7,,False,greptile-apps,105.5,-4.5,0.93,-0.03,4.95,0.02,1.05,0.5,7.5
+novuhq/docs,never stopped,8,8,,9.9,,False,greptile-apps,25.5,0.0,0.92,-0.02,4.69,0.08,3.05,0.0,6.0
+novuhq/novu,stopped,5,1,3.9,6.9,greptile-apps,False,greptile-apps,444.0,68.0,0.97,0.01,3.49,0.01,0.7,1.0,25.0
+nuxt/nuxt,never stopped,20,20,,21.7,,False,copilot-pull-request-reviewer,231.5,11.0,0.96,-0.01,2.74,0.01,0.1,1.0,69.0
+nvaccess/nvda,never stopped,3,3,,4.9,,False,,144.0,-20.0,0.74,-0.41,3.35,0.01,0.9,0.0,26.0
+nvidia-holoscan/holohub,never stopped,9,9,,10.8,,False,,92.0,-11.0,0.94,0.0,6.46,0.02,0.4,2.0,23.0
+objectionary/eo,stopped,9,6,8.9,10.8,,False,copilot-pull-request-reviewer,47.0,-2.0,0.96,-0.02,4.75,0.02,1.1,1.0,7.0
+ohcnetwork/care_fe,never stopped,20,20,,21.7,,False,"copilot-pull-request-reviewer, greptile-apps",497.0,3.5,0.98,0.0,5.97,0.01,0.0,1.0,72.0
+okitan/4sq-venue,never stopped,24,24,,25.6,,False,,78.0,-3.5,0.88,0.04,1.25,0.12,1.6,0.0,1.0
+omnistrate-oss/customer-portal,stopped,9,5,7.9,10.8,copilot-pull-request-reviewer,False,copilot-pull-request-reviewer,98.0,-8.0,0.96,0.0,4.65,0.04,0.1,0.0,4.0
+onflow/flow-evm-gateway,never stopped,19,19,,20.7,,False,,31.0,0.0,0.99,0.0,5.41,0.01,1.7,0.0,6.0
+open-cluster-management-io/ocm,never stopped,12,12,,13.8,,False,,54.5,-2.5,1.0,0.0,6.41,0.0,1.0,0.0,16.5
+open-condo-software/condo,never stopped,15,15,,16.8,,False,greptile-apps,328.0,0.0,0.98,0.0,4.14,0.02,0.7,1.0,17.0
+open-ibc/vibc-core-smart-contracts,never stopped,7,7,,8.9,,False,,33.0,-3.0,0.94,-0.05,7.77,0.06,3.0,0.0,4.0
+openMF/mifos-x-field-officer-app,never stopped,1,1,,3.0,,False,,20.0,-4.0,1.0,0.0,16.45,0.0,5.1,1.0,15.0
+openci-org/openci,stopped,12,9,11.8,13.8,,False,,189.0,51.0,0.96,0.01,4.52,0.02,1.2,1.0,1.0
+opendatahub-io/kserve,never stopped,13,13,,14.8,,False,,58.0,2.0,0.9,-0.01,9.77,0.07,1.0,1.0,15.0
+opendatahub-io/kubeflow,never stopped,13,13,,14.8,,False,,20.0,-1.0,1.0,0.0,7.72,0.0,1.7,0.0,4.0
+opendatahub-io/models-as-a-service,never stopped,10,10,,11.8,,False,,263.5,-21.0,0.98,-0.01,7.07,0.02,0.5,1.0,27.0
+opendatahub-io/odh-dashboard,never stopped,13,13,,14.8,,False,,547.0,33.0,0.95,-0.01,9.03,0.04,0.0,1.0,66.0
+opendatahub-io/opendatahub-operator,never stopped,14,14,,15.8,,False,,262.5,11.0,0.97,0.01,6.72,0.01,0.45,0.0,47.0
+opendatahub-io/opendatahub-tests,never stopped,14,14,,15.8,,False,,196.5,16.0,0.96,-0.01,6.42,0.01,0.25,0.0,23.0
+openfga/openfga,never stopped,12,12,,13.8,,False,copilot-pull-request-reviewer,100.0,-12.5,0.86,0.0,4.14,0.12,0.15,1.0,24.5
+openfrontio/OpenFrontIO,never stopped,14,14,,15.8,,False,,463.5,18.5,0.99,0.0,6.72,0.01,0.1,1.0,81.0
+openkaiden/kaiden,never stopped,8,8,,9.9,,False,,250.0,-28.5,0.96,0.0,6.53,0.04,1.1,0.0,12.5
+openmeterio/openmeter,never stopped,16,16,,17.7,,False,greptile-apps,228.0,-13.0,0.98,0.01,4.69,0.02,0.65,0.0,8.0
+openmobilemaps/maps-core,final 30 days,1,0,11.8,11.8,copilot-pull-request-reviewer,False,,,,,,,,,,
+openobserve/openobserve,stopped,7,4,6.9,8.9,greptile-apps,False,,419.5,3.5,0.98,-0.0,7.06,0.01,0.1,0.0,31.0
+openreplay/openreplay,stopped,21,17,19.7,22.7,greptile-apps,False,,92.0,15.0,0.94,0.0,1.51,0.06,1.3,0.0,11.0
+openshift-assisted/assisted-installer-ui,never stopped,15,15,,16.8,,False,,76.0,1.0,0.94,0.0,4.21,0.05,1.8,0.0,11.0
+openshift-assisted/cluster-api-provider-openshift-assisted,never stopped,10,10,,17.7,,False,,27.0,-4.5,0.94,0.0,4.36,0.0,4.15,0.0,5.0
+openshift/oc,never stopped,8,8,,9.9,,False,,51.0,6.5,0.99,0.0,4.6,0.0,0.75,0.0,23.5
+opensumi/core,never stopped,11,11,,16.8,,False,,114.0,0.0,0.98,-0.01,4.49,0.0,1.1,0.0,15.0
+opensupplyhub/open-supply-hub,never stopped,21,21,,22.7,,False,,77.0,-1.0,0.96,0.0,7.25,0.0,0.3,0.0,9.0
+opentiny/tiny-charts,never stopped,18,18,,19.7,,False,,53.0,-5.0,0.98,0.0,2.44,0.0,1.35,0.0,6.0
+opentiny/tiny-engine-backend-java,never stopped,15,15,,17.7,,False,,18.0,-6.0,0.97,0.0,10.46,0.0,4.0,0.0,3.0
+opentiny/tiny-vue,never stopped,26,26,,27.6,,False,,198.5,-10.5,0.96,0.0,3.34,0.04,0.1,0.0,15.0
+opsmill/infrahub,final 30 days,5,3,5.9,6.9,,False,,157.0,-33.0,0.94,-0.01,3.8,0.05,0.3,0.0,17.0
+oraidex/oraidex-sdk,stopped,2,0,3.0,3.9,,False,,,,,,,,,,
+oraidex/oraiswap-frontend,stopped,1,0,3.0,3.0,,False,,,,,,,,,,
+orcasound/orcanode-monitor,never stopped,17,17,,20.7,,False,copilot-pull-request-reviewer,21.0,-3.0,0.93,0.0,5.35,0.06,7.2,1.0,1.0
+osmosis-labs/osmosis,never stopped,16,16,,17.7,,False,,69.5,-4.5,0.82,-0.06,2.73,0.02,0.5,0.0,24.5
+osvauld/osvauld,never stopped,3,3,,4.9,,False,,34.0,-15.0,1.0,0.0,7.61,0.0,1.8,0.0,3.0
+oullin/web,never stopped,2,2,,3.9,,False,,106.5,44.5,0.8,-0.08,3.07,0.19,7.65,1.5,1.0
+outfitter-dev/blz,final 30 days,1,0,3.0,3.0,greptile-apps,False,,,,,,,,,,
+panoratech/Panora,final 30 days,6,5,9.9,9.9,,False,greptile-apps,94.0,11.0,0.76,0.05,7.45,0.23,0.6,0.0,7.0
+papermark/papermark,never stopped,12,12,,15.8,,False,copilot-pull-request-reviewer,98.5,-11.5,0.98,0.0,5.12,0.01,0.75,0.0,6.0
+parse-community/parse-server,never stopped,14,14,,15.8,,False,,74.0,-2.5,0.96,0.0,5.84,0.04,1.65,0.5,14.5
+parseablehq/parseable,never stopped,17,17,,18.7,,False,greptile-apps,81.0,-1.0,1.0,0.0,7.72,0.0,0.8,0.0,7.0
+partcad/partcad,never stopped,4,4,,20.7,,False,,100.0,14.0,1.0,0.0,13.08,0.0,0.1,0.0,4.5
+pawafulu7/techtrend,never stopped,7,7,,11.8,,False,,178.0,7.0,0.98,0.0,6.91,0.01,1.1,0.0,1.0
+pcsx-redux/pcsx-redux,never stopped,12,12,,19.7,,False,copilot-pull-request-reviewer,35.0,1.5,1.0,0.0,3.65,0.0,2.35,1.0,7.0
+peanutprotocol/peanut-ui,final 30 days,10,9,24.6,24.6,,False,,53.0,14.0,0.9,-0.02,4.96,0.06,0.3,0.0,4.0
+pedroscosta/live-state,never stopped,8,8,,9.9,,False,,26.5,-8.5,1.0,0.0,3.5,0.0,5.6,0.0,1.0
+philoserf/site,final 30 days,7,5,7.9,8.9,,False,,66.0,-18.0,0.85,0.0,3.07,0.14,1.2,1.0,1.0
+photoview/photoview,never stopped,18,18,,19.7,,False,,22.0,1.0,1.0,0.0,8.22,0.0,1.75,0.0,5.5
+pingSubhajit/letraz,final 30 days,2,1,5.9,5.9,,False,,12.0,0.0,1.0,0.0,11.5,0.0,25.9,0.0,4.0
+pingdotgg/uploadthing,never stopped,6,6,,8.9,,False,,55.0,-3.5,0.97,0.01,4.34,0.03,1.15,0.0,15.0
+piotrkantorowicz/Expenso,never stopped,2,2,,3.9,,False,,40.0,-10.0,0.88,0.04,20.9,0.06,2.5,0.0,1.0
+plastic-labs/honcho,never stopped,14,14,,15.8,,False,,90.5,4.0,1.0,0.0,10.77,0.0,0.55,1.0,9.5
+plugwise/plugwise-beta,never stopped,15,15,,26.6,,False,copilot-pull-request-reviewer,19.0,-4.0,0.96,0.0,6.7,0.0,2.3,0.0,2.0
+plugwise/python-plugwise,never stopped,10,10,,24.6,,False,,16.0,0.0,1.0,0.0,5.26,0.0,6.25,0.0,2.0
+polkassembly/polkassembly,never stopped,6,6,,7.9,,False,,185.5,-15.5,0.96,-0.01,9.59,0.04,0.05,0.0,9.0
+polymerdao/monomer,never stopped,6,6,,7.9,,False,,87.0,-3.0,0.96,0.0,4.8,0.04,0.65,0.0,8.0
+potpie-ai/potpie,never stopped,18,18,,19.7,,False,,93.0,5.0,1.0,0.0,6.72,0.0,1.2,0.0,22.0
+potpie-ai/potpie-ui,never stopped,7,7,,8.9,,False,,56.0,6.0,0.97,0.0,5.81,0.0,1.2,0.0,8.0
+poupe-ui/poupe,never stopped,3,3,,4.9,,False,,84.0,-26.0,0.93,0.08,3.13,0.07,8.2,0.0,1.0
+pragma-org/amaru,never stopped,18,18,,19.7,,False,copilot-pull-request-reviewer,107.5,4.5,0.96,0.0,7.57,0.04,0.35,1.0,11.0
+prefeitura-rio/pipelines_rj_smtr,never stopped,10,10,,11.8,,False,,150.0,-4.0,0.98,0.01,5.62,0.01,0.7,0.0,7.0
+private-attribution/draft,never stopped,3,3,,4.9,,False,,34.0,-5.0,0.92,0.08,5.44,0.08,11.8,0.0,2.0
+projectdiscovery/nuclei,never stopped,19,19,,20.7,,False,,71.0,5.0,0.93,0.02,4.31,0.06,1.0,1.0,29.0
+prompt-edu/prompt,never stopped,16,16,,17.7,,False,,88.0,0.5,0.95,-0.02,6.48,0.05,0.95,1.0,5.0
+prosekit/prosekit,never stopped,18,18,,19.7,,False,copilot-pull-request-reviewer,93.5,2.5,0.94,0.02,2.65,0.06,1.2,1.0,3.0
+provenance-io/provenance,never stopped,25,25,,30.6,,False,,37.0,1.0,0.91,-0.02,5.04,0.09,1.3,0.0,8.0
+pudding-toy-5/blinkit-fe,never stopped,1,1,,3.0,,False,,94.0,-94.0,0.82,,3.42,0.18,69.4,0.0,2.0
+pygame-community/pygame-ce,never stopped,11,11,,12.8,,False,,40.0,3.0,0.98,0.0,5.02,0.0,1.0,0.0,14.0
+pyiron/executorlib,never stopped,23,23,,24.6,,False,copilot-pull-request-reviewer,44.0,1.0,0.91,0.0,2.99,0.09,5.4,0.0,1.0
+pyupio/safety,final 30 days,3,1,3.9,4.9,,False,,44.0,-8.0,0.93,0.02,4.46,0.02,5.0,0.0,3.0
+qgis/QGIS-Website,stopped,6,2,4.9,7.9,,False,,49.5,-31.5,0.9,0.12,7.51,0.1,6.65,0.0,8.0
+quanphm/hoalu,stopped,3,0,3.0,4.9,,False,,,,,,,,,,
+quantified-uncertainty/roast-my-post,never stopped,2,2,,3.9,,False,,71.5,-23.5,0.98,0.04,7.32,0.02,3.6,0.0,3.0
+questdb/questdb,never stopped,2,2,,4.9,,False,,254.0,-17.0,0.51,-0.02,6.18,0.48,2.75,1.0,31.5
+rad-ui/ui,never stopped,24,24,,26.6,,False,,115.0,3.5,0.82,-0.01,5.5,0.18,2.2,0.0,6.5
+rainlanguage/rain.math.float,never stopped,9,9,,16.8,,False,,32.0,3.0,0.89,0.05,6.43,0.07,3.3,0.0,3.0
+rainlanguage/rainlang,final 30 days,13,12,16.8,16.8,,False,,40.5,-3.0,0.86,0.0,5.98,0.14,2.85,0.0,3.0
+rajadilipkolli/my-spring-boot-experiments,never stopped,22,22,,28.6,,False,gemini-code-assist,18.5,3.0,0.96,0.0,10.64,0.04,4.65,0.0,1.0
+reactive-firewall-org/multicast,never stopped,2,2,,5.9,,False,,20.0,-17.0,1.0,0.0,10.14,0.0,48.1,0.0,2.0
+recharts/recharts,never stopped,8,8,,9.9,,False,,146.0,-2.5,0.98,0.0,3.99,0.02,0.25,1.0,31.0
+reearth/reearth-cms,stopped,7,3,5.9,8.9,copilot-pull-request-reviewer,False,,89.0,9.0,0.97,-0.02,4.84,0.03,0.2,0.0,8.0
+reearth/reearth-flow,stopped,9,6,8.9,10.8,copilot-pull-request-reviewer,False,,195.5,-4.5,0.98,0.0,7.96,0.02,0.25,0.0,10.5
+reearth/reearth-visualizer,stopped,9,6,8.9,10.8,copilot-pull-request-reviewer,False,,160.0,15.5,0.96,0.0,8.74,0.04,0.0,0.0,11.5
+relay-funder/relay-funder-app,never stopped,1,1,,3.0,,False,,43.0,-35.0,0.98,0.03,8.0,0.02,30.6,0.0,3.0
+reportportal/service-ui,never stopped,13,13,,14.8,,False,,99.0,6.0,0.95,0.04,5.0,0.05,0.8,0.0,14.0
+reportportal/ui-kit,final 30 days,13,12,14.8,14.8,,False,,49.0,1.5,0.99,0.0,3.32,0.0,1.6,0.0,9.5
+resilient-tech/india-compliance,never stopped,14,14,,15.8,,False,greptile-apps,62.5,2.5,0.98,0.0,4.11,0.02,0.95,1.0,10.5
+rh-ecosystem-edge/assisted-chat,never stopped,2,2,,3.9,,False,,161.5,-60.5,0.98,0.0,4.61,0.02,0.75,0.0,12.5
+rh-ecosystem-edge/nvidia-ci,never stopped,13,13,,19.7,,False,,27.0,-1.0,1.0,0.0,6.1,0.0,2.2,0.0,4.0
+riya-amemiya/UMT,stopped,2,0,3.0,3.9,,False,,,,,,,,,,
+rkroska/ACECustom,never stopped,23,23,,25.6,,False,,45.0,-2.0,1.0,0.0,4.64,0.0,2.0,0.0,4.0
+robin-liquidium/RunesSwap.app,never stopped,2,2,,16.8,,False,,39.0,-21.0,0.65,0.41,3.97,0.35,2.9,1.0,1.0
+robusta-dev/robusta,never stopped,13,13,,14.8,,False,,53.0,3.0,0.98,-0.03,3.25,0.02,1.0,0.0,15.0
+rrousselGit/riverpod,never stopped,21,21,,22.7,,False,,30.0,1.0,1.0,0.0,3.27,0.0,2.9,0.0,11.0
+rshade/finfocus,never stopped,9,9,,11.8,,False,copilot-pull-request-reviewer,65.0,7.0,0.84,0.0,18.41,0.14,4.9,1.0,1.0
+rubenvitt/bluelight-hub,stopped,3,0,3.0,4.9,,False,,,,,,,,,,
+rudderlabs/rudder-sdk-js,never stopped,20,20,,29.6,,False,copilot-pull-request-reviewer,59.0,-2.5,0.68,-0.02,6.34,0.3,1.4,1.0,14.5
+run-llama/create-llama,never stopped,11,11,,12.8,,False,,78.0,1.0,0.98,0.01,8.38,0.01,1.0,0.0,6.0
+runtipi/runtipi,never stopped,28,28,,32.5,,False,,41.0,-4.5,0.92,0.0,7.14,0.06,2.75,0.0,5.0
+runtipi/runtipi-appstore,stopped,15,12,14.8,16.8,,False,,114.0,4.0,0.78,0.02,3.54,0.22,0.85,0.0,27.5
+rybbit-io/rybbit,never stopped,12,12,,13.8,,False,,72.0,-2.0,0.98,0.0,8.54,0.02,0.8,1.0,17.0
+ryddo-llc/ryddo-catalyst,never stopped,1,1,,3.9,,False,,62.0,-30.0,1.0,0.0,5.85,0.0,27.0,0.0,2.0
+s-hirano-ist/s-private,never stopped,22,22,,24.6,,False,,119.5,-0.5,0.72,-0.02,3.44,0.28,1.45,0.0,1.0
+s-hirano-ist/s-public,never stopped,13,13,,23.7,,False,,35.0,-4.0,0.85,-0.02,2.46,0.15,2.3,0.0,1.0
+safing/portmaster,never stopped,1,1,,12.8,,False,,13.0,1.0,1.0,0.0,1.69,0.0,16.0,0.0,7.0
+samouraiworld/gnolove,stopped,2,0,3.0,3.9,,False,,,,,,,,,,
+sartography/spiff-arena,never stopped,31,31,,32.5,,False,,59.0,3.0,0.94,0.0,4.21,0.05,1.1,0.0,8.0
+sashakt-platform/sashakt-core,never stopped,13,13,,14.8,,False,,47.0,-4.0,1.0,0.0,6.88,0.0,1.1,0.0,4.0
+sashakt-platform/sashakt-portal,never stopped,12,12,,13.8,,False,,65.0,5.5,0.98,0.0,6.36,0.02,0.6,0.0,4.0
+satoren/y_ex,never stopped,5,5,,23.7,,False,,18.0,0.0,0.93,0.12,5.94,0.07,2.4,0.0,2.0
+sca075/mqtt_vacuum_camera,never stopped,3,3,,4.9,,False,,20.0,-6.0,0.88,-0.03,12.0,0.12,1.6,0.0,1.0
+scalableminds/webknossos,never stopped,20,20,,21.7,,False,,147.0,-3.0,0.97,-0.02,4.8,0.03,0.15,0.0,9.0
+scanoss/scanoss.py,never stopped,11,11,,12.8,,False,,16.0,1.0,0.93,0.01,9.28,0.06,1.0,0.0,5.0
+scroll-tech/go-ethereum,never stopped,11,11,,12.8,,False,copilot-pull-request-reviewer,37.0,3.0,1.0,0.0,3.71,0.0,3.0,1.0,6.0
+scsc-init/homepage_init_frontend,never stopped,10,10,,11.8,,False,,67.5,2.5,0.96,-0.0,6.43,0.02,0.95,0.0,10.0
+sesamyab/sesamy-components,never stopped,9,9,,19.7,,False,,15.0,0.0,0.95,0.0,2.8,0.0,7.0,0.0,2.0
+shakacode/control-plane-flow,never stopped,4,4,,27.6,,False,,69.0,17.0,0.94,0.24,2.56,0.06,1.05,1.0,2.0
+shakacode/react_on_rails,never stopped,4,4,,5.9,,False,,707.5,-27.0,1.0,0.0,4.3,0.0,0.15,1.5,6.5
+shapeshift/web,never stopped,11,11,,12.8,,False,,232.0,-12.0,0.93,-0.01,5.77,0.06,0.1,0.0,11.0
+sheinsight/shineout-next,stopped,3,0,3.0,4.9,,False,,,,,,,,,,
+shesha-io/shesha-framework,never stopped,16,16,,17.7,,False,,227.0,-2.0,0.92,-0.0,5.14,0.06,0.25,0.0,13.5
+shinaBR2/sworld,never stopped,10,10,,18.7,,False,,32.0,-7.0,0.91,0.02,5.76,0.09,4.8,0.0,1.0
+shotaIDE/my-pet-melody,never stopped,7,7,,5.9,,False,,47.0,-4.0,0.72,-0.12,2.62,0.26,2.8,0.0,1.0
+shothikai-platform/shothik-v4,never stopped,5,5,,6.9,,False,,867.0,-17.0,0.73,0.01,1.99,0.26,0.4,0.0,1.0
+shuhuiluo/uniswap-v3-sdk-rs,never stopped,5,5,,6.9,,False,,25.0,-5.0,0.94,0.03,3.18,0.06,4.2,0.0,2.0
+siliconcompiler/siliconcompiler,never stopped,9,9,,10.8,,False,,253.0,-5.0,0.99,0.0,2.52,0.0,0.0,1.0,6.0
+sillsdev/languageforge-lexbox,never stopped,16,16,,17.7,,False,,99.0,4.0,0.88,-0.0,4.1,0.11,1.05,0.0,4.5
+silverlogic/baseapp-backend,never stopped,11,11,,21.7,,False,,21.0,-1.0,0.95,0.0,6.56,0.0,3.0,1.0,9.0
+silverlogic/baseapp-frontend,never stopped,20,20,,21.7,,False,,29.5,0.0,0.98,0.0,6.11,0.02,0.95,0.0,10.0
+smorinlabs/py-launch-blueprint,never stopped,3,3,,16.8,,False,greptile-apps,109.0,-4.0,0.83,0.2,2.68,0.02,5.6,2.0,1.0
+snakemake/snakemake-wrappers,never stopped,23,23,,24.6,,False,,36.0,-2.0,0.75,-0.02,4.7,0.25,2.5,0.0,11.0
+snapshotmanager/snapm,never stopped,4,4,,5.9,,False,,42.5,2.5,1.0,0.0,14.02,0.0,2.25,0.0,1.5
+soat-fiap/FIAP.TechChallenge.ByteMeBurger,never stopped,3,3,,4.9,,False,,38.0,-5.0,0.84,0.05,6.0,0.16,0.8,0.0,1.0
+sofastack/sofa-ark,never stopped,5,5,,7.9,,False,,33.0,-1.0,0.95,0.0,5.66,0.05,2.4,0.0,7.0
+sofastack/sofa-rpc,final 30 days,3,2,19.7,19.7,copilot-pull-request-reviewer,False,,12.0,-5.0,0.96,0.06,2.55,0.0,28.5,0.5,3.5
+solana-foundation/txtx,stopped,2,0,3.0,3.9,,False,,,,,,,,,,
+solid-connection/solid-connect-server,never stopped,13,13,,14.8,,False,,44.0,-4.0,0.95,0.0,6.04,0.04,1.5,0.0,5.0
+sourcebot-dev/sourcebot,never stopped,12,12,,16.8,,False,,180.5,-2.0,0.96,0.0,3.87,0.04,0.55,0.0,22.5
+sparkdotfi/spark-alm-controller,final 30 days,1,0,3.0,3.0,,False,,,,,,,,,,
+sporkmonger/bulwark,never stopped,1,1,,3.0,,False,,55.0,-5.0,0.91,-0.13,5.8,0.09,5.3,0.0,2.0
+squidit/react-css,never stopped,6,6,,8.9,,False,,16.0,-0.5,1.0,0.0,8.38,0.0,9.2,0.0,2.5
+ss14-ganimed/Ganimed14,never stopped,10,10,,11.8,,False,,32.5,1.0,0.82,0.02,6.34,0.15,1.8,0.0,5.0
+stackernews/stacker.news,stopped,2,0,3.0,3.9,,False,,,,,,,,,,
+stagewise-io/stagewise,never stopped,10,10,,13.8,,False,greptile-apps,162.0,3.5,0.98,0.0,4.42,0.01,2.55,1.0,7.5
+starcoinorg/starcoin,never stopped,4,4,,6.9,,False,,35.5,-10.0,0.97,0.02,10.32,0.03,2.45,0.5,4.5
+still-forest/canopy,stopped,12,8,11.8,14.8,,False,,48.5,-5.0,0.94,0.0,3.67,0.02,2.05,0.0,1.0
+studie-tech/TheNinjaRPG,never stopped,18,18,,19.7,,False,greptile-apps,52.5,2.5,1.0,0.0,7.06,0.0,1.1,1.0,5.0
+suitenumerique/meet,never stopped,1,1,,3.0,,False,,89.0,-11.0,0.51,-0.26,9.89,0.0,10.9,0.0,9.0
+sunfish-shogi/shogihome,stopped,27,24,26.6,28.6,greptile-apps,False,"copilot-pull-request-reviewer, greptile-apps",49.5,-1.0,0.96,-0.01,3.82,0.04,1.75,1.0,3.0
+svehera/tacticusplanner,never stopped,16,16,,17.7,,False,,92.0,-0.5,0.95,-0.01,4.44,0.04,0.75,0.0,7.0
+svtechnmaa/charts,never stopped,7,7,,14.8,,False,,20.0,2.0,1.0,0.0,8.41,0.0,3.0,0.0,5.0
+sws2apps/organized-app,never stopped,20,20,,28.6,,False,,81.0,-12.5,0.66,0.04,4.76,0.34,0.95,0.0,6.0
+sws2apps/sws2apps-docs,final 30 days,6,4,6.9,7.9,,False,,18.0,-4.0,0.9,0.08,6.8,0.09,14.25,0.0,1.5
+synthesizer-project/synthesizer,never stopped,16,16,,17.7,,False,,45.0,-1.5,0.96,0.0,5.66,0.02,1.3,0.0,6.5
+sysadminsmedia/homebox,never stopped,25,25,,26.6,,False,,46.0,-3.0,0.98,0.0,6.97,0.02,1.2,0.0,21.0
+talmolab/sleap,final 30 days,5,3,8.9,9.9,,False,,26.0,1.0,0.96,0.05,6.58,0.04,7.4,0.0,7.0
+talmolab/sleap-nn,stopped,4,1,4.9,6.9,,False,,18.0,-6.0,0.61,-0.17,7.55,0.39,19.2,0.0,1.0
+tari-project/tari,stopped,10,5,7.9,11.8,gemini-code-assist,False,,202.0,1.0,0.99,0.0,6.52,0.01,0.5,0.0,14.0
+tari-project/tari-ootle,stopped,8,2,6.9,9.9,gemini-code-assist,False,,74.0,-18.0,0.59,0.02,7.36,0.3,17.7,1.0,7.0
+tari-project/wallet-android,stopped,1,0,3.0,3.0,,False,,,,,,,,,,
+tegnike/aituber-kit,never stopped,9,9,,25.6,,False,,24.0,-1.0,0.94,0.0,5.22,0.0,2.6,0.0,2.0
+tegojs/tego,never stopped,10,10,,8.9,,False,,153.0,-45.0,0.98,-0.03,4.52,0.02,0.9,0.0,6.0
+tekdi/shiksha-middleware,never stopped,1,1,,3.0,,False,,62.0,4.0,1.0,0.0,3.37,0.0,5.0,0.0,6.0
+tekdi/user-microservice,never stopped,9,9,,10.8,,False,gemini-code-assist,16.0,-2.0,1.0,0.0,1.55,0.0,8.7,0.0,2.0
+templar-labs/templar,never stopped,1,1,,3.0,,False,,50.0,-22.0,0.86,0.0,3.93,0.08,4.3,0.0,6.0
+teruteru214/instantcard,never stopped,3,3,,4.9,,False,,26.0,-10.0,0.96,0.05,8.0,0.0,5.6,0.0,1.0
+testpress/android-sdk,stopped,4,0,3.0,5.9,gemini-code-assist,False,,,,,,,,,,
+testpress/design,stopped,4,0,3.0,5.9,gemini-code-assist,False,,,,,,,,,,
+testsigmahq/testsigma-addons,never stopped,16,16,,17.7,,False,,53.5,-4.0,1.0,0.0,8.46,0.0,2.35,0.0,2.0
+testsigmahq/testsigma-docs,never stopped,17,17,,18.7,,False,,60.0,2.0,0.91,-0.02,4.09,0.05,2.1,0.0,3.0
+teutonet/teutonet-helm-charts,never stopped,16,16,,17.7,,False,gemini-code-assist,73.5,1.5,0.9,-0.0,2.9,0.1,1.15,2.0,6.0
+theinterfold/interfold,never stopped,18,18,,23.7,,False,,101.0,7.5,0.96,-0.01,9.16,0.03,1.15,1.0,7.5
+themesberg/flowbite-react,never stopped,6,6,,23.7,,False,,17.5,-5.5,0.98,0.0,3.34,0.02,4.3,0.0,7.5
+themesberg/flowbite-svelte,never stopped,18,18,,19.7,,False,,26.0,1.0,1.0,0.0,2.74,0.0,4.35,0.0,12.0
+theopenco/llmgateway,never stopped,13,13,,14.8,,False,copilot-pull-request-reviewer,410.0,44.0,0.95,0.02,4.14,0.04,0.1,1.0,8.0
+thirdweb-dev/insight,never stopped,3,3,,4.9,,False,,62.0,10.0,0.89,0.09,5.2,0.1,2.6,0.0,4.0
+thongdanghoang/greenbuildings,never stopped,8,8,,6.9,,False,,93.5,27.0,0.92,-0.02,11.85,0.06,0.3,0.0,4.0
+timewave-computer/valence-protocol,stopped,2,0,3.0,3.9,gemini-code-assist,False,,,,,,,,,,
+tinyauthapp/tinyauth,never stopped,14,14,,15.8,,False,,36.5,-1.0,1.0,0.0,6.66,0.0,2.25,0.0,10.5
+tisnik/test-dependabot-no-devs,never stopped,6,6,,7.9,,False,,40.5,-14.0,1.0,0.0,12.06,0.0,9.15,0.0,1.0
+tktcorporation/vrchat-albums,never stopped,40,40,,23.7,,False,copilot-pull-request-reviewer,61.0,1.5,0.88,0.02,3.47,0.11,1.85,0.0,1.0
+tolgee/tolgee-platform,never stopped,15,15,,16.8,,False,,91.0,2.0,0.97,0.0,5.54,0.02,0.7,0.0,13.0
+topoteretes/cognee,stopped,27,9,12.8,32.5,,False,,25.0,1.0,0.89,-0.03,15.43,0.11,1.8,0.0,4.0
+tphakala/birdnet-go,never stopped,23,23,,28.6,,False,"copilot-pull-request-reviewer, gemini-code-assist",201.0,9.0,0.97,0.0,6.77,0.03,0.6,1.0,7.0
+traceloop/openllmetry,never stopped,12,12,,13.8,,False,,106.5,-0.5,0.97,0.01,6.16,0.02,0.3,0.0,40.5
+trueberryless/blog,never stopped,3,3,,7.9,,False,,26.0,-4.0,0.94,0.0,7.14,0.0,8.4,0.0,1.0
+tryAGI/Cohere,never stopped,9,9,,10.8,,False,,38.0,-3.0,0.73,0.03,2.29,0.27,4.6,0.0,1.0
+tryAGI/ElevenLabs,never stopped,5,5,,6.9,,False,,36.0,6.0,0.72,0.09,7.54,0.28,2.0,0.0,1.0
+tryAGI/Instill-AI,never stopped,8,8,,9.9,,False,,39.5,-3.5,0.92,0.0,1.74,0.08,5.35,0.0,1.0
+tryAGI/Jina,final 30 days,8,2,4.9,9.9,,False,,66.0,-49.0,0.69,-0.19,1.94,0.18,17.95,0.0,1.0
+tryAGI/LangChain,never stopped,1,1,,3.0,,False,,79.0,-35.0,0.97,0.04,2.75,0.01,5.9,0.0,10.0
+tryAGI/LangChain.Providers,never stopped,3,3,,4.9,,False,,19.0,-9.0,0.93,-0.11,3.83,0.05,4.5,0.0,5.0
+tryAGI/LangSmith,never stopped,9,9,,10.8,,False,,44.0,-6.0,0.85,0.03,2.11,0.15,2.8,0.0,1.0
+tryAGI/Ultravox,never stopped,5,5,,6.9,,False,,40.0,-3.0,0.88,-0.02,1.87,0.1,2.5,0.0,1.0
+trycompai/comp,stopped,1,0,3.0,3.0,copilot-pull-request-reviewer,False,,,,,,,,,,
+tsinis/sealed_world,never stopped,13,13,,14.8,,False,copilot-pull-request-reviewer,18.0,0.0,0.92,0.0,11.63,0.08,8.4,1.0,1.0
+ttizze/evame,never stopped,32,32,,17.7,,False,greptile-apps,97.0,12.5,0.89,0.03,3.36,0.07,0.7,0.0,1.0
+ttoss/ttoss,stopped,15,11,13.8,16.8,copilot-pull-request-reviewer,False,,30.0,2.0,0.97,0.0,4.55,0.03,1.1,0.0,4.0
+tutur3u/platform,never stopped,22,22,,23.7,,False,"copilot-pull-request-reviewer, gemini-code-assist",172.0,-10.0,0.94,-0.02,13.66,0.06,0.2,2.0,6.0
+typeorm/typeorm,stopped,4,1,3.9,5.9,,False,,58.0,-10.0,0.97,-0.08,4.23,0.02,0.2,0.0,33.0
+ucdjs/ucd,final 30 days,8,7,9.9,9.9,,False,greptile-apps,79.0,-7.0,0.91,0.0,4.44,0.08,3.0,1.0,1.0
+uilibs/uiprotect,never stopped,17,17,,26.6,,False,copilot-pull-request-reviewer,21.0,3.0,0.93,0.0,3.23,0.06,2.9,1.0,3.0
+umijs/umi,final 30 days,1,0,3.0,3.0,,False,,,,,,,,,,
+una-auxme/paf,final 30 days,4,3,16.8,16.8,,False,,19.0,-7.0,0.88,0.17,7.52,0.12,7.3,1.0,8.0
+una-ui/una-ui,never stopped,4,4,,5.9,,False,,25.0,-2.0,0.94,-0.02,5.65,0.04,1.4,0.0,4.0
+unclecode/crawl4ai,stopped,4,1,3.9,5.9,,False,,41.0,-11.0,0.95,-0.03,3.46,0.05,1.3,0.0,39.0
+united-manufacturing-hub/benthos-umh,never stopped,3,3,,4.9,,False,,51.0,-3.0,0.96,-0.03,4.19,0.02,1.0,0.0,5.0
+united-manufacturing-hub/united-manufacturing-hub,never stopped,16,16,,17.7,,False,,81.5,-3.0,0.99,0.0,7.02,0.01,0.85,0.0,6.0
+unkeyed/marketing,never stopped,3,3,,8.9,,False,,17.0,-4.0,1.0,0.07,7.0,0.0,42.8,0.0,5.0
+unknowIfGuestInDream/javafxTool,never stopped,9,9,,10.8,,False,,28.0,-3.0,1.0,0.0,3.61,0.0,1.7,1.0,1.0
+unodb-dev/unodb,never stopped,5,5,,20.7,,False,,27.0,8.0,1.0,-0.0,7.58,0.0,2.3,0.0,2.0
+unraid/api,never stopped,20,20,,21.7,,False,,98.5,0.5,0.99,0.0,9.72,0.01,1.05,0.0,5.5
+unraid/docs,final 30 days,19,2,4.9,20.7,,False,,17.5,-0.5,0.92,-0.18,2.26,0.08,2.55,0.0,6.5
+unraid/webgui,never stopped,17,17,,18.7,,False,,74.0,-1.0,0.97,0.01,4.16,0.02,0.9,0.0,12.0
+utopia-php/database,never stopped,13,13,,14.8,,False,"copilot-pull-request-reviewer, greptile-apps",59.0,-4.0,0.94,-0.03,6.14,0.04,0.9,1.0,9.0
+uzh-bf/klicker-uzh,never stopped,21,21,,24.6,,False,"copilot-pull-request-reviewer, greptile-apps",52.0,3.0,0.94,0.0,5.63,0.06,2.2,2.0,3.0
+vasiliadi/ai-summarizer-telegram-bot,never stopped,21,21,,22.7,,False,,28.0,-1.0,0.94,0.02,2.35,0.05,2.7,0.0,1.0
+vatis-project/vatis,never stopped,1,1,,3.0,,False,,155.0,-9.0,0.87,-0.02,2.53,0.12,3.1,0.0,2.0
+vbpf/prevail,never stopped,15,15,,23.7,,False,,43.0,-7.0,1.0,0.0,10.8,0.0,2.4,0.0,4.0
+vdaas/vald,never stopped,22,22,,28.6,,False,copilot-pull-request-reviewer,44.0,5.5,0.94,0.0,12.9,0.06,0.4,1.0,8.0
+vechain/vechain-sdk-js,never stopped,8,8,,9.9,,False,,33.5,-3.5,1.0,0.0,4.8,0.0,2.95,0.0,7.0
+vendurehq/vendure,never stopped,12,12,,13.8,,False,,143.5,0.0,0.98,0.0,3.8,0.02,0.5,0.0,40.5
+verifywise-ai/verifywise,stopped,9,5,7.9,10.8,,False,,303.0,4.0,0.97,-0.01,5.15,0.03,0.1,0.0,15.0
+versini-org/node-cli,final 30 days,3,2,4.9,4.9,,False,,56.5,-25.5,0.56,-0.04,4.31,0.42,4.35,0.0,1.0
+vibinex/vibinex-server,never stopped,10,10,,32.5,,False,,51.5,1.0,0.9,0.02,6.14,0.09,2.25,0.0,3.0
+vicb/flyXC,never stopped,9,9,,26.6,,False,,14.0,-1.0,0.9,-0.02,3.2,0.1,7.1,1.0,1.0
+visitscotland/dot-com-brxm,never stopped,15,15,,16.8,,False,,32.0,-1.0,0.96,0.0,8.87,0.03,2.9,0.0,7.0
+visitscotland/vs-component-library,never stopped,13,13,,14.8,,False,,42.0,0.0,0.97,0.0,6.02,0.03,1.9,0.0,5.0
+vlayer-xyz/vlayer,never stopped,4,4,,5.9,,False,,196.0,-75.5,0.98,0.02,2.84,0.02,1.9,0.5,24.0
+voxel51/fiftyone,never stopped,22,22,,24.6,,False,,21.5,1.5,0.88,0.01,9.17,0.11,2.05,0.0,9.0
+vuejs/core,never stopped,14,14,,15.8,,False,,83.0,1.0,0.98,0.01,2.22,0.0,0.95,1.0,41.0
+vultisig/app-marketplace,never stopped,2,2,,3.9,,False,,45.5,13.5,1.0,0.0,5.22,0.0,2.05,1.0,4.5
+vultisig/plugin,never stopped,1,1,,3.0,,False,,84.0,-6.0,0.96,0.07,6.09,0.04,0.9,1.0,8.0
+vultisig/vultisig-windows,never stopped,16,16,,17.7,,False,,321.0,12.5,0.99,0.0,4.72,0.01,0.1,0.0,9.5
+vybestack/llxprt-code,never stopped,7,7,,8.9,,False,,336.0,4.0,0.98,-0.01,10.4,0.01,0.6,0.0,4.0
+wailsapp/wails,final 30 days,29,0,3.0,32.5,,False,,,,,,,,,,
+wandb/helm-charts,never stopped,17,17,,18.7,,False,,45.0,-1.0,0.96,0.0,3.96,0.04,1.8,0.0,15.0
+weDevsOfficial/wp-user-frontend,stopped,19,16,20.7,22.7,,False,,45.5,1.0,0.99,0.0,5.72,0.0,1.55,0.5,4.0
+weareinreach/InReach,final 30 days,1,0,3.0,3.0,,False,,,,,,,,,,
+webex/webex-js-sdk,stopped,9,5,7.9,10.8,,False,,105.0,10.0,1.0,0.0,4.47,0.0,0.1,0.0,33.0
+weibaohui/k8m,never stopped,6,6,,7.9,,False,,68.0,0.5,0.96,0.02,4.89,0.04,2.2,0.0,5.0
+wepublish/wepublish,stopped,1,0,3.0,3.0,,False,,,,,,,,,,
+wirenboard/wb-mqtt-serial,stopped,3,0,3.0,4.9,,False,,,,,,,,,,
+wirenboard/website,stopped,2,0,3.0,4.9,,False,,,,,,,,,,
+wonderwhy-er/DesktopCommanderMCP,never stopped,14,14,,15.8,,False,,46.5,2.5,1.0,0.0,5.44,0.0,0.65,1.0,13.0
+writer/writer-framework,never stopped,4,4,,5.9,,False,,124.0,-21.5,0.96,-0.01,4.26,0.04,0.75,0.0,9.5
+wt-xyz/starboard,never stopped,2,2,,3.9,,False,,35.0,-1.0,0.88,0.1,16.84,0.12,2.05,0.0,8.5
+wundergraph/graphql-go-tools,never stopped,12,12,,13.8,,False,,68.0,-1.0,0.98,0.0,4.59,0.0,1.05,0.0,11.5
+wzc520pyfm/ant-design-x-vue,never stopped,5,5,,7.9,,False,,70.0,-19.0,0.99,0.0,2.62,0.01,2.8,1.0,13.0
+xcelencia/el-nino-map,final 30 days,4,3,7.9,7.9,,False,,53.0,13.0,0.94,0.03,3.08,0.06,5.6,0.0,1.0
+xmtp/xmtpd,stopped,6,3,5.9,7.9,,False,,103.0,17.0,0.91,0.02,5.19,0.08,0.6,0.0,7.0
+y-scope/clp,never stopped,21,21,,22.7,,False,,142.0,9.0,0.99,0.0,8.85,0.01,0.2,1.0,17.0
+y-scope/clp-ffi-js,never stopped,4,4,,6.9,,False,,16.0,-4.0,0.92,0.1,3.92,0.08,12.2,0.0,4.5
+y-scope/spider,never stopped,21,21,,22.7,,False,,40.0,-4.0,1.0,0.0,6.34,0.0,0.9,0.0,3.0
+y-scope/yscope-log-viewer,never stopped,9,9,,10.8,,False,,41.0,-2.0,0.96,0.0,7.3,0.04,0.4,0.0,7.0
+yamadashy/repomix,never stopped,19,19,,23.7,,False,"copilot-pull-request-reviewer, gemini-code-assist",97.0,-4.0,0.98,-0.02,3.21,0.01,1.6,2.0,14.0
+yenche123/liubai,never stopped,10,10,,11.8,,False,,37.0,-5.5,0.98,0.0,4.22,0.02,1.85,0.0,1.0
+yondako/yondako,never stopped,4,4,,5.9,,False,,31.0,6.0,0.86,-0.1,2.86,0.06,4.45,0.0,1.5
+yorkie-team/yorkie,never stopped,25,25,,26.6,,False,,68.0,-1.0,0.98,0.0,4.78,0.02,1.0,0.0,8.0
+yorkie-team/yorkie-android-sdk,never stopped,4,4,,16.8,,False,,19.0,4.5,1.0,0.0,7.4,0.0,1.15,0.0,1.0
+yorkie-team/yorkie-js-sdk,never stopped,23,23,,26.6,,False,,40.0,-2.0,1.0,0.0,4.15,0.0,2.1,0.0,6.0
+yshavit/mdq,final 30 days,1,0,3.0,3.0,,False,,,,,,,,,,
+zard-ui/zardui,never stopped,4,4,,9.9,,False,,52.0,2.5,0.88,-0.08,14.1,0.12,1.85,0.0,5.5
+zardoy/minecraft-web-client,never stopped,7,7,,17.7,,False,,20.0,-4.0,0.97,-0.06,6.0,0.03,5.2,0.0,6.0
+zenstackhq/zenstack-docs,never stopped,26,26,,29.6,,False,,29.0,-1.0,0.89,0.0,2.82,0.03,3.3,0.0,5.0
+zerocracy/judges-action,never stopped,3,3,,7.9,,False,,19.0,5.0,0.94,0.0,5.84,0.02,1.5,0.0,4.0
+zeta-chain/docs,never stopped,14,14,,15.8,,False,,38.5,-2.5,0.94,0.02,4.58,0.04,0.95,0.0,8.5
+zeta-chain/localnet,never stopped,1,1,,3.0,,False,,32.0,-12.0,0.97,-0.1,5.61,0.03,10.0,0.0,5.0
+zeta-chain/node,stopped,4,1,3.9,5.9,greptile-apps,False,greptile-apps,21.0,-3.0,0.81,0.14,2.94,0.19,9.5,1.0,5.0
+zlib-ng/zlib-ng,never stopped,20,20,,21.7,,False,,55.0,3.5,0.99,0.0,5.0,0.0,0.7,1.0,13.0
+zoonk/zoonk,stopped,4,1,5.9,7.9,,False,,17.0,-3.0,0.59,-1.0,4.7,0.0,82.8,1.0,2.0
