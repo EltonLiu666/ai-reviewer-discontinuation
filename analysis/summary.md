@@ -5,8 +5,24 @@ Repositories with at least one labelled window: 46
 - reviews stopped only in a final 30-day period (Transitional): 3
 - never stopped: 31
 
-Months from the start of sustained use to the first stop: median 10.9 (range 3.9-21.7).
-Switched to another AI reviewer when stopping: 4 of 12 (home-assistant/home-assistant.io: copilot-pull-request-reviewer; novuhq/novu: greptile-apps; promptfoo/promptfoo: copilot-pull-request-reviewer; zeta-chain/node: greptile-apps).
+
+## RQ1: when (months from the start of sustained use)
+
+Kaplan-Meier, 46 repositories, 12 stops, the rest censored at their last labelled window (observed 19.2 months, median):
+- still using after 6 months: 91.2%
+- still using after 12 months: 83.9%
+- still using after 18 months: 73.7%
+- still using after 24 months: 70.2%
+- median time to stop: not reached
+Among the 12 that stopped only: median 10.9 months (range 3.9-21.7; 3 months is the earliest detectable stop).
+Restarted (reviews back after the first 90-day silence): 0 of 12.
+
+## RQ1: switching
+
+- replaced (another AI reviewer appears when CodeRabbit stops): 4 of 12 (copilot-pull-request-reviewer 2, greptile-apps 2)
+- dropped (no new AI reviewer in the stop window): 8 of 12
+- added alongside (a second AI reviewer while CodeRabbit kept reviewing): 11 of 46 repositories
+Coverage-before-stop chart: 12 of 12 stopped repositories.
 
 ## RQ2: normal-use profile, stopped vs never stopped (one row per repository)
 
