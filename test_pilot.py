@@ -208,6 +208,66 @@ def main():
                  "prs_copilot-pull-request-reviewer.csv", "raw.json", "summary.txt",
                  "summary_copilot-pull-request-reviewer.txt"])
 
+    # 21. --since: downloading stops once PRs reach back before the date (no internet: fake GitHub pages)
+    def fake_github(pages):
+        """Replace requests.post with an answer per page of (createdAt dates, hasNextPage)."""
+        calls = []
+
+        class Answer:
+            status_code = 200
+
+            def __init__(self, page):
+                dates, more = pages[page]
+                nodes = [{"number": i, "createdAt": d} for i, d in enumerate(dates)]
+                self.body = {"data": {"repository": {
+                    "nameWithOwner": "test/synthetic", "isFork": False, "isArchived": False,
+                    "defaultBranchRef": {"name": "main"},
+                    "pullRequests": {"pageInfo": {"hasNextPage": more, "endCursor": str(page + 1)},
+                                     "nodes": nodes}}}}
+
+            def json(self):
+                return self.body
+
+        def post(url, json=None, headers=None, timeout=None):
+            page = int(json["variables"]["cursor"] or 0)
+            calls.append(page)
+            return Answer(page)
+        return post, calls
+
+    pages = {0: (["2026-11-20T00:00:00Z", "2026-06-01T00:00:00Z"], True),
+             1: (["2025-04-02T00:00:00Z", "2025-03-30T00:00:00Z"], True),
+             2: (["2024-12-01T00:00:00Z"], True),
+             3: (["2023-01-01T00:00:00Z"], False)}
+    def fetch(page_answers, **kwargs):
+        pilot.requests.post, calls = fake_github(page_answers)
+        with contextlib.redirect_stdout(io.StringIO()):          # keep the test output readable
+            raw = pilot.fetch_repo("test", "synthetic", "token", **kwargs)
+        return raw, calls
+
+    real_post = pilot.requests.post
+    try:
+        raw, calls = fetch(pages, max_prs=100, since="2025-04-01")
+        ok &= check("--since stops at the first page reaching before the date",
+                    (calls, len(raw["pull_requests"]), raw["hit_cap"], raw["stopped_at"]), ([0, 1], 4, True, "since"))
+        raw, calls = fetch(pages, max_prs=3, since="2020-01-01")
+        ok &= check("--max-prs still applies with --since", (raw["hit_cap"], raw["stopped_at"]), (True, "max_prs"))
+        raw, calls = fetch({0: (["2026-01-01T00:00:00Z", "2024-01-01T00:00:00Z"], False)}, max_prs=100, since="2025-04-01")
+        ok &= check("whole history downloaded: nothing cut", (raw["hit_cap"], raw["stopped_at"]), (False, None))
+        raw, calls = fetch(pages, max_prs=100)
+        ok &= check("without --since: everything up to --max-prs", (calls, raw["hit_cap"]), ([0, 1, 2, 3], False))
+    finally:
+        pilot.requests.post = real_post
+
+    # 22. The summary records the --since date and says where the download stopped
+    with tempfile.TemporaryDirectory() as tmp:
+        raw = make_raw(scenario(lambda d: ("coderabbitai",)))
+        raw.update(hit_cap=True, since="2025-01-01", stopped_at="since")
+        df = pilot.build_pr_table(raw, "coderabbitai")
+        result = pilot.label_pair(df, CUTOFF, True)
+        text = pilot.write_summary(Path(tmp) / "summary.txt", raw, df, result, pilot.features(df, result), "coderabbitai")
+    ok &= check("summary shows the --since date", ("Downloaded since:  2025-01-01" in text,
+                                                   "stopped at --since 2025-01-01" in text), (True, True))
+
     print("\nALL TESTS PASSED" if ok else "\nSOME TESTS FAILED")
     return ok
 

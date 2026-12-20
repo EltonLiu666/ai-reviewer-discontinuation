@@ -16,14 +16,26 @@ Which repositories (default):
 answers "Adoption not reached" (the download stopped inside the reviewer's first month), the
 repository is downloaded once more with double --max-prs (up to --max-prs-limit).
 
+--all labels EVERY repository in the candidates file(s), in file order, with no selection. Used for
+the CodAGE pairs (split_codage.py), whose files are already in random pair order. Their files have a
+"since" column: each repository is downloaded back to that date (pilot.py --since, up to
+--max-prs-limit PRs), and results go to output_codage/ and labels_codage.csv so the 46-repository
+pilot in output/ and labels.csv is never overwritten. If a date-limited download says "Adoption not
+reached" (sustained use already holds in the oldest month), the repository is downloaded once more
+WITHOUT the date limit (its whole history, up to --max-prs-limit). A rerun goes straight to that
+second download for repositories whose date-limited download already said so.
+
 At the end (and with --collect-only) every output/<repo>/summary.txt is read into labels.csv:
-one row per repository with its label, window dates and observation-window features.
+one row per repository with its label, window dates and observation-window features. If the
+candidates files have them, the pair and group columns are kept too (RQ3 keeps both repositories
+of a pair in the same cross-validation fold).
 
 Usage:
     python label_candidates.py --dry-run          # show the plan, download nothing
     python label_candidates.py                    # label the plan (needs GITHUB_TOKEN)
     python label_candidates.py --collect-only     # only rebuild labels.csv from output/
     python label_candidates.py --candidates candidates.csv candidates_2.csv   # several searches together
+    python label_candidates.py --candidates data/codage/codage_part1.csv --all    # one person's CodAGE part
 """
 
 import argparse
@@ -68,11 +80,52 @@ def select(cands, continued_per=2, include_unclear=False, max_prs_limit=20000, r
     return pd.concat(parts)[["repo", "status", "max_prs"]].reset_index(drop=True)
 
 
+def in_file_order(cands, max_prs_limit=20000):
+    """Every repository, in file order (--all). --max-prs is capped at the limit instead of leaving a
+    repository out, so a pair is never broken. Pure function, tested in test_label_candidates.py."""
+    plan = cands.dropna(subset=["max_prs_needed"]).copy()
+    plan["max_prs"] = plan["max_prs_needed"].map(max_prs_for).clip(upper=max_prs_limit)
+    if "since" in plan.columns:                  # download by date; the PR limit is only a safety cap
+        plan["max_prs"] = max_prs_limit
+        return plan[["repo", "status", "max_prs", "since"]].reset_index(drop=True)
+    return plan[["repo", "status", "max_prs"]].reset_index(drop=True)
+
+
+def output_paths(out, labels, by_date):
+    """Where results go: output_codage/ and labels_codage.csv for date-based (CodAGE) downloads unless
+    given, so the pilot's output/ and labels.csv are not overwritten. Tested in test_label_candidates.py."""
+    return (out or ("output_codage" if by_date else "output"),
+            labels or ("labels_codage.csv" if by_date else "labels.csv"))
+
+
 def retry_max_prs(label, max_prs, limit):
     """--max-prs for one more attempt, or None. Pure function, tested in test_label_candidates.py."""
     if label != RETRY_LABEL or max_prs >= limit:
         return None
     return min(max_prs * 2, limit)
+
+
+def next_attempt(label, max_prs, limit, since):
+    """(max_prs, since) for one more download after the first, or None. A date-limited download that
+    did not reach adoption is redone without the date; otherwise --max-prs doubles (retry_max_prs).
+    Pure function, tested in test_label_candidates.py."""
+    if label != RETRY_LABEL:
+        return None
+    if since:
+        return limit, None
+    more = retry_max_prs(label, max_prs, limit)
+    return (more, None) if more else None
+
+
+def first_since(out, repo, since):
+    """The date for the first download: None if an earlier run already got 'Adoption not reached'
+    with this same date, so the rerun goes straight to the whole history. Tested."""
+    summary = out_dir(out, repo) / "summary.txt"
+    if since and summary.exists():
+        row = parse_summary(summary.read_text(encoding="utf-8"))
+        if row.get("label") == RETRY_LABEL and row.get("since") == since:
+            return None
+    return since
 
 
 def out_dir(out, repo):
@@ -89,7 +142,7 @@ def already_done(out, repo):
 # ---------------------------------------------------------------------------
 # Reading pilot.py's summary.txt
 # ---------------------------------------------------------------------------
-FIELDS = {"Repository": "repo", "Data cut-off": "cutoff", "LABEL": "label", "Reason": "reason",
+FIELDS = {"Repository": "repo", "Data cut-off": "cutoff", "Downloaded since": "since", "LABEL": "label", "Reason": "reason",
           "Switched": "switched", "First review": "first_review", "Adoption": "adoption",
           "Prediction point": "prediction_point", "Outcome window end": "outcome_end"}
 
@@ -132,8 +185,11 @@ def read_candidates(paths):
 def collect(out, candidates_csvs, labels_csv):
     rows = []
     for summary in sorted(Path(out).glob("*/summary.txt")):
-        row = parse_summary(summary.read_text())
+        row = parse_summary(summary.read_text(encoding="utf-8"))
         if row.get("repo"):
+            # the name we asked for (the folder name). repo is GitHub's CURRENT name, which differs
+            # for renamed repositories (cosmos/ibc-go is now lfdt-ibc/ibc-go)
+            row["requested_repo"] = summary.parent.name.replace("__", "/", 1)
             rows.append(row)
     df = pd.DataFrame(rows)
     if df.empty:
@@ -141,8 +197,9 @@ def collect(out, candidates_csvs, labels_csv):
         return df
     screened = read_candidates(candidates_csvs)
     if not screened.empty:
-        screened = screened[["repo", "status"]].rename(columns={"status": "screening_status"})
-        df = df.merge(screened, on="repo", how="left")
+        keep = ["repo", "status"] + [c for c in ("pair", "group") if c in screened.columns]
+        screened = screened[keep].rename(columns={"status": "screening_status", "repo": "requested_repo"})
+        df = df.merge(screened, on="requested_repo", how="left")
     df.to_csv(labels_csv, index=False)
     print(f"\n{len(df)} repositories in {labels_csv}:")
     print(df["label"].value_counts().to_string())
@@ -153,22 +210,23 @@ def collect(out, candidates_csvs, labels_csv):
 def main():
     parser = argparse.ArgumentParser(description="Run pilot.py on candidate repositories and collect labels")
     parser.add_argument("--candidates", nargs="+", default=["candidates.csv"], help="one or more candidates files")
-    parser.add_argument("--out", default="output", help="pilot.py output folder")
-    parser.add_argument("--labels", default="labels.csv", help="collected labels")
+    parser.add_argument("--out", help="pilot.py output folder (default output/, or output_codage/ for --since files)")
+    parser.add_argument("--labels", help="collected labels (default labels.csv, or labels_codage.csv)")
     parser.add_argument("--continued-per", type=int, default=2, help="continued candidates per Discontinued one")
     parser.add_argument("--random-continued", action="store_true", help="pick continued candidates at random (seed 42)")
     parser.add_argument("--include-unclear", action="store_true", help="also label 'unclear' candidates")
     parser.add_argument("--max-prs-limit", type=int, default=20000, help="leave out repositories needing more PRs")
     parser.add_argument("--repos", nargs="+", help="label exactly these owner/name repositories instead")
+    parser.add_argument("--all", action="store_true", help="label every repository in the candidates file(s), in file order")
     parser.add_argument("--dry-run", action="store_true", help="show the plan only")
     parser.add_argument("--collect-only", action="store_true", help="only rebuild labels.csv from output/")
     args = parser.parse_args()
 
+    cands = read_candidates(args.candidates)
+    args.out, args.labels = output_paths(args.out, args.labels, "since" in cands.columns)
     if args.collect_only:
         collect(args.out, args.candidates, args.labels)
         return
-
-    cands = read_candidates(args.candidates)
     if args.repos:
         plan = cands[cands["repo"].isin(args.repos)].copy()
         plan["max_prs"] = plan["max_prs_needed"].map(max_prs_for)
@@ -176,14 +234,19 @@ def main():
         if missing:
             sys.exit(f"Not in {', '.join(args.candidates)}: {', '.join(sorted(missing))}")
         plan = plan[["repo", "status", "max_prs"]].reset_index(drop=True)
+    elif args.all:
+        plan = in_file_order(cands, args.max_prs_limit)
     else:
         plan = select(cands, args.continued_per, args.include_unclear, args.max_prs_limit, args.random_continued)
     plan["done"] = [already_done(args.out, r) for r in plan["repo"]]
 
     todo = plan[~plan["done"]]
+    size = ("each downloaded back to its since date" if "since" in plan.columns
+            else f"{int(todo['max_prs'].sum())} PRs to download at most")
     print(f"Plan: {len(plan)} repositories ({(plan['status'] == DISCONTINUED).sum()} Discontinued candidates), "
-          f"{len(todo)} still to label, {int(todo['max_prs'].sum())} PRs to download at most.")
+          f"{len(todo)} still to label, {size}.")
     print(plan.to_string(index=False))
+    print(f"Saving to {args.out}/ and {args.labels}")
     if args.dry_run:
         return
     if not os.environ.get("GITHUB_TOKEN"):
@@ -192,24 +255,35 @@ def main():
     log_path = Path(args.out) / "label_candidates.log"
     log_path.parent.mkdir(parents=True, exist_ok=True)
     for i, row in enumerate(todo.itertuples(), 1):
+        since = getattr(row, "since", None)
+        since = first_since(args.out, row.repo, since if isinstance(since, str) and since else None)
         max_prs, attempt = row.max_prs, 0
         while max_prs:
             attempt += 1
-            print(f"\n[{i}/{len(todo)}] {row.repo} ({row.status}), --max-prs {max_prs} ...", flush=True)
+            limit = f"--since {since}" if since else f"--max-prs {max_prs}"
+            print(f"\n[{i}/{len(todo)}] {row.repo} ({row.status}), {limit} ...", flush=True)
             started = datetime.now()
-            result = subprocess.run([sys.executable, "pilot.py", "--repo", row.repo, "--max-prs", str(max_prs),
-                                     "--out", args.out], capture_output=True, text=True)
+            command = [sys.executable, "pilot.py", "--repo", row.repo, "--max-prs", str(max_prs), "--out", args.out]
+            if since:
+                command += ["--since", since]
+            result = subprocess.run(command, capture_output=True, text=True)
             minutes = (datetime.now() - started).total_seconds() / 60
             summary = out_dir(args.out, row.repo) / "summary.txt"
+            note = ""
             if result.returncode == 0 and summary.exists():
-                label = parse_summary(summary.read_text()).get("label")
-                message = f"{row.repo}: {label} (--max-prs {max_prs}, {minutes:.1f} min)"
-                max_prs = retry_max_prs(label, max_prs, args.max_prs_limit) if attempt == 1 else None
+                label = parse_summary(summary.read_text(encoding="utf-8")).get("label")
+                message = f"{row.repo}: {label} ({limit}, {minutes:.1f} min)"
+                again = next_attempt(label, max_prs, args.max_prs_limit, since) if attempt == 1 else None
+                if again:
+                    note = "  -> retrying without the date limit" if since else "  -> retrying with a larger --max-prs"
+                    max_prs, since = again
+                else:
+                    max_prs = None
             else:
                 error = (result.stderr or result.stdout).strip().splitlines()[-1:] or ["unknown error"]
                 message = f"{row.repo}: FAILED ({minutes:.1f} min): {error[0]}"
                 max_prs = None
-            print("  " + message + ("  -> retrying with a larger --max-prs" if max_prs else ""), flush=True)
+            print("  " + message + note, flush=True)
             with open(log_path, "a") as log:
                 log.write(f"{datetime.now():%Y-%m-%d %H:%M} {message}\n")
 

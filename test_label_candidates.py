@@ -97,6 +97,56 @@ def main():
         ok &= check("several candidates files", (both["repo"].tolist(), both.set_index("repo").loc["b/2", "status"]),
                     (["a/1", "b/2", "c/3"], lc.CONTINUED))
 
+    # 8. --all: every repository in file order, --max-prs capped at the limit (no repository dropped)
+    cands = pd.DataFrame({"repo": ["z/1", "a/2", "m/3"], "status": [lc.DISCONTINUED, lc.CONTINUED, lc.CONTINUED],
+                          "max_prs_needed": [100, 50000, 300]})
+    plan = lc.in_file_order(cands)
+    ok &= check("--all keeps file order", plan["repo"].tolist(), ["z/1", "a/2", "m/3"])
+    ok &= check("--all caps instead of dropping", plan["max_prs"].tolist(), [lc.max_prs_for(100), 20000, lc.max_prs_for(300)])
+
+    # 8b. Files with a since column: download by date, the PR limit only as a safety cap
+    cands["since"] = ["2025-01-01", "2024-06-01", "2025-03-01"]
+    plan = lc.in_file_order(cands)
+    ok &= check("--all with since: date kept, limit as cap",
+                (plan["since"].tolist(), plan["max_prs"].tolist()), (["2025-01-01", "2024-06-01", "2025-03-01"], [20000] * 3))
+    ok &= check("CodAGE results never overwrite the pilot's",
+                [lc.output_paths(None, None, True), lc.output_paths(None, None, False), lc.output_paths("x", "y.csv", True)],
+                [("output_codage", "labels_codage.csv"), ("output", "labels.csv"), ("x", "y.csv")])
+
+    # 8c. "Adoption not reached" with a date: once more without it; without a date: double --max-prs
+    ok &= check("next attempt", [lc.next_attempt("Adoption not reached", 20000, 20000, "2025-01-01"),
+                                 lc.next_attempt("Adoption not reached", 402, 20000, None),
+                                 lc.next_attempt("Adoption not reached", 20000, 20000, None),
+                                 lc.next_attempt("Continued", 20000, 20000, "2025-01-01")],
+                [(20000, None), (804, None), None, None])
+    with tempfile.TemporaryDirectory() as tmp:
+        for repo, label in [("r/redo", "Adoption not reached"), ("r/done", "Continued")]:
+            d = lc.out_dir(tmp, repo)
+            d.mkdir(parents=True)
+            (d / "summary.txt").write_text(f"Repository:        {repo}\nDownloaded since:  2025-01-01\nLABEL:             {label}\n")
+        ok &= check("a rerun skips the date that already failed",
+                    [lc.first_since(tmp, "r/redo", "2025-01-01"), lc.first_since(tmp, "r/redo", "2024-01-01"),
+                     lc.first_since(tmp, "r/done", "2025-01-01"), lc.first_since(tmp, "r/new", "2025-01-01")],
+                    [None, "2024-01-01", "2025-01-01", "2025-01-01"])
+
+    # 9. collect keeps pair and group from the candidates file
+    with tempfile.TemporaryDirectory() as tmp:
+        d = lc.out_dir(tmp, "p/one")
+        d.mkdir(parents=True)
+        (d / "summary.txt").write_text("Repository:        p/one\nLABEL:             Discontinued\n")
+        cfile = Path(tmp) / "part.csv"
+        pd.DataFrame({"repo": ["p/one"], "status": [lc.DISCONTINUED], "max_prs_needed": [10],
+                      "pair": [7], "group": ["stopped"]}).to_csv(cfile, index=False)
+        renamed = lc.out_dir(tmp, "old/name")                      # GitHub now calls it new/name
+        renamed.mkdir(parents=True)
+        (renamed / "summary.txt").write_text("Repository:        new/name\nLABEL:             Continued\n")
+        pd.DataFrame({"repo": ["p/one", "old/name"], "status": [lc.DISCONTINUED, lc.CONTINUED], "max_prs_needed": [10, 10],
+                      "pair": [7, 7], "group": ["stopped", "active"]}).to_csv(cfile, index=False)
+        df = lc.collect(tmp, [cfile], Path(tmp) / "labels.csv").set_index("requested_repo")
+        ok &= check("collect keeps pair and group", (int(df.loc["p/one", "pair"]), df.loc["p/one", "group"]), (7, "stopped"))
+        ok &= check("renamed repository matched by the name we asked for",
+                    (df.loc["old/name", "repo"], df.loc["old/name", "group"]), ("new/name", "active"))
+
     print("\nALL TESTS PASSED" if ok else "\nSOME TESTS FAILED")
     return ok
 

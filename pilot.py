@@ -107,10 +107,16 @@ query($owner: String!, $name: String!, $cursor: String, $pageSize: Int!) {
 # ---------------------------------------------------------------------------
 # Step 1: download
 # ---------------------------------------------------------------------------
-def fetch_repo(owner, name, token, max_prs):
-    """Download up to max_prs PRs (newest first) with their reviews and comments."""
+def fetch_repo(owner, name, token, max_prs, since=None):
+    """Download up to max_prs PRs (newest first) with their reviews and comments.
+
+    since ('YYYY-MM-DD'): also stop once the downloaded PRs reach back before that date. Used for the
+    CodAGE pairs, whose adoption month is known: a repository that kept getting PRs after it stopped
+    using the reviewer is still downloaded back to its adoption, which a fixed --max-prs could miss.
+    Either way the history is cut, so hit_cap is True and label_pair still reports
+    "Adoption not reached" if sustained use already holds in the oldest downloaded month."""
     headers = {"Authorization": f"bearer {token}"}
-    prs, cursor, repo_info, hit_cap = [], None, None, False
+    prs, cursor, repo_info, hit_cap, stopped_at = [], None, None, False, None
 
     while True:
         variables = {"owner": owner, "name": name, "cursor": cursor, "pageSize": PAGE_SIZE}
@@ -144,9 +150,13 @@ def fetch_repo(owner, name, token, max_prs):
         print(f"  downloaded {len(prs)} PRs ...")
 
         if not conn["pageInfo"]["hasNextPage"]:
+            break                                      # the whole history: nothing was cut
+        # createdAt looks like 2025-03-14T09:12:00Z, so comparing it as text with 'YYYY-MM-DD' works
+        if since and prs and prs[-1]["createdAt"] < since:
+            hit_cap, stopped_at = True, "since"
             break
         if len(prs) >= max_prs:
-            hit_cap = True
+            hit_cap, stopped_at = True, "max_prs"
             break
         cursor = conn["pageInfo"]["endCursor"]
 
@@ -154,6 +164,8 @@ def fetch_repo(owner, name, token, max_prs):
         "repo": repo_info,
         "fetched_at": datetime.now(timezone.utc).isoformat(),
         "hit_cap": hit_cap,
+        "since": since,
+        "stopped_at": stopped_at,
         "pull_requests": prs[:max_prs],
     }
 
@@ -462,6 +474,10 @@ def write_summary(path, raw, df, result, feats, reviewer):
         f"Repository:        {raw['repo']['name_with_owner']}",
         f"Reviewer:          {reviewer} ({KNOWN_AI_REVIEWERS.get(reviewer, 'unknown')})",
         f"Data cut-off:      {raw['fetched_at'][:10]}",
+    ]
+    if raw.get("since"):
+        lines.append(f"Downloaded since:  {raw['since']}")
+    lines += [
         f"PRs downloaded:    {len(df)}  (eligible: {int(df['eligible'].sum()) if len(df) else 0})",
         f"PRs reviewed:      {int(df['reviewed'].sum()) if len(df) else 0}",
         "",
@@ -479,8 +495,9 @@ def write_summary(path, raw, df, result, feats, reviewer):
     lines += [f"  {key:26s} {value}" for key, value in feats.items()]
     warnings = []
     if raw.get("hit_cap"):
-        warnings.append("Download stopped at --max-prs; reviews on PRs older than the oldest downloaded "
-                        "PR are not seen, so 'First review' may be earlier. Rerun with a larger --max-prs.")
+        where = f"--since {raw['since']}" if raw.get("stopped_at") == "since" else "--max-prs"
+        warnings.append(f"Download stopped at {where}; reviews on PRs older than the oldest downloaded "
+                        "PR are not seen, so 'First review' may be earlier.")
     if raw["repo"]["is_fork"] or raw["repo"]["is_archived"]:
         warnings.append("Repository is a fork or archived; Section 4.b would exclude it.")
     if warnings:
@@ -496,12 +513,18 @@ def main():
     parser.add_argument("--repo", required=True, help="owner/name, e.g. NousResearch/hermes-agent")
     parser.add_argument("--reviewer", default=DEFAULT_REVIEWER, help="reviewer login without [bot]")
     parser.add_argument("--max-prs", type=int, default=1500, help="maximum PRs to download (newest first)")
+    parser.add_argument("--since", help="also stop downloading once PRs are older than this date (YYYY-MM-DD)")
     parser.add_argument("--offline", action="store_true", help="reuse output/<repo>/raw.json instead of downloading")
     parser.add_argument("--out", default="output", help="output folder")
     args = parser.parse_args()
 
     if "/" not in args.repo:
         sys.exit("--repo must look like owner/name")
+    if args.since:
+        try:
+            datetime.strptime(args.since, "%Y-%m-%d")
+        except ValueError:
+            sys.exit("--since must look like YYYY-MM-DD")
     owner, name = args.repo.split("/", 1)
     reviewer = args.reviewer.lower().replace("[bot]", "")
     out_dir = Path(args.out) / f"{owner}__{name}"
@@ -523,7 +546,7 @@ def main():
         if not token:
             sys.exit('Set a token first, e.g. in PowerShell:  $env:GITHUB_TOKEN = "ghp_..."')
         print(f"Downloading PRs from {args.repo} ...")
-        raw = fetch_repo(owner, name, token, args.max_prs)
+        raw = fetch_repo(owner, name, token, args.max_prs, args.since)
         out_dir.mkdir(parents=True, exist_ok=True)
         raw_path.write_text(json.dumps(raw), encoding="utf-8")
 
