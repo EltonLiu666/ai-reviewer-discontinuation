@@ -1,0 +1,12 @@
+feature,importance
+days_since_last_review,0.139
+comments_per_reviewed_pr,0.124
+coverage_second_half,0.12
+coverage_trend,0.118
+pr_count,0.11
+pr_trend,0.094
+contributors,0.089
+review_coverage,0.086
+skipped_review_rate,0.056
+coverage_first_half,0.048
+other_ai_reviewers,0.017
