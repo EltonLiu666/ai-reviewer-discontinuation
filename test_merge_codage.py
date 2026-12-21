@@ -50,6 +50,13 @@ def main():
             word = ["one", "two", "three", "four", "five"][pair - 1]
             rows += [(f"s/{word}", "DISCONTINUED CANDIDATE", 300, "2025-01-01", pair, "stopped"),
                      (f"a/{word}", "continued candidate", 300, "2025-01-01", pair, "active")]
+        # pairs 6 and 7: CodAGE lists one repository twice (s/six and S/Six), once in each pair
+        rows += [("s/six", "DISCONTINUED CANDIDATE", 300, "2025-01-01", 6, "stopped"),
+                 ("a/six", "continued candidate", 300, "2025-01-01", 6, "active"),
+                 ("s/seven", "DISCONTINUED CANDIDATE", 300, "2025-01-01", 7, "stopped"),
+                 ("S/Six", "continued candidate", 300, "2025-01-01", 7, "active")]
+        for repo in ("s/six", "a/six", "s/seven"):
+            summary(out, repo, repo, "Continued")
         cands = pd.DataFrame(rows, columns=["repo", "status", "max_prs_needed", "since", "pair", "group"])
         cands.to_csv(data / "codage_part1.csv", index=False)
 
@@ -59,9 +66,12 @@ def main():
                                  ["s/one", "s/two", "a/three", "s/four", "s/five", "a/one", "s/three"]],
                     ["downloaded", "deleted or private", "not downloaded", "adoption not reached",
                      "download failed", "downloaded", "downloaded"])
-        # 2. Complete pairs: both repositories downloaded
+        # 2. Duplicate names (capitals ignored) are left out with their pairs; complete = both downloaded
+        ok &= check("duplicate names found", sorted(mc.duplicate_names(cands)), ["S/Six", "s/six"])
         pairs = mc.pair_table(cands, summaries, failures)
         ok &= check("complete pairs", pairs.loc[pairs["complete"], "pair"].tolist(), [1])
+        ok &= check("duplicate name status", pairs.set_index("pair").loc[[6, 7], ["stopped_status", "active_status"]].values.tolist(),
+                    [["duplicate name", "downloaded"], ["downloaded", "duplicate name"]])
 
         # 3. Windows: matched to pairs through the requested name (renamed repo), incomplete pairs dropped
         samples = pd.DataFrame({"repo": ["new/one", "new/one", "a/one", "a/two", "s/four"],
@@ -81,7 +91,8 @@ def main():
             print(run.stderr)
         else:
             ok &= check("outputs", (len(pd.read_csv(Path(tmp) / "pairs_codage.csv")),
-                                    len(pd.read_csv(Path(tmp) / "samples_codage_pairs.csv"))), (5, 3))
+                                    len(pd.read_csv(Path(tmp) / "samples_codage_pairs.csv"))), (7, 3))
+            ok &= check("reports duplicate names", "Duplicate names (same repository twice in CodAGE): 2" in run.stdout, True)
             ok &= check("reports renamed repositories", "Renamed since CodAGE (matched by the name we asked for): 1" in run.stdout, True)
 
     print("\nALL TESTS PASSED" if ok else "\nSOME TESTS FAILED")

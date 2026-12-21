@@ -16,6 +16,11 @@ made samples_codage.csv:
        not downloaded             no summary and no log line (not reached before the data freeze)
        adoption not reached       sustained use started before even the whole downloaded history
        no CodeRabbit reviews      no CodeRabbit review in the downloaded PRs (e.g. archived, 0 PRs)
+       duplicate name             CodAGE lists the same repository under two capitalisations (GitHub
+                                  names are case-insensitive), e.g. sweetmantech/IN_PROCESS (stopped)
+                                  and sweetmantech/in_process (active). Its activity was split in two,
+                                  and on macOS both names share one folder, so these repositories and
+                                  their pairs are left out.
    Logs: every output_codage/label_candidates*.log (rename each person's log when merging, e.g.
    label_candidates_part2.log, so they do not overwrite each other).
 
@@ -65,8 +70,16 @@ def read_failures(out):
     return failures
 
 
-def repo_status(repo, summaries, failures):
+def duplicate_names(cands):
+    """Repositories whose name appears more than once when capitals are ignored. Tested."""
+    lower = cands["repo"].str.lower()
+    return set(cands.loc[lower.duplicated(keep=False), "repo"])
+
+
+def repo_status(repo, summaries, failures, duplicates=frozenset()):
     """Status of one requested repository. Pure function, tested in test_merge_codage.py."""
+    if repo in duplicates:
+        return "duplicate name"
     if repo in summaries:
         return UNUSABLE.get(summaries[repo][1], "downloaded")
     return failures.get(repo, "not downloaded")
@@ -74,13 +87,14 @@ def repo_status(repo, summaries, failures):
 
 def pair_table(cands, summaries, failures):
     """One row per pair with both repositories' status and first-window label."""
+    duplicates = duplicate_names(cands)
     rows = []
     for pair, g in cands.groupby("pair", sort=True):
         row = {"pair": pair}
         for group in ("stopped", "active"):
             repo = g.loc[g["group"] == group, "repo"].iloc[0]
             row[f"{group}_repo"] = repo
-            row[f"{group}_status"] = repo_status(repo, summaries, failures)
+            row[f"{group}_status"] = repo_status(repo, summaries, failures, duplicates)
             row[f"{group}_label"] = summaries.get(repo, (None, None))[1]
         row["complete"] = row["stopped_status"] == "downloaded" and row["active_status"] == "downloaded"
         rows.append(row)
@@ -114,6 +128,8 @@ def main():
     print("Repositories by status:\n" + statuses.to_string())
     renamed = sum(1 for requested, (current, _) in summaries.items() if current and current != requested)
     print(f"Renamed since CodAGE (matched by the name we asked for): {renamed}")
+    print(f"Duplicate names (same repository twice in CodAGE): {len(duplicate_names(cands))} "
+          "repositories; their pairs are left out")
 
     if Path(args.samples).exists():
         out = attach_pairs(pd.read_csv(args.samples), summaries, cands, set(pairs.loc[pairs["complete"], "pair"]))

@@ -1,0 +1,973 @@
+pair,stopped_repo,stopped_status,stopped_label,active_repo,active_status,active_label,complete
+1,openline-ai/openline-customer-os,downloaded,Continued,island-is/island.is,downloaded,Continued,True
+2,penxle/typie,deleted or private,,ai-dynamo/dynamo,downloaded,Continued,False
+3,Goob-Station/Goob-Station,downloaded,Continued,ohcnetwork/care_fe,downloaded,Continued,True
+4,openobserve/openobserve,downloaded,Continued,datahub-project/datahub,downloaded,Transitional,True
+5,voicebootix/jyotiflow-ai,downloaded,Not included,openfrontio/OpenFrontIO,downloaded,Continued,True
+6,ethereum-optimism/optimism,downloaded,Continued,ls1intum/Artemis,downloaded,Continued,True
+7,metriport/metriport,downloaded,Continued,TryGhost/Ghost,downloaded,Continued,True
+8,cosmos/cosmos-sdk,downloaded,Continued,appsmithorg/appsmith,downloaded,Continued,True
+9,nocodb/nocodb,downloaded,Continued,PalisadoesFoundation/talawa-admin,downloaded,Continued,True
+10,liam-hq/liam,downloaded,Continued,opendatahub-io/odh-dashboard,downloaded,Continued,True
+11,tekdi/eg-website,downloaded,Not included,egovernments/DIGIT-Frontend,downloaded,Continued,True
+12,tekdi/shiksha-frontend,downloaded,Not included,PipedreamHQ/pipedream,downloaded,Continued,True
+13,Mail-0/Zero,downloaded,Not included,razrfly/eventasaurus,deleted or private,,False
+14,berachain/beacon-kit,downloaded,Continued,makeplane/plane,downloaded,Continued,True
+15,rvsonath/Repo_test,deleted or private,,YKDBontekoe/valora,downloaded,Not included,False
+16,cortexlinux/cortex,downloaded,Excluded,shothikai-platform/shothik-v4,downloaded,Continued,True
+17,woowacourse/java-jdbc,downloaded,Not included,agentuity/sdk,downloaded,Continued,True
+18,sweetmantech/IN_PROCESS,duplicate name,Continued,OWASP/Nest,downloaded,Continued,False
+19,tekdi/eg-backend,downloaded,Not included,voxel51/fiftyone,downloaded,Continued,True
+20,tailcallhq/tailcall,deleted or private,,mxsm/rocketmq-rust,downloaded,Continued,False
+21,bannoscakes/bannoscakes-ordak-ui,deleted or private,,Project-N-E-K-O/N.E.K.O,downloaded,Continued,False
+22,bluewave-labs/verifywise,downloaded,Continued,actualbudget/actual,downloaded,Continued,True
+23,ovsrobot/dpdk,downloaded,Excluded,clerk/javascript,downloaded,Continued,True
+24,BibliothecaDAO/eternum,downloaded,Continued,flightctl/flightctl,downloaded,Continued,True
+25,voicebootix/CryptoUniverse,downloaded,Not included,opsmill/infrahub,downloaded,Continued,True
+26,reearth/reearth-flow,downloaded,Continued,formbricks/formbricks,downloaded,Continued,True
+27,antiwork/helper,deleted or private,,space-sunrise/sunrise-station,downloaded,Continued,False
+28,SurvivalCodingCampus/sesac7_dart_study,downloaded,Not included,newton-physics/newton,downloaded,Continued,True
+29,woowacourse-teams/2025-festabook,downloaded,Not included,flashinfer-ai/flashinfer,downloaded,Continued,True
+30,Simple-Station/Einstein-Engines,downloaded,Continued,dubinc/dub,downloaded,Continued,True
+31,BlueWallet/BlueWallet,downloaded,Continued,opentiny/tiny-vue,downloaded,Continued,True
+32,Infisical/infisical,downloaded,Discontinued,vultisig/vultisig-windows,downloaded,Continued,True
+33,pucardotorg/dristi,deleted or private,,MatheMatrix/zstack-utility,downloaded,Not included,False
+34,antiwork/flexile,deleted or private,,OpenCut-app/OpenCut,downloaded,Continued,False
+35,fastrepl/hyprnote,downloaded,Continued,Eibon7/roastr-ai,downloaded,Continued,True
+36,woowacourse-teams/2025-ah-madda,downloaded,Not included,MervinPraison/PraisonAI,downloaded,Excluded,True
+37,givtnl/givt-app,downloaded,Continued,centreon/centreon,downloaded,Continued,True
+38,robusta-dev/holmesgpt,downloaded,Continued,TanStack/router,downloaded,Continued,True
+39,nextui-org/nextui,downloaded,Not included,PalisadoesFoundation/talawa-api,downloaded,Not included,True
+40,cosmos/ibc-go,downloaded,Transitional,airqo-platform/AirQo-api,downloaded,Continued,True
+41,bluewave-labs/bluewave-uptime,downloaded,Continued,unkeyed/unkey,deleted or private,,False
+42,softeer5th/Team4-enDolphin,deleted or private,,xynehq/xyne,downloaded,Continued,False
+43,nromanen/devops_2025,downloaded,Not included,langwatch/langwatch,downloaded,Continued,True
+44,anyproto/anytype-heart,downloaded,Not included,sartography/spiff-arena,downloaded,Continued,True
+45,neilenns/clearancelab,downloaded,Excluded,lightspeed-core/lightspeed-stack,downloaded,Continued,True
+46,assistant-ui/assistant-ui,downloaded,Continued,alphaonelabs/alphaonelabs-education-website,downloaded,Continued,True
+47,grapefruit13/yourdentity,deleted or private,,ooples/AiDotNet,downloaded,Continued,False
+48,antiwork/gumroad,downloaded,Transitional,shapeshift/web,downloaded,Continued,True
+49,us3r-network/degencast,downloaded,Excluded,bigbluebutton/bigbluebutton,downloaded,Continued,True
+50,ales27pm/monGARS,downloaded,Excluded,matthiasn/lotti,downloaded,Continued,True
+51,thongdanghoang/greenbuildings,downloaded,Continued,theopenco/llmgateway,downloaded,Continued,True
+52,woowacourse-teams/2025-Todok-Todok,downloaded,Excluded,akiojin/gwt,downloaded,Continued,True
+53,decocms/admin,downloaded,Transitional,vybestack/llxprt-code,downloaded,Continued,True
+54,OFFER-HUB/offer-hub,no CodeRabbit reviews,No activity,QuantumNous/new-api,downloaded,Continued,False
+55,hideyoshi515/Final,deleted or private,,cloudposse/atmos,downloaded,Continued,False
+56,tari-project/universe,downloaded,Transitional,OWASP-BLT/BLT,deleted or private,,False
+57,home-assistant/frontend,downloaded,Continued,uzh-bf/klicker-uzh,downloaded,Continued,True
+58,TeddiKao/study-hub-app,deleted or private,,AdventureTimeSS14/space_station_ADT,downloaded,Continued,False
+59,akiramei/funcqc,deleted or private,,receptron/mulmocast-app,downloaded,Continued,False
+60,Loopers-dev-lab/loopers-spring-java-template,downloaded,Not included,2witstudios/PageSpace,downloaded,Continued,True
+61,harley/orchestars,deleted or private,,opendatahub-io/notebooks,downloaded,Continued,False
+62,marchhq/march,downloaded,Discontinued,bitfoundation/bitplatform,downloaded,Continued,True
+63,ballerine-io/ballerine,downloaded,Continued,documenso/documenso,downloaded,Continued,True
+64,cvat-ai/cvat,downloaded,Continued,cnpm/unpkg-white-list,downloaded,Continued,True
+65,CapSoftware/Cap,downloaded,Transitional,pawafulu7/techtrend,downloaded,Continued,True
+66,FunctionX/fx-core,downloaded,Continued,zeta-chain/node,downloaded,Continued,True
+67,polkassembly/polkassembly,downloaded,Continued,asyncapi/website,downloaded,Continued,True
+68,acts-project/acts,downloaded,Continued,Adeptus-Dominus/ChapterMaster,downloaded,Continued,True
+69,ChatGPTNextWeb/ChatGPT-Next-Web,downloaded,Continued,sws2apps/organized-app,downloaded,Continued,True
+70,lavanet/lava,downloaded,Discontinued,y-scope/clp,downloaded,Continued,True
+71,fungover/exercise2025,downloaded,Excluded,tryAGI/Jina,downloaded,Continued,True
+72,siemens/element,downloaded,Not included,autobrr/qui,downloaded,Continued,True
+73,bluewave-labs/checkmate,duplicate name,,airbytehq/airbyte-python-cdk,downloaded,Continued,False
+74,acita-gmbh/eaf,deleted or private,,ophidiarium/cribo,downloaded,Continued,False
+75,ever-works/ever-works-website-template,downloaded,Continued,opendatahub-io/opendatahub-operator,downloaded,Continued,True
+76,GDSC-Hongik/gdsc-server,downloaded,Continued,ColoredCow/goonj,downloaded,Continued,True
+77,42-pong/42-pong,downloaded,Not included,kindfi-org/kindfi,downloaded,Continued,True
+78,Mocksi/HARlighter,deleted or private,,triggerdotdev/trigger.dev,downloaded,Continued,False
+79,onlydustxyz/saas-frontend,downloaded,Not included,shesha-io/shesha-framework,downloaded,Continued,True
+80,pudding-toy-5/blinkit-fe,downloaded,Continued,hypha-dao/hypha-web,downloaded,Continued,True
+81,tachybase/tachybase,downloaded,Continued,openmeterio/openmeter,downloaded,Continued,True
+82,reearth/reearth-visualizer,downloaded,Continued,peanutprotocol/peanut-ui,downloaded,Continued,True
+83,habitat-hub/board-game-prototype,deleted or private,,RustPython/RustPython,downloaded,Continued,False
+84,aversini/ui-components,deleted or private,,osmosis-labs/osmosis-frontend,downloaded,Continued,False
+85,spree/spree,downloaded,Continued,speedandfunction/website,deleted or private,,False
+86,rokam/midea-local,downloaded,Transitional,WWhiteDreamProject/wwdpublic,downloaded,Continued,True
+87,drifter089/orgOS,downloaded,Not included,netbirdio/netbird,downloaded,Continued,True
+88,ephemeraHQ/converse-app,downloaded,Not included,nuxt/nuxt,downloaded,Continued,True
+89,waset/yjzj-mini,deleted or private,,opentiny/tiny-engine,downloaded,Continued,False
+90,curtcox/Viewer,downloaded,Not included,ToymanInteractive/toygine2,downloaded,Not yet labelled,True
+91,astrskai/astrsk,downloaded,Continued,fluent/fluent-bit,downloaded,Continued,True
+92,UTSAVS26/PyVerse,downloaded,Not included,open-condo-software/condo,downloaded,Continued,True
+93,Shredvardson/dl-starter,deleted or private,,sakaiproject/sakai,downloaded,Continued,False
+94,graphql-hive/console,downloaded,Transitional,TryGhost/ActivityPub,downloaded,Continued,True
+95,digdir/dialogporten,downloaded,Continued,blockscout/blockscout,downloaded,Continued,True
+96,ShawaizSarfraz117/MCW-Practice-Management-Software,deleted or private,,cozystack/cozystack,downloaded,Continued,False
+97,hit-pay/orchid,downloaded,Transitional,LedFx/LedFx,downloaded,Continued,True
+98,lightningdevkit/rust-lightning,downloaded,Discontinued,PolkaGate/extension,downloaded,Continued,True
+99,haohao-how/haohaohow,deleted or private,,rainlanguage/rain.orderbook,downloaded,Continued,False
+100,Ecovibe-KE/EcoVibe,downloaded,Not included,s-hiraoku/synapse-a2a,downloaded,Excluded,True
+101,damilola-elegbede/alocubano.boulderfest,deleted or private,,voku/AmysEcho,downloaded,Continued,False
+102,biyard/ratel,deleted or private,,vultisig/vultisig-android,downloaded,Continued,False
+103,UA-1312-TAQC/historycodeTA,downloaded,Not included,ant-design/ant-design,downloaded,Continued,True
+104,Learnathon-By-Geeky-Solutions/byte-bandit,downloaded,Not included,bisq-network/bisq2,downloaded,Continued,True
+105,Rxup/space-station-14,downloaded,Continued,gruntwork-io/terragrunt,downloaded,Continued,True
+106,block52/poker-vm,deleted or private,,armbian/build,downloaded,Continued,False
+107,antoinezanardi/werewolves-assistant-web-next,deleted or private,,fylein/fyle-mobile-app,deleted or private,,False
+108,tatsutakein-jp/asis-app,downloaded,Continued,lifinance/contracts,downloaded,Continued,True
+109,liftedinit/manifest-app,downloaded,Continued,CircuitVerse/cv-frontend-vue,downloaded,Continued,True
+110,ethereum-optimism/docs,downloaded,Not included,Ginger-Automation/Ginger,downloaded,Continued,True
+111,codecrafters-io/frontend,deleted or private,,jdf2e/nutui-react,downloaded,Continued,False
+112,PundiAI/fx-core,downloaded,Continued,una-auxme/paf,downloaded,Continued,True
+113,amorphie/contract,deleted or private,,warden-protocol/wardenprotocol,downloaded,Continued,False
+114,fs08-part04-team03/fs08-part04-team03-frontend,downloaded,Not included,EnTRoPY0120/gyre,downloaded,Excluded,True
+115,bluewave-labs/Checkmate,duplicate name,Continued,Selco-Foundation/E4H_Digital_Platform,downloaded,Continued,False
+116,abhi-kr-2100/Lingetic,downloaded,Continued,united-manufacturing-hub/united-manufacturing-hub,downloaded,Continued,True
+117,Egham-7/adaptive,downloaded,Continued,opendatahub-io/opendatahub-tests,downloaded,Continued,True
+118,rh-ecosystem-edge/assisted-chat,downloaded,Continued,Tave-Makers/SURF-FE,downloaded,Continued,True
+119,wakawaka-CONTACTO/CONTACTO-iOS,deleted or private,,tktcorporation/vrchat-albums,downloaded,Continued,False
+120,trycompai/comp,downloaded,Discontinued,aipotheosis-labs/aci,downloaded,Continued,True
+121,bluewave-labs/bluewave-onboarding,deleted or private,,vbenjs/vue-vben-admin,downloaded,Continued,False
+122,clientIO/appmixer-connectors,downloaded,Continued,ai-shifu/ai-shifu,downloaded,Continued,True
+123,digdir/dialogporten-frontend,downloaded,Not labelled,air-hand/dotfiles,downloaded,Not included,True
+124,exogee-technology/graphweaver,downloaded,Transitional,CircuitVerse/CircuitVerse,downloaded,Continued,True
+125,Mutari-App/mutari-frontend,downloaded,Not included,stagewise-io/stagewise,downloaded,Continued,True
+126,ezcode-my/backend,downloaded,Excluded,Pinback-Team/pinback-client,downloaded,Continued,True
+127,leynos/lille,downloaded,Continued,betaflight/betaflight,downloaded,Continued,True
+128,Pemuda-Pembuka-Langkah/pockeat-mobile,downloaded,Not included,doodlum/skyrim-community-shaders,no CodeRabbit reviews,No activity,False
+129,changmen/online_store,downloaded,Not included,cowprotocol/cowswap,downloaded,Continued,True
+130,opendatahub-io/maas-billing,downloaded,Continued,daniellovell/cascode,downloaded,Excluded,True
+131,parres-hq/whitenoise_flutter,downloaded,Not included,magicblock-labs/magicblock-validator,downloaded,Continued,True
+132,RelativeSure/personal-starlight-site,downloaded,Continued,prefeitura-rio/pipelines_rj_smtr,downloaded,Continued,True
+133,s1-haya/webserv,downloaded,Excluded,OasisDEX/summerfi-monorepo,downloaded,Continued,True
+134,tekdi/shiksha-backend,downloaded,Not included,digitomize/digitomize,downloaded,Continued,True
+135,tari-project/tari,downloaded,Continued,Altinn/altinn-studio-docs,downloaded,Continued,True
+136,biyard/voice-korea,downloaded,Not included,erxes/erxes,downloaded,Not yet labelled,True
+137,guibranco/projects-monitor,downloaded,Continued,ctrlplanedev/ctrlplane,downloaded,Continued,True
+138,umijs/mako,downloaded,Not included,lantanagroup/link-cloud,downloaded,Continued,True
+139,partcad/partcad,downloaded,Continued,scalableminds/webknossos,downloaded,Continued,True
+140,CopilotKit/CopilotKit,downloaded,Continued,AOSSIE-Org/PictoPy,downloaded,Not yet labelled,True
+141,nextorders/roll-stack,downloaded,Continued,juspay/neurolink,downloaded,Continued,True
+142,stackernews/stacker.news,downloaded,Discontinued,galacean/effects-runtime,downloaded,Continued,True
+143,celestiaorg/talis,downloaded,Not included,sweetmantech/in_process,duplicate name,,False
+144,qgis/QGIS-Hugo,downloaded,Continued,galacean/engine,downloaded,Continued,True
+145,smorin/py-launch-blueprint,downloaded,Not included,kubev2v/forklift,downloaded,Continued,True
+146,fospas/Space-Cats-14,downloaded,Not included,ever-co/ever-gauzy,downloaded,Continued,True
+147,thatguyinabeanie/battle-stadium,deleted or private,,it-at-m/Wahllokalsystem,downloaded,Not yet labelled,False
+148,NBC-finalProject/CS25-BE,downloaded,Not included,leynos/wireframe,downloaded,Continued,True
+149,Learnathon-By-Geeky-Solutions/bugsquashers,downloaded,Not included,lastmile-ai/mcp-agent,downloaded,Continued,True
+150,Rakshitg600/notakto-website,no CodeRabbit reviews,No activity,gsainfoteam/pot-g-flutter,downloaded,Excluded,False
+151,blinq-io/automation_model,downloaded,Continued,OpenMS/OpenMS,downloaded,Continued,True
+152,zenml-io/zenml,downloaded,Not included,hoprnet/hoprnet,downloaded,Continued,True
+153,limitless-labs-group/Limitless-Exchange,deleted or private,,rajadilipkolli/hilla-folioman,downloaded,Not included,False
+154,CityOfNewYork/working-nyc,downloaded,Continued,authelia/authelia,downloaded,Continued,True
+155,exospherehost/exospherehost,downloaded,Not included,timelessco/recollect,deleted or private,,False
+156,snuhcs-course/swpp-2025-project-team-11,downloaded,Not included,abhi-kr-2100/CatLauncher,downloaded,Continued,True
+157,webex/webex-js-sdk,downloaded,Continued,vasiliadi/ai-summarizer-telegram-bot,downloaded,Continued,True
+158,TeddiKao/FreeChessWeb,downloaded,Not included,elizaOS/eliza,no CodeRabbit reviews,No activity,False
+159,AIIT-Oikawa-PBL-2024/AI-Notebook,downloaded,Continued,vdaas/vald,downloaded,Continued,True
+160,Learnathon-By-Geeky-Solutions/cou-visionary-coders,downloaded,Not included,TrainLCD/MobileApp,downloaded,Continued,True
+161,team-beatbuddy/backend,deleted or private,,6529-Collections/6529seize-frontend,downloaded,Continued,False
+162,Learnathon-By-Geeky-Solutions/mindjunkies,downloaded,Not included,potpie-ai/potpie,downloaded,Continued,True
+163,depromeet/dpm17-team4-client,downloaded,Not included,lalinsky/zio,downloaded,Continued,True
+164,wishonia/wishonia,downloaded,Not included,alkem-io/client-web,downloaded,Continued,True
+165,AquaStark/Aqua-Stark,downloaded,Not included,ryoppippi/ccusage,downloaded,Continued,True
+166,coderabbitai/ast-grep-essentials,downloaded,Continued,dashpay/platform,downloaded,Not yet labelled,True
+167,InfiniteMalice/GEPA-DSPy-circuit-trace-of-Reasoning-and-Coding,downloaded,Not included,Datus-ai/Datus-agent,downloaded,Continued,True
+168,OpenAuditLabs/agent,downloaded,Excluded,leynos/vk,downloaded,Not included,True
+169,run-llama/create-llama,downloaded,Continued,topoteretes/cognee,downloaded,Continued,True
+170,vikingnope/worther,downloaded,Not included,bisq-network/bisq-mobile,downloaded,Continued,True
+171,erxes/erxes-next,downloaded,Continued,linuxfoundation/lfx-v2-ui,downloaded,Continued,True
+172,Hexastack/Hexabot,downloaded,Continued,martin-georgiev/postgresql-for-doctrine,downloaded,Continued,True
+173,weweswap/app-page,downloaded,Not included,uilibs/uiprotect,downloaded,Continued,True
+174,zhumeisongsong/multiple-products-workspace,deleted or private,,dashpay/dash,downloaded,Continued,False
+175,incmixlabs/ui,deleted or private,,vacanza/holidays,downloaded,Continued,False
+176,aristotle-ai/RagaAI-Catalyst,downloaded,Continued,axolotl-ai-cloud/axolotl,downloaded,Continued,True
+177,nongtiensonpro/Yellow_Cat_Web,downloaded,Continued,ryddo-llc/ryddo-catalyst,downloaded,Not included,True
+178,Polkadex-Substrate/polkadex-ts,deleted or private,,and-period/furumaru,downloaded,Continued,False
+179,playwrightvn/pw-discovery,downloaded,Excluded,yamadashy/repomix,downloaded,Continued,True
+180,us3r-network/frames.degencast,downloaded,Not included,Altinn/altinn-correspondence,downloaded,Continued,True
+181,vbpf/ebpf-verifier,downloaded,Not included,AtCoder-NoviSteps/AtCoderNoviSteps,downloaded,Continued,True
+182,vitwit/resolute,downloaded,Continued,Strategy11/formidable-forms,deleted or private,,False
+183,xmtp/xmtpd,downloaded,Continued,opensumi/core,downloaded,Continued,True
+184,yohi/context-store-mcp,downloaded,Not included,CheHyeonYeong/cohi-chat,downloaded,Not included,True
+185,getgrit/gritql,downloaded,Continued,codecombat/codecombat,downloaded,Continued,True
+186,beyondessential/tamanu,deleted or private,,Moadong/moadong,downloaded,Excluded,False
+187,5ouma/mobicard,downloaded,Not included,ever-co/ever-teams,downloaded,Continued,True
+188,assembler-0/VoidFrame,downloaded,Excluded,recharts/recharts,downloaded,Continued,True
+189,perinst/dozu-ui-service,downloaded,Excluded,Sahibkei/zedxe,downloaded,Continued,True
+190,reactive-firewall/multicast,downloaded,Excluded,Canner/WrenAI,downloaded,Continued,True
+191,AIObjectives/talk-to-the-city-reports,downloaded,Not included,codu-code/codu,downloaded,Continued,True
+192,AtaraxiaSpaceFoundation/Europa-Station-14,no CodeRabbit reviews,No activity,Hendrik040/n-aible_edtech_sims,deleted or private,,False
+193,Mutari-App/mutari-backend,downloaded,Not included,writer/writer-framework,downloaded,Continued,True
+194,ossdotnow/ossdotnow,downloaded,Not included,TEAM-HOUME/HOUME-CLIENT,downloaded,Continued,True
+195,paulchrisluke/quill-nuxsaas,downloaded,Not included,AIUELAB/001-final-hourglass,downloaded,Not included,True
+196,reearth/reearth-cms,downloaded,Continued,initia-labs/initia-registry,downloaded,Continued,True
+197,vlayer-xyz/vlayer,downloaded,Continued,nottelabs/notte,downloaded,Continued,True
+198,Nounspace/nounspace.ts,downloaded,Continued,drevops/vortex,downloaded,Continued,True
+199,MindVault-Inc/miniapp-monorepo,downloaded,Not included,Altinn/dialogporten,downloaded,Continued,True
+200,runtipi/runtipi-appstore,downloaded,Continued,deepmodeling/deepmd-kit,downloaded,Continued,True
+201,shotaIDE/my-pet-melody,downloaded,Continued,worgarside/home-assistant,deleted or private,,False
+202,unnoq/orpc,downloaded,Not included,neilenns-projects/mobiflight-docs,downloaded,Continued,True
+203,btipling/Rosy,deleted or private,,COW-dev/ddingdong-be,downloaded,Continued,False
+204,outfitter-dev/blz,downloaded,Transitional,dashpay/rust-dashcore,downloaded,Continued,True
+205,coderabbitai/coderabbit-docs,deleted or private,,frzyc/genshin-optimizer,downloaded,Continued,False
+206,openreplay/openreplay,downloaded,Continued,osmosis-labs/osmosis,downloaded,Continued,True
+207,lfglabs-dev/app.starknet.id,downloaded,Continued,unraid/api,downloaded,Continued,True
+208,konturio/disaster-ninja-cd,downloaded,Continued,gnosis/prediction-market-agent-tooling,downloaded,Continued,True
+209,DS219/spark-seprep,no CodeRabbit reviews,No activity,etaymor/border-badge,downloaded,Not included,False
+210,FrendsPlatform/FrendsTemplates,downloaded,Not included,airqo-platform/AirQo-frontend,downloaded,Continued,True
+211,Yusufdot101/Note-Nest,downloaded,Not included,novuhq/novu,downloaded,Continued,True
+212,codeit-team6/nomadia,downloaded,Not included,betaflight/betaflight-configurator,downloaded,Continued,True
+213,mosip/inji-verify,downloaded,Not included,Irys-xyz/irys,downloaded,Continued,True
+214,onflow/flow-evm-gateway,downloaded,Continued,OpenAtomFoundation/pikiwidb,downloaded,Continued,True
+215,cosmos/interchain-security,downloaded,Transitional,PBH-BTN/PeerBanHelper,downloaded,Not included,True
+216,vendure-ecommerce/vendure,downloaded,Continued,raghavyuva/nixopus,downloaded,Continued,True
+217,2077-Collective/research,downloaded,Continued,pragma-org/amaru,downloaded,Continued,True
+218,LumintelAnalytics/ChainReport-API,downloaded,Not included,LO-CO-CO/LOCOCO-SERVER,downloaded,Continued,True
+219,amorphie/workflow,deleted or private,,quicksilver-zone/quicksilver,downloaded,Continued,False
+220,avaya-dux/neo-react-library,deleted or private,,gnosis/prediction-market-agent,downloaded,Continued,False
+221,jwngr/conductor,deleted or private,,ohcnetwork/care,downloaded,Continued,False
+222,lancedb/lancedb,downloaded,Discontinued,mfts/papermark,downloaded,Continued,True
+223,quran/quran.com-frontend-next,downloaded,Not included,nicotsx/zerobyte,downloaded,Continued,True
+224,sk8metalme/michi,downloaded,Not included,ferriskey/ferriskey,downloaded,Continued,True
+225,wakawaka-CONTACTO/contacto-server,deleted or private,,konveyor/editor-extensions,downloaded,Continued,False
+226,dRAGon-Okinawa/dRAGon,downloaded,Not included,RedHatQE/openshift-python-wrapper,downloaded,Continued,True
+227,proerror77/Nova,deleted or private,,ArWikiCats/ArWikiCats,downloaded,Excluded,False
+228,Lost-Paradise-Project/Lost-Paradise,downloaded,Excluded,blockscout/blockscout-rs,downloaded,Continued,True
+229,rask24/minishell,downloaded,Not included,rajadilipkolli/my-spring-boot-experiments,downloaded,Excluded,True
+230,woowacourse-teams/2025-PhotoGather,downloaded,Not included,agentfront/frontmcp,downloaded,Continued,True
+231,DeQuizifi/app.dequizifi.xyz,deleted or private,,leynos/wildside,downloaded,Continued,False
+232,EPITECH-IT-2028/R-Type,downloaded,Not included,potpie-ai/potpie-ui,downloaded,Continued,True
+233,guibranco/gstraccini-bot-website,downloaded,Continued,gridaco/grida,downloaded,Continued,True
+234,CrowdDotDev/crowd.dev,downloaded,Discontinued,vatis-project/vatis,downloaded,Continued,True
+235,longhorn/longhorn-tests,downloaded,Continued,VirtualMetric/virtualmetric-docs,deleted or private,,False
+236,omnistrate-oss/saasbuilder,downloaded,Continued,cetmix/cetmix-tower,downloaded,Not included,True
+237,HI-dle/rouby,downloaded,Excluded,chairemobilite/evolution,downloaded,Continued,True
+238,Real-Dev-Squad/todo-backend,downloaded,Continued,ls1intum/prompt2,downloaded,Continued,True
+239,School-of-Company/Expo-Android,downloaded,Continued,Permify/permify,downloaded,Continued,True
+240,Yonom/assistant-ui,downloaded,Continued,parseablehq/parseable,downloaded,Continued,True
+241,antoinezanardi/werewolves-assistant-api-next,deleted or private,,alkem-io/server,downloaded,Continued,False
+242,hnyjzj/jdy-client,deleted or private,,jumpstarter-dev/jumpstarter,downloaded,Continued,False
+243,polymerdao/monomer,downloaded,Continued,4DNucleome/PartSeg,downloaded,Not included,True
+244,panoratech/Panora,downloaded,Continued,digiteinfotech/kairon,downloaded,Continued,True
+245,Giveth/giveth-dapps-v2,deleted or private,,getdokan/dokan,downloaded,Continued,False
+246,yashdev9274/laminarflow,downloaded,Not included,defuse-protocol/defuse-frontend,downloaded,Continued,True
+247,Tearran/configng-v2,downloaded,Not included,TanStack/query,downloaded,Continued,True
+248,UA-4156-TAQC-Project-Based-Learning/GreenCity-UA-4156-TAQC,downloaded,Not included,sillsdev/languageforge-lexbox,downloaded,Continued,True
+249,depromeet/Took-FE,downloaded,Not included,DiscourseGraphs/discourse-graph,downloaded,Continued,True
+250,aenix-io/cozystack,downloaded,Continued,silverlogic/baseapp-frontend,downloaded,Continued,True
+251,nvaccess/nvda,downloaded,Continued,PaladinCloud/CE,downloaded,Continued,True
+252,oraichain/oraiswap-frontend,downloaded,Discontinued,languagetool-org/languagetool,downloaded,Continued,True
+253,us3r-network/pgf.meme,downloaded,Not included,dimagi/commcare-android,downloaded,Continued,True
+254,celestiaorg/celestia-app,downloaded,Continued,FalkorDB/falkordb-browser,downloaded,Continued,True
+255,AkhilSharma90/System-Design-101,deleted or private,,DefangLabs/defang,downloaded,Continued,False
+256,EscapeFrame/clueFront,downloaded,Excluded,36-APPJAM-HEARTZ/ByeBoo-ANDROID,downloaded,Continued,True
+257,PSMRI/beneficiary-backend,downloaded,Not included,Sylius/Sylius,downloaded,Continued,True
+258,Usehybrid/charizard,downloaded,Continued,longhorn/longhorn-manager,downloaded,Continued,True
+259,biyard/rust-sdk,downloaded,Continued,Altinn/altinn-access-management-frontend,downloaded,Continued,True
+260,leynos/comenq,downloaded,Not included,siliconcompiler/siliconcompiler,downloaded,Continued,True
+261,nitrictech/suga,downloaded,Not included,XCSoar/XCSoar,downloaded,Continued,True
+262,rustymotors/server,downloaded,Excluded,jetthoughts/jetthoughts.github.io,downloaded,Not included,True
+263,sooom1627/Linpe,downloaded,Not included,Book-Job/Frontend,deleted or private,,False
+264,Data-Simply/pyretailscience,downloaded,Continued,CoderPush/pulse,downloaded,Continued,True
+265,MODSetter/SurfSense,downloaded,Continued,reportportal/service-ui,downloaded,Continued,True
+266,truffle-ai/saiki,downloaded,Continued,Asphodel-OS/kamigotchi,deleted or private,,False
+267,Loopers-dev-lab/loopers-spring-kotlin-template,downloaded,Not included,adabana-saki/ADALab,downloaded,Not included,True
+268,dentizone/api,downloaded,Not included,leynos/netsuke,downloaded,Continued,True
+269,kamja0510/Algorithm,downloaded,Excluded,deepnote/vscode-deepnote,downloaded,Continued,True
+270,kinotio/drowser-studio,downloaded,Excluded,esphome/esphome-docs,downloaded,Continued,True
+271,shotaIDE/MyPetMelody,downloaded,Continued,tphakala/birdnet-go,downloaded,Continued,True
+272,OpenAuditLabs/oal-web,downloaded,Excluded,nvidia-holoscan/holohub,downloaded,Continued,True
+273,Lorenzo-Protocol/lorenzo,downloaded,Not included,BouyguesTelecom/trilogy,downloaded,Continued,True
+274,akitorahayashi/environment,downloaded,Continued,analytica-ensino/analytica-frontend-lib,downloaded,Continued,True
+275,bulwark-security/bulwark,downloaded,Continued,kleros/kleros-v2,downloaded,Continued,True
+276,ADS-teamA/SUJBOT2,deleted or private,,blockmatic/basilic,deleted or private,,False
+277,JodaOrg/joda-beans,downloaded,Not included,Flow-Launcher/Flow.Launcher,downloaded,Continued,True
+278,Konkuk-KUIT/KUIT6_WEB-Frontend,downloaded,Not included,dehixorg/dehix_alpha_frontend,downloaded,Not included,True
+279,digihistch24/book-of-abstracts,no CodeRabbit reviews,No activity,snakemake/snakemake,downloaded,Continued,False
+280,dinxsh/sanity,deleted or private,,ktorio/ktor,downloaded,Continued,False
+281,joedanz/test-repo,downloaded,Not included,open-ci-io/openci,downloaded,Continued,True
+282,usatie/pong,downloaded,Excluded,provenance-io/provenance,downloaded,Continued,True
+283,codeit-internship-group-b/codeit-resources,downloaded,Not included,CypherD-IO/mobile-app,downloaded,Continued,True
+284,hnyjzj/jdy-server,deleted or private,,suitenumerique/messages,downloaded,Continued,False
+285,andromedaprotocol/andromeda-core,downloaded,Not included,s-hirano-ist/s-private,downloaded,Continued,True
+286,Sewer56/dxt-lossless-transform,downloaded,Excluded,ecp-eth/comments-monorepo,downloaded,Continued,True
+287,YAPP-Github/26th-Web-Team-1-BE,downloaded,Not included,MyFriendBen/benefits-api,downloaded,Continued,True
+288,ably-labs/ably-chat-swift,downloaded,Continued,Altinn/altinn-platform,downloaded,Continued,True
+289,depromeet/momuzzi-server,downloaded,Continued,openMF/mifos-mobile,downloaded,Not yet labelled,True
+290,gepetoai/outbounder-viz,deleted or private,,boundlessfi/bounties,downloaded,Continued,False
+291,montymobile1/devdox-ai-portal-api,downloaded,Continued,SpaceStationUA/Goob-Station,downloaded,Continued,True
+292,resistance2/travely,downloaded,Excluded,elimu-ai/analytics,downloaded,Not included,True
+293,canopas/group-track-flutter,deleted or private,,socialincome-san/public,downloaded,Continued,False
+294,eco/eco-solver,deleted or private,,Piebald-AI/tweakcc,downloaded,Continued,False
+295,guibranco/gstraccini-bot-service,downloaded,Continued,DSM-PICK/PiCK_CORE_SERVER,downloaded,Not included,True
+296,matchday-team/matchday-api,deleted or private,,leynos/femtologging,downloaded,Continued,False
+297,Alokit-Innovations/vibinex-server,downloaded,Continued,rudderlabs/rudder-sdk-js,downloaded,Continued,True
+298,Rencanakan-id/rencanakan-talent_pool-backend,downloaded,Not included,Lightprotocol/light-protocol,downloaded,Not included,True
+299,aversini/sassysaint-ui,deleted or private,,gofiber/fiber,downloaded,Continued,False
+300,konturio/disaster-ninja-fe,downloaded,Continued,OsmosysSoftware/osmo-x,downloaded,Continued,True
+301,lfglabs-dev/starknet.quest,downloaded,Not included,formancehq/ledger,downloaded,Continued,True
+302,sheinsight/shineout-next,downloaded,Transitional,gsainfoteam/ziggle-flutter,downloaded,Continued,True
+303,Urigo/accounter-fullstack,downloaded,Continued,plastic-labs/honcho,downloaded,Continued,True
+304,evmos/evmos,downloaded,Continued,SemanticMediaWiki/SemanticMediaWiki,downloaded,Continued,True
+305,rollkit/rollkit,downloaded,Continued,crypto-org-chain/cronos,downloaded,Continued,True
+306,MrIbrahem/mdwiki-python-files,downloaded,Continued,egovernments/health-campaign-services,downloaded,Not included,True
+307,thongdanghoang/sep490,downloaded,Continued,SageSeekerSociety/cheese-backend-nt,downloaded,Continued,True
+308,bytedeck/bytedeck,downloaded,Not included,SpareCores/sc-www,downloaded,Continued,True
+309,tryAGI/LangChain,downloaded,Continued,goravel/framework,downloaded,Continued,True
+310,zeta-chain/protocol-contracts,no CodeRabbit reviews,No activity,kinde-oss/documentation,downloaded,Continued,False
+311,Cry0nicS/cancer-classifier-frontend,downloaded,Not included,cpvalente/ontime,downloaded,Continued,True
+312,Dataracy-development/server,downloaded,Not included,MATEBALL/MATEBALL-SERVER,downloaded,Not included,True
+313,JECT-Study/PICK-O-Server,downloaded,Not included,opensupplyhub/open-supply-hub,downloaded,Continued,True
+314,YAPP-Github/26th-Web-Team-3-FE,downloaded,Not included,depromeet/17th-team1-client,downloaded,Continued,True
+315,perinst/dozu-api-service,downloaded,Continued,dkuaegis/aegis-study,downloaded,Continued,True
+316,renlabs-dev/torus-ts,downloaded,Not included,vuejs/core,downloaded,Continued,True
+317,bitcashorg/smartsale,downloaded,Continued,bitcashorg/masterbots,deleted or private,,False
+318,MathiasGruber/TheNinjaRPG,downloaded,Continued,teutonet/teutonet-helm-charts,downloaded,Continued,True
+319,OpenAtomFoundation/pika,downloaded,Continued,pingdotgg/uploadthing,downloaded,Continued,True
+320,ExocoreNetwork/exocore,downloaded,Continued,home-assistant/developers.home-assistant,downloaded,Continued,True
+321,testpress/design,downloaded,Transitional,space-sunrise/fire-station,downloaded,Continued,True
+322,celestiaorg/docs,downloaded,Continued,runtipi/runtipi,downloaded,Continued,True
+323,Authormaton/authormaton,downloaded,Excluded,leynos/ddlint,downloaded,Continued,True
+324,SpoqenAI/dashboard,downloaded,Not included,traceloop/openllmetry,downloaded,Continued,True
+325,Sunbird-ALL/storylingo-v2,downloaded,Not included,airbytehq/PyAirbyte,downloaded,Continued,True
+326,TraitForge/TraitForge,downloaded,Continued,Parsely/wp-parsely,downloaded,Continued,True
+327,klinikpintar/ai-report-generator,downloaded,Not included,daangn/seed-design,downloaded,Continued,True
+328,kommitters/bas_use_cases,downloaded,Continued,anton-makarevich/MakaMek,downloaded,Continued,True
+329,timewave-computer/valence-protocol,downloaded,Transitional,noobaa/noobaa-core,downloaded,Continued,True
+330,Y-edu/Y-edu-front,downloaded,Continued,unraid/webgui,downloaded,Continued,True
+331,canopas/group-track-android,deleted or private,,markusahlstrand/authhero,downloaded,Continued,False
+332,easyops-cn/next-bricks,downloaded,Continued,pyiron/executorlib,downloaded,Continued,True
+333,zhumeisongsong/graphql-federation-workspace,downloaded,Not included,jaronheard/soonlist-turbo,deleted or private,,False
+334,PSMRI/benefits-provider-app-ui,downloaded,Not included,poupe-ui/poupe,downloaded,Continued,True
+335,YAPP-Github/26th-Web-Team-2-BE,downloaded,Continued,flixOpt/flixopt,downloaded,Continued,True
+336,biyard/incheon-heroes,deleted or private,,yorukot/superfile,downloaded,Continued,False
+337,finleysg/bhmc-admin,downloaded,Not included,Antisgoat/mybodyscan,downloaded,Excluded,True
+338,jpsanantonio/daily-byte,deleted or private,,tinymce/tinymce,downloaded,Continued,False
+339,kaidokert/picojson-rs,downloaded,Not included,Aam-Digital/ndb-core,downloaded,Continued,True
+340,taco-official/klkl-client,downloaded,Not included,digital-land/submit,downloaded,Continued,True
+341,tokenradarlabs/tokenradar-xyz,downloaded,Not included,dcodesmith/hyre-worker-nestjs,deleted or private,,False
+342,railroadmedia/musora-content-services,deleted or private,,blockscout/mcp-server,downloaded,Not included,False
+343,starknet-id/starknet.quest,downloaded,Not included,nanoframework/nf-interpreter,downloaded,Continued,True
+344,jinek/Consolonia,downloaded,Continued,getmaxun/maxun,downloaded,Continued,True
+345,DaxServer/dataforge,downloaded,Excluded,hatayama/uLoopMCP,downloaded,Continued,True
+346,GroomEasy/ge-be,downloaded,Not included,Bolt-Silverfox/storytime-mobile,downloaded,Not yet labelled,True
+347,StarkHive/starkhive_api,downloaded,Not included,elabftw/elabftw,downloaded,Continued,True
+348,THIP-TextHip/THIP-Android,downloaded,Not included,oullin/web,downloaded,Continued,True
+349,animitchel/Track_Finance,downloaded,Excluded,sysadminsmedia/homebox,downloaded,Continued,True
+350,materialsproject/pymatgen,downloaded,Not included,yorkie-team/yorkie,downloaded,Continued,True
+351,menouaw/Business-Care,downloaded,Not included,MetaState-Prototype-Project/prototype,downloaded,Continued,True
+352,chanwukim/detalk-api,deleted or private,,gravitywiz/snippet-library,downloaded,Continued,False
+353,shandilya-rajnandini/DocAtHome,downloaded,Not included,hackerai-tech/hackerai,downloaded,Continued,True
+354,GU-99/grow-up-fe,downloaded,Continued,formancehq/payments,downloaded,Continued,True
+355,xia-mc/Raven-XD,deleted or private,,Sunbird-ALL/all-learner-ai-app,downloaded,Not included,False
+356,aipictors/aipictors,downloaded,Continued,autolab/Autolab,downloaded,Continued,True
+357,Learnathon-By-Geeky-Solutions/code-warriors-,downloaded,Not included,desci-labs/nodes,downloaded,Continued,True
+358,Rencanakan-id/rencanakan-talent_pool-frontend,downloaded,Not included,ita-social-projects/VictoryCenter-Client,downloaded,Continued,True
+359,Shruthikshetty/media-logger-admin-dashboard,downloaded,Not included,Emotion-Storage/mooi-aos,downloaded,Continued,True
+360,Spherre-Labs/spherre-dapp,downloaded,Not included,open-cluster-management-io/ocm,downloaded,Continued,True
+361,ashish921998/Vinesight,downloaded,Excluded,KernelAcademy-AICamp/ai-camp-4nd-llm-agent-service-project-4th_law_sandboxia,downloaded,Not included,True
+362,axone-protocol/hub-backend,downloaded,Not included,jsonresume/jsonresume.org,downloaded,Continued,True
+363,gsainfoteam/idp-fe,downloaded,Continued,parse-community/parse-server,downloaded,Continued,True
+364,dimas-fahmi/tusktask,no CodeRabbit reviews,No activity,fossunited/fossunited,downloaded,Continued,False
+365,ita-social-projects/GreenCity,downloaded,Continued,c15t/c15t,downloaded,Continued,True
+366,tekdi/beneficiary-pwa-ui,downloaded,Continued,holochain/holochain,downloaded,Continued,True
+367,PeggyJV/sommelier-strangelove,downloaded,Not included,maxi-blocks/maxi-blocks,downloaded,Continued,True
+368,UA-1378-TAQC/coffeecart.taqc,downloaded,Not included,rybbit-io/rybbit,downloaded,Continued,True
+369,beyond-sw-camp/be13-fin-aesopwow-subsub_clipclop-FE,downloaded,Not included,element-plus-x/Element-Plus-X,downloaded,Not yet labelled,True
+370,matchday-team/matchday-client,deleted or private,,AppCivico/smae,downloaded,Continued,False
+371,boarlabsxyz/Kavoon,downloaded,Continued,jayvicsanantonio/jayvicsanantonio.dev,downloaded,Not included,True
+372,NangoHQ/integration-templates,deleted or private,,leynos/ortho-config,downloaded,Continued,False
+373,BarbourSmith/Abundance,downloaded,Continued,TimKleindick/general_manager,downloaded,Continued,True
+374,PARADOX-BSSM/windeath44.server.frontend,downloaded,Not included,appwrite/sdk-generator,downloaded,Not included,True
+375,Jacksondr5/monorepo,downloaded,Not included,DPDK/grout,downloaded,Continued,True
+376,bklit/bklit,downloaded,Not included,TrogonStack/trogonai,downloaded,Continued,True
+377,canopas/khelo,downloaded,Continued,egovernments/DIGIT-UI-LIBRARIES,downloaded,Not included,True
+378,depromeet/Took-BE,downloaded,Not included,fighthealthinsurance/fighthealthinsurance,downloaded,Continued,True
+379,depromeet/dpm17-team4-server,downloaded,Not included,hoprnet/blokli,downloaded,Continued,True
+380,reijjo/Props,downloaded,Not included,clice-io/eventide,downloaded,Continued,True
+381,JhumanJ/OpnForm,downloaded,Continued,Cloudshelf/Shopify_CSConnector,deleted or private,,False
+382,cozy-mate/cozymate-Server,downloaded,Continued,trpc/trpc,download failed,,False
+383,coze-dev/coze-js,downloaded,Continued,silverlogic/baseapp-backend,downloaded,Not labelled,True
+384,jembi/JeMPI,downloaded,Not included,SammyOina/cocos-ai,downloaded,Not included,True
+385,AngeloTadeucci/Maple2,downloaded,Excluded,idivarts/trendly-brands,downloaded,Continued,True
+386,EPITECH-IT-2028/Area,downloaded,Not included,8monkey-ai/hebo-platform,downloaded,Continued,True
+387,Finomnis/zephyr-mcumgr-client,downloaded,Continued,Blawby/blawby-backend,deleted or private,,False
+388,GreenWiNit/backend,downloaded,Excluded,OmniBlocks/scratch-gui,downloaded,Not included,True
+389,Nugudi/websites,downloaded,Excluded,quantified-uncertainty/roast-my-post,downloaded,Continued,True
+390,SergeWilfried/next,downloaded,Not included,ant-design/x,downloaded,Continued,True
+391,Team-Solvit/Nuri-Client,downloaded,Excluded,Viren070/AIOStreams,downloaded,Continued,True
+392,Techeer-Hogwarts/backend,deleted or private,,mark3labs/mcp-go,downloaded,Continued,False
+393,Turing-Sandbox/COMP313-402-Team3-W25,downloaded,Excluded,yenche123/liubai,downloaded,Continued,True
+394,User850413/checkList,deleted or private,,TryGhost/Koenig,downloaded,Continued,False
+395,featureform/featureform,downloaded,Continued,svehera/tacticusplanner,downloaded,Continued,True
+396,osmosis-labs/sqs,downloaded,Not yet labelled,grafana/augurs,downloaded,Continued,True
+397,samouraiworld/gnolove,downloaded,Transitional,eloqdata/tx_service,downloaded,Continued,True
+398,team-monite/monite-sdk,deleted or private,,Hack4Impact-UMD/camp-starfish,downloaded,Continued,False
+399,TogetherCrew/airflow-dags,downloaded,Continued,InjectiveLabs/injective-lists,downloaded,Continued,True
+400,cuhacking/2025,downloaded,Continued,opentiny/tiny-charts,downloaded,Continued,True
+401,Team-inglo/Giggle-Web,downloaded,Continued,serverpod/serverpod,downloaded,Not included,True
+402,basecom/pond,deleted or private,,jleechanorg/claude-commands,downloaded,Continued,False
+403,jzombie/etf-matcher,deleted or private,,dolong2/dcd,downloaded,Continued,False
+404,kvqn/easyshell,downloaded,Not included,PKUHPC/CraneSched,downloaded,Continued,True
+405,testpress/android-sdk,downloaded,Transitional,ctrl-Yc/Ctrl-Y,downloaded,Not included,True
+406,betagouv/preuve-covoiturage,downloaded,Continued,lukevella/rallly,downloaded,Continued,True
+407,KEA-ChunSam/PlayUs-FE,downloaded,Not included,Dembrane/echo,downloaded,Continued,True
+408,Learnathon-By-Geeky-Solutions/byte-breeze,downloaded,Not included,arana-db/kiwi,downloaded,Continued,True
+409,utfprpb-oficina202502/laboratorio-dainf-server,deleted or private,,LerianStudio/helm,downloaded,Continued,False
+410,ita-social-projects/OoS-Backend,downloaded,Continued,asyncapi/generator,downloaded,Continued,True
+411,ita-social-projects/OoS-Frontend,downloaded,Continued,tolgee/tolgee-platform,downloaded,Continued,True
+412,GeneralMagicio/q-acc,downloaded,Not included,AmanVarshney01/create-better-t-stack,downloaded,Continued,True
+413,neotheprogramist/starknet-rpc-tests,downloaded,Continued,shinaBR2/sworld,downloaded,Continued,True
+414,tari-project/tari-ootle,downloaded,Continued,FrontDeskHQ/front-desk,downloaded,Continued,True
+415,typeorm/typeorm,downloaded,Continued,space-sunrise/lust-station,downloaded,Continued,True
+416,Sma1lboy/codefox,downloaded,Transitional,carrot-foundation/methodology-rules,downloaded,Continued,True
+417,laurynas-biveinis/unodb,downloaded,Continued,neko-dream/api,downloaded,Continued,True
+418,Sanchitbajaj02/palettegram,downloaded,Continued,ConductorOne/baton-sdk,downloaded,Continued,True
+419,TatsukiIshijima/fireframe,downloaded,Not included,initia-labs/movevm,downloaded,Continued,True
+420,dnd-side-project/dnd-13th-6-backend,downloaded,Not included,arkade-os/wallet,downloaded,Continued,True
+421,home-assistant/intents,downloaded,Continued,tegnike/aituber-kit,downloaded,Continued,True
+422,medine-tech/medine-tech-erp,deleted or private,,box/box-ui-elements,downloaded,Continued,False
+423,nathan71370/rabbit-clicker,downloaded,Not included,3pontos-tech/recruit-party-quest,downloaded,Continued,True
+424,rshade/pulumicost-spec,downloaded,Excluded,LerianStudio/lib-commons,deleted or private,,False
+425,JR26-P3-MeetlyOmni/meetlyomni-frontend,downloaded,Not included,munich-quantum-toolkit/core,downloaded,Continued,True
+426,Young-Flow/server,downloaded,Not included,NLog/NLog,downloaded,Not yet labelled,True
+427,01capitain/jira-release-manager,downloaded,Not included,AOSSIE-Org/InPactAI,downloaded,Continued,True
+428,Ascentul/Ascentful,downloaded,Not included,Cai1Hsu/osu-plugins,downloaded,Excluded,True
+429,BrunoAseff/flaira,downloaded,Continued,FalkorDB/falkordb-rs-next-gen,downloaded,Not included,True
+430,Team-bbangbbangs/EduKit-BE,downloaded,Not included,UbiquitousLearning/mllm,downloaded,Continued,True
+431,devpalsPlus/frontend,downloaded,Not included,btcpayserver/btcpayserver,downloaded,Continued,True
+432,guesung/Web-Memo,downloaded,Not included,fla-org/flash-linear-attention,downloaded,Continued,True
+433,hackerai-tech/PentestGPT,deleted or private,,genlayerlabs/genlayer-studio,downloaded,Continued,False
+434,jpsanantonio/web-development-hub,downloaded,Not included,justin13601/ACES,downloaded,Not included,True
+435,kixelated/moq,downloaded,Continued,jaylingelbach/AbandonedHobby,deleted or private,,False
+436,parres-hq/whitenoise,downloaded,Not included,questdb/questdb,downloaded,Not included,True
+437,soat-fiap/FIAP.TechChallenge.ByteMeBurger,downloaded,Continued,ar-io/ar-io-node,downloaded,Continued,True
+438,yii2-framework/ui-awesome,deleted or private,,Central-MakeUs/Nitrogen_Front,downloaded,Not included,False
+439,Sambosis/Slaze,downloaded,Excluded,RocketChat/homeserver,downloaded,Continued,True
+440,CypherPlay/Vaultis-backend,downloaded,Not included,flashinfer-ai/flashinfer-bench,downloaded,Continued,True
+441,Phobos-developers/Phobos,downloaded,Continued,fylein/fyle-sage-desktop-api,deleted or private,,False
+442,ochui/flowdacity,deleted or private,,fylein/fyle-intacct-api,deleted or private,,False
+443,Team-SSEUDAM/Sseudam-Server,downloaded,Continued,Master-Thesis-188199/KnowledgeCheckr,downloaded,Not included,True
+444,konveyor/tackle-ui-tests,downloaded,Continued,babalae/better-genshin-impact,downloaded,Not yet labelled,True
+445,woowacourse-teams/2025-coffee-shout,downloaded,Not yet labelled,cowprotocol/cow-sdk,downloaded,Continued,True
+446,bipoool/clouding,downloaded,Excluded,armbian/configng,downloaded,Continued,True
+447,hacs/integration,downloaded,Not included,Team-return/JOBIS-ANDROID-V2,downloaded,Excluded,True
+448,opentiny/fluent-editor,downloaded,Not included,loomi-labs/arco,downloaded,Continued,True
+449,wzc520pyfm/ant-design-x-vue,downloaded,Continued,glific/glific,downloaded,Continued,True
+450,bitbomdev/minefield,downloaded,Continued,y-scope/spider,downloaded,Continued,True
+451,Mkamono/share-cart,downloaded,Not included,Oxen-AI/Oxen,downloaded,Continued,True
+452,RussOakham/macro-ai,downloaded,Not included,plugwise/python-plugwise-usb,downloaded,Excluded,True
+453,WxboySuper/Esports-Pickem-Discord-Bot,downloaded,Not included,it-at-m/refarch-templates,downloaded,Continued,True
+454,beyond-sw-camp/be13-fin-aesopwow-subsub_clipclop-BE,downloaded,Not included,konveyor/tackle2-ui,downloaded,Continued,True
+455,caverav/auditforge,downloaded,Not included,enkryptcom/enKrypt,downloaded,Not included,True
+456,ondatra-ai/awesome-claude-mcp,downloaded,Continued,akAredminEogre/frog-frame-front,deleted or private,,False
+457,osvauld/osvauld,downloaded,Continued,maximhq/maxim-docs,downloaded,Continued,True
+458,Learnathon-By-Geeky-Solutions/dynamic-dev,downloaded,Excluded,WilliamAGH/williamcallahan.com,downloaded,Not included,True
+459,husarion/panther_ros,downloaded,Not included,snakemake/snakemake-wrappers,downloaded,Continued,True
+460,szigmon/openshift-dpf,downloaded,Excluded,antoinezanardi/goat-it-api,downloaded,Not included,True
+461,philoserf/site,downloaded,Continued,Hack4Impact-UMD/food-for-all-dc,downloaded,Continued,True
+462,ProjectTech4DevAI/ai-platform,downloaded,Continued,aurora-is-near/intents-swap-widget,downloaded,Continued,True
+463,jyourstone/jellyfin-smartplaylist-plugin,downloaded,Continued,PatrickJS/awesome-angular,downloaded,Continued,True
+464,umee-network/umee,deleted or private,,appknox/irene,downloaded,Continued,False
+465,Crypto-Jaguars/Revo-Marketplace,downloaded,Not included,ELEVATE-Project/user,downloaded,Not included,True
+466,IE-Network-Solutions/CRM-Front-End-,deleted or private,,bennypowers/cem,downloaded,Continued,False
+467,KOSTA-SoftwareCampus-Bundang/softwarecampus-backend,downloaded,Not included,WebFirstLanguage/wfl,downloaded,Continued,True
+468,daite-cell/rcparish-app,downloaded,Excluded,synthesizer-project/synthesizer,downloaded,Continued,True
+469,darvaza-proxy/x,downloaded,Not included,bhklab/med-imagetools,downloaded,Not included,True
+470,devoter-xyz/devoter-api,downloaded,Excluded,ant-design/pro-components,downloaded,Continued,True
+471,gitroomhq/postiz-app,downloaded,Continued,grumpycoders/pcsx-redux,downloaded,Continued,True
+472,heboai/hebo,downloaded,Continued,kortex-hub/kortex,downloaded,Continued,True
+473,okp4/docs,downloaded,Continued,ast-grep/ast-grep,downloaded,Continued,True
+474,pwill12/Bill-payment,downloaded,Not included,openMF/android-client,downloaded,Continued,True
+475,weareinreach/InReach,downloaded,Transitional,klever-io/kleverscan,downloaded,Not included,True
+476,wepublish/wepublish,downloaded,Discontinued,MultiboxLabs/flow-browser,downloaded,Continued,True
+477,GU-99/grow-up-pms,downloaded,Continued,dimagi/open-chat-studio,downloaded,Not included,True
+478,odradev/odra,downloaded,Not included,fylein/fyle-xero-api,deleted or private,,False
+479,celestiaorg/knuu,downloaded,Continued,tryAGI/LangSmith,downloaded,Continued,True
+480,CHA-CALL/ChaCall-FE,downloaded,Excluded,MoonModules/MoonLight,downloaded,Continued,True
+481,Provable-Games/loot-survivor,downloaded,Not included,mineadmin/MineAdmin,downloaded,Not included,True
+482,utfprpb-oficina202502/laboratorio-dainf-client,deleted or private,,jniebuhr/gaggimate,downloaded,Continued,False
+483,vultisig/plugin,downloaded,Continued,GooeyAI/gooey-server,downloaded,Continued,True
+484,0235-jp/karakuri_agent,deleted or private,,jetstreamgg/tarmac,downloaded,Continued,False
+485,Multisite-Ultimate/ultimate-multisite,downloaded,Continued,6529-Collections/6529seize-backend,downloaded,Continued,True
+486,Susanghan-guys/be,downloaded,Not included,Hack4Impact-UMD/winrock-international,downloaded,Continued,True
+487,Team-SSEUDAM/Sseudam-iOS,downloaded,Not included,MOVIEBOOKIE/MOVIEBOOKIE_BE,downloaded,Not included,True
+488,biyard/dagit,downloaded,Not included,sourcebot-dev/sourcebot,downloaded,Continued,True
+489,colinhacks/zod,downloaded,Transitional,wandb/helm-charts,downloaded,Continued,True
+490,shravan20/prodexplora,downloaded,Not included,FalkorDB/FalkorDB,downloaded,Not yet labelled,True
+491,starknet-id/app.starknet.id,downloaded,Continued,rad-ui/ui,downloaded,Continued,True
+492,toango123zx/Trip,downloaded,Excluded,wundergraph/graphql-go-tools,downloaded,Continued,True
+493,NibiruChain/nibiru,downloaded,Continued,grendel-consulting/steampipe-plugin-kolide,downloaded,Not included,True
+494,PalisadoesFoundation/switchmap-ng,downloaded,Not included,kirilklein/PHAIR_EHR,downloaded,Continued,True
+495,home-assistant/supervisor,downloaded,Continued,testsigmahq/testsigma-addons,downloaded,Continued,True
+496,leonj1/cat-emails,downloaded,Excluded,FluffyLabs/typeberry,downloaded,Continued,True
+497,deltadevsde/prism,downloaded,Continued,PaladinCloud/ce-extensions,downloaded,Continued,True
+498,Konkuk-25-FinalProject/Donet-BE,downloaded,Not included,atlas-kit/atlas,downloaded,Continued,True
+499,Maathru/Frontend-Web-,downloaded,Not included,tutur3u/platform,downloaded,Continued,True
+500,Modelly-official/MODELLY-BE,downloaded,Not included,QWED-AI/qwed-verification,downloaded,Continued,True
+501,Nody-Studio/nody-backend,downloaded,Excluded,badass-courses/course-builder,deleted or private,,False
+502,TEAM-DoDream/DoDream_FE,downloaded,Excluded,initech-eng/y2k,downloaded,Continued,True
+503,YAPP-Github/26th-Web-Team-1-FE,downloaded,Not included,mattay/tourrankings,downloaded,Not yet labelled,True
+504,buildccho/BuildCha,downloaded,Not included,lanelayer/core-lane,downloaded,Continued,True
+505,cozy-corner/saga-frontier2-chain,downloaded,Not included,Facets-cloud/facets-modules,downloaded,Continued,True
+506,heroui-inc/heroui,downloaded,Not included,hrzlgnm/mdns-browser,downloaded,Continued,True
+507,open-ibc/ibc-app-solidity-template,downloaded,Not included,initia-labs/initia,downloaded,Continued,True
+508,pingSubhajit/letraz,downloaded,Continued,zard-ui/zardui,downloaded,Continued,True
+509,pknu-wap/Trace_Android,downloaded,Not included,sashakt-platform/sashakt-core,downloaded,Continued,True
+510,shinaBR2/sworld-backend,deleted or private,,redpanda-data/cloud-docs,deleted or private,,False
+511,watanabe0055/pokemon-book,downloaded,Not included,container-registry/harbor-satellite,downloaded,Not included,True
+512,dacadeorg/dacade-frontend-app,downloaded,Continued,Southclaws/storyden,downloaded,Continued,True
+513,CupOfMakiato/SEP490_PCC,downloaded,Excluded,relay-funder/relay-funder-app,downloaded,Continued,True
+514,fingertips18/fingertips18.github.io,downloaded,Not included,Snake-AID/SnakeAid.Backend,downloaded,Excluded,True
+515,binnmti/Pinetree,downloaded,Excluded,PKUHPC/CraneSched-FrontEnd,downloaded,Continued,True
+516,RequestNetwork/web-components,downloaded,Continued,damongolding/immich-kiosk,downloaded,Not included,True
+517,Emurgo/yoroi,downloaded,Transitional,BoltzExchange/boltz-backend,downloaded,Continued,True
+518,KEA-ChunSam/PlayUs-community-service,downloaded,Not included,Gravender/boardgames,downloaded,Not included,True
+519,LumintelAnalytics/ChainReport-AI,downloaded,Not included,KU-rum/KU-ROOM-Web,downloaded,Continued,True
+520,NaiDevOpsCom/ndc-redesign-website,downloaded,Not included,MiguelRipoll23/financeserver,deleted or private,,False
+521,SnapSplit-hongik2025/SnapSplit-Front,downloaded,Not included,haidertm/bathroom-planner-3d-vuejs,downloaded,Continued,True
+522,VibeTensor/IssueFlow,downloaded,Not included,Team5924/GoldenGateRobotics2026,downloaded,Not included,True
+523,bluewave-labs/guidefox,deleted or private,,video-db/Director,downloaded,Continued,False
+524,btipling/foundations,deleted or private,,rage/secret-project-331,downloaded,Continued,False
+525,get2knowio/deacon,no CodeRabbit reviews,No activity,aviralgarg05/NexumDB,downloaded,Not included,False
+526,gsainfoteam/idp-be,downloaded,Not included,openshift-assisted/cluster-api-provider-openshift-assisted,downloaded,Not included,True
+527,hungpham10/algorithm,deleted or private,,opentiny/tiny-robot,downloaded,Continued,False
+528,kamiazya/web-csv-toolbox,downloaded,Continued,PHAREHUB/PHARE,downloaded,Continued,True
+529,meetnearme/api,deleted or private,,codaishin/project-zyheeda-bevy,downloaded,Continued,False
+530,openmobilemaps/maps-core,downloaded,Not included,themesberg/flowbite-react,downloaded,Continued,True
+531,oraichain/oraidex-sdk,downloaded,Transitional,rudderlabs/rudder-integrations-config,downloaded,Not included,True
+532,pranav100000/beatgen,downloaded,Continued,rkroska/ACECustom,downloaded,Continued,True
+533,umijs/umi,downloaded,Transitional,initia-labs/minievm,downloaded,Continued,True
+534,tktcorporation/vrchat-photo-journey,downloaded,Continued,testsigmahq/testsigma-docs,downloaded,Continued,True
+535,incmixlabs/backend,downloaded,Continued,csg-org/CompactConnect,downloaded,Continued,True
+536,bob-collective/bob,downloaded,Continued,MostroP2P/mobile,downloaded,Continued,True
+537,koupleless/runtime,downloaded,Continued,hoprnet/ct-research,downloaded,Continued,True
+538,jakejarvis/domainstack.io,downloaded,Excluded,8monkey-ai/hebo-gateway,downloaded,Continued,True
+539,pyupio/safety,downloaded,Continued,ably/ably-js,downloaded,Continued,True
+540,wirenboard/website,downloaded,Transitional,PSMRI/Common-API,downloaded,Continued,True
+541,3IDLES/idle-server,downloaded,Not included,sunfish-shogi/shogihome,downloaded,Continued,True
+542,Corvax-Frontier/Frontier,downloaded,Discontinued,mira-amm/mira-amm-web,downloaded,Excluded,True
+543,F-O-T/contentagen-nx,downloaded,Not included,DeutscheModelUnitedNations/munify-delegator,downloaded,Continued,True
+544,PatientPaI/backend,downloaded,Excluded,s-hirano-ist/s-public,downloaded,Continued,True
+545,School-of-Company/Expo-Client,downloaded,Excluded,CleverTap/clevertap-android-sdk,downloaded,Not included,True
+546,Stadt-Geschichte-Basel/stadtgeschichtebasel.ch,downloaded,Continued,data-mermaid/mermaid-webapp,downloaded,Continued,True
+547,alleslabs/celatone-frontend,downloaded,Continued,projectdiscovery/nuclei,downloaded,Continued,True
+548,kanewaltman/CM-web,deleted or private,,Altinn/altinn-notifications,downloaded,Continued,False
+549,line/abc-user-feedback,downloaded,Not included,hyperlane-xyz/hyperlane-registry,downloaded,Continued,True
+550,okp4/okp4d,downloaded,Not included,ideacrew/fdsh_gateway,deleted or private,,False
+551,Giveth/impact-graph,deleted or private,,home-assistant/addons,downloaded,Continued,False
+552,actualbudget/actual-server,downloaded,Excluded,DOCGroup/ACE_TAO,downloaded,Continued,True
+553,biwakonbu/reviewtask,downloaded,Not included,ComposeGears/Valkyrie,downloaded,Continued,True
+554,ita-social-projects/StreetCode_Client,downloaded,Not included,asyncapi/community,downloaded,Continued,True
+555,ttizze/eveeve,downloaded,Continued,tekdi/user-microservice,downloaded,Continued,True
+556,woowacourse-teams/2025-feed-zupzup,downloaded,Not included,QueueLab/QCX,downloaded,Continued,True
+557,CliMA/ClimaAtmos.jl,downloaded,Discontinued,Walkover-Web-Solution/Giddh-Website,deleted or private,,False
+558,DaveMBush/SmartNgRX,downloaded,Continued,okitan/4sq-venue,downloaded,Continued,True
+559,PotentialRadar/PR-Front,downloaded,Not included,fennsaji/disciplefy,downloaded,Continued,True
+560,SeoBlack/Terminal-Zero,downloaded,Not included,utopia-php/database,downloaded,Continued,True
+561,TheKorrent/Korrent,downloaded,Not included,Galaxy-KJ/Galaxy-DevKit,downloaded,Continued,True
+562,WxboySuper/Productivity-App,deleted or private,,flightctl/flightctl-ui,downloaded,Continued,False
+563,YAPP-Github/26th-Web-Team-3-BE,downloaded,Not included,akash-network/chain-sdk,downloaded,Continued,True
+564,kohta9521/UFES2024_Official_Site,downloaded,Not included,Plant-for-the-Planet-org/planet-webapp,downloaded,Continued,True
+565,r0227n/flutter_template_project,downloaded,Not included,openfga/openfga,downloaded,Continued,True
+566,y3owk1n/neru,downloaded,Not included,Losseni-dia/reservationsSpringBoot,downloaded,Not included,True
+567,ChatGPTNextWeb/NextChat,downloaded,Continued,SuperteamDAO/earn,downloaded,Continued,True
+568,hermetoproject/hermeto,downloaded,Transitional,konveyor/analyzer-lsp,downloaded,Continued,True
+569,holdex/trial,downloaded,Continued,ucdjs/ucd,downloaded,Continued,True
+570,pixel-genius/pixel-client,downloaded,Not included,cozystack/website,downloaded,Continued,True
+571,Promise-of-Blood/umpa-ios,deleted or private,,alauda/acp-docs,downloaded,Continued,False
+572,atwoz-dev/atwoz_server,downloaded,Continued,wt-xyz/starboard,downloaded,Continued,True
+573,BU-Spark/se-stolen-artifacts,downloaded,Not included,Meeting-BaaS/meet-teams-bot,deleted or private,,False
+574,BetrixDev/ssm-brawl,downloaded,Not included,OpenMarch/OpenMarch,downloaded,Continued,True
+575,Devasy23/splitwiser,downloaded,Not included,enviodev/hyperindex,downloaded,Continued,True
+576,FlatFilers/flatfile-plugins,downloaded,Continued,LondheShubham153/90DaysOfDevOps,downloaded,Not included,True
+577,Learnathon-By-Geeky-Solutions/h3cker,downloaded,Not included,photoview/photoview,downloaded,Continued,True
+578,Learnathon-By-Geeky-Solutions/snake-charmers,downloaded,Not included,redpanda-data/docs,deleted or private,,False
+579,MedoryHQ/MedoryPilot,deleted or private,,Tony363/SuperClaude,downloaded,Excluded,False
+580,SnapSplit-hongik2025/SnapSplit-Back,downloaded,Not included,ffortier/mono,downloaded,Continued,True
+581,Y-Five/gbjs-be,downloaded,Not included,halfdomelabs/baseplate,downloaded,Continued,True
+582,andrewgari/starbunk-js,downloaded,Continued,initia-labs/interwovenkit,downloaded,Continued,True
+583,aversini/node-cli,downloaded,Continued,espressif/idf-eclipse-plugin,downloaded,Continued,True
+584,bazdevelopment/fit-log-mobile,deleted or private,,nanoframework/nanoFramework.IoT.Device,downloaded,Continued,False
+585,databuddy-analytics/Databuddy,deleted or private,,lokalise/shared-ts-libs,deleted or private,,False
+586,deepgram/deepgram-dotnet-sdk,downloaded,Continued,wailsapp/wails,downloaded,Transitional,True
+587,developerhost/gotoshisha,downloaded,Excluded,DalgoT4D/DDP_backend,downloaded,Continued,True
+588,elimu-ai/appstore,downloaded,Continued,Lamatic/Lamatic-Docs,downloaded,Discontinued,True
+589,kleros/kleros-website-v2,downloaded,Continued,OpenSecretCloud/Maple,downloaded,Continued,True
+590,meian/atgo,downloaded,Excluded,apolloconfig/apollo,downloaded,Continued,True
+591,mosip/inji-certify,downloaded,Not included,Teamie71/folioo-ai,downloaded,Continued,True
+592,noble-assets/orbiter,downloaded,Excluded,cozy-corner/y-junctions,downloaded,Continued,True
+593,private-attribution/draft,downloaded,Continued,ESPresense/ESPresense-companion,downloaded,Not included,True
+594,rollkit/go-execution-abci,downloaded,Transitional,mailpoet/mailpoet,downloaded,Continued,True
+595,sKawashima/Kirika,downloaded,Not included,zenstackhq/zenstack-docs,downloaded,Continued,True
+596,susumutomita/browser,downloaded,Not included,weDevsOfficial/wp-user-frontend,downloaded,Continued,True
+597,sws2apps/sws2apps-docs,downloaded,Continued,yorkie-team/yorkie-js-sdk,downloaded,Continued,True
+598,tekdi/event-management-service,downloaded,Not included,enzonotario/vitepress-openapi,downloaded,Not included,True
+599,umekikazuya/project-euler,downloaded,Not included,paycrest/noblocks,deleted or private,,False
+600,rollkit/docs,downloaded,Continued,Pinelab-studio/pinelab-vendure-plugins,downloaded,Continued,True
+601,sunfish-shogi/electron-shogi,no CodeRabbit reviews,No activity,jnicrimi/portfolio,deleted or private,,False
+602,boarlabsxyz/razom,downloaded,Continued,Lundalogik/lime-elements,downloaded,Continued,True
+603,dallay/hatchgrid,deleted or private,,OpenZeppelin/openzeppelin-contracts,downloaded,Continued,False
+604,zeta-chain/docs,downloaded,Continued,git-goods/git-animal-client,downloaded,Continued,True
+605,KEA-ChunSam/PlayUs-user-service,downloaded,Not included,alauda/knowledge,downloaded,Continued,True
+606,LinkrewProject/Linkrew-frontend,deleted or private,,Taylor-CCB-Group/MDV,downloaded,Continued,False
+607,Student-Center/3days-ios,downloaded,Not included,ttizze/evame,downloaded,Continued,True
+608,WaspBot/waspbot.xyz,downloaded,Not included,MyFriendBen/benefits-calculator,downloaded,Continued,True
+609,cmm-academy/SuperHeroArch,downloaded,Not included,hcavarsan/kftray,downloaded,Continued,True
+610,evalify/evalify-frontend,downloaded,Not included,hyochan/expo-iap,downloaded,Continued,True
+611,kaisa1310/TeddyShop,downloaded,Not included,mvdwetering/yamaha_ynca,downloaded,Continued,True
+612,matous-volf/political-leaning-prediction,downloaded,Continued,Autonomy-Logic/openplc-editor,downloaded,Not included,True
+613,oonisidesu/cub3D,downloaded,Not included,architecture-building-systems/CityEnergyAnalyst,downloaded,Continued,True
+614,ukma-cs-ssdm-2025/team-bottleneck,downloaded,Not included,AutomatosAI/automatos-ai,downloaded,Continued,True
+615,talmolab/sleap,downloaded,Excluded,sca075/mqtt_vacuum_camera,downloaded,Continued,True
+616,cycleccc/wangEditor-next,deleted or private,,scroll-tech/scroll,downloaded,Continued,False
+617,gs223gs/remeet-web,downloaded,Not included,flanksource/config-db,downloaded,Continued,True
+618,ita-social-projects/StreetCode,downloaded,Not included,guarzo/wanderer-notifier,downloaded,Continued,True
+619,kgu-developers/aics-server,downloaded,Continued,MyEtherWallet/MyEtherWallet,downloaded,Not included,True
+620,kroma-network/kroma,downloaded,Continued,FalkorDB/falkordb-omnistrate,deleted or private,,False
+621,lightningnetwork/lnd,downloaded,Not included,TobiasLaross/IntelliNest,downloaded,Continued,True
+622,GoTogether-Inc/frontend,downloaded,Excluded,openshift-assisted/assisted-installer-ui,downloaded,Continued,True
+623,TraitForge/traitforge-client,downloaded,Continued,AltimateAI/vscode-dbt-power-user,downloaded,Continued,True
+624,AURORALAOrg/aurora-frontend,duplicate name,Excluded,AOSSIE-Org/Devr.AI,downloaded,Continued,False
+625,DrJLabs/codex-completions-api,downloaded,Continued,BoltzExchange/boltz-web-app,downloaded,Continued,True
+626,FlipNoteTeam/FlipNote-BE,downloaded,Not included,Duncan1106/HA-Config,downloaded,Continued,True
+627,HAHAMud/ease-trip,downloaded,Not labelled,magicant/yash-rs,downloaded,Continued,True
+628,KEA-ChunSam/PlayUs-twp-service,downloaded,Not included,IgnisDa/ryot,downloaded,Continued,True
+629,LifeAsGame/lifeasgame-backend,downloaded,Not included,Dev-Pross/BuildFlow,downloaded,Continued,True
+630,LumeWeb/web,downloaded,Transitional,Laisky/one-api,downloaded,Excluded,True
+631,OasisDEX/oasis-borrow,deleted or private,,SigNoz/charts,downloaded,Continued,False
+632,Team-SaleMale/BE,downloaded,Not included,FriedDinoEggs/Nexus,downloaded,Continued,True
+633,abo3skr2019/Student-Club-Management-System,downloaded,Continued,SeedCompany/cord-api-v3,deleted or private,,False
+634,happy-pill/happyPill_Back,downloaded,Not included,snapshotmanager/snapm,downloaded,Continued,True
+635,idrinth-api-bench/documentation-website,downloaded,Not included,satoren/y_ex,downloaded,Continued,True
+636,kizuna-org/akari,downloaded,Not included,ChuckBuilds/ledmatrix-plugins,downloaded,Continued,True
+637,mojisdev/mojis,downloaded,Not included,mostlygeek/llama-swap,downloaded,Continued,True
+638,naruto1031/ScholarSync-frontend,downloaded,Not included,firoorg/firo,downloaded,Continued,True
+639,bpg/terraform-provider-proxmox,downloaded,Continued,Canner/wren-engine,downloaded,Continued,True
+640,y-scope/yscope-log-viewer,downloaded,Continued,PalisadoesFoundation/talawa,downloaded,Not included,True
+641,RareSecond/libify,deleted or private,,rivenmedia/riven,downloaded,Continued,False
+642,ai-christianson/RA.Aid,downloaded,Excluded,chainstack/dev-portal,downloaded,Continued,True
+643,axone-protocol/hub,downloaded,Excluded,ff14-advanced-market-search/saddlebag-with-pockets,downloaded,Continued,True
+644,eco-dessert-platform/dessert-front,downloaded,Discontinued,orcasound/orcanode-monitor,downloaded,Continued,True
+645,ju-ki/personal-blog-site,downloaded,Not included,gnosisguild/enclave,downloaded,Not included,True
+646,jokob-sk/NetAlertX,downloaded,Continued,SpecterOps/bloodhound-docs,downloaded,Continued,True
+647,AURORALAOrg/AURORA-Frontend,duplicate name,,craftercms/studio-ui,downloaded,Continued,False
+648,Active-Matrix/proximity,downloaded,Not included,prosekit/prosekit,downloaded,Continued,True
+649,Axiomatic-AI/ax-mcp,deleted or private,,AOSSIE-Org/Resonate,downloaded,Continued,False
+650,MIERUNE/svelte-maplibre-gl,downloaded,Not included,scroll-tech/go-ethereum,downloaded,Continued,True
+651,PotLock/curatedotfun,downloaded,Continued,solid-connection/solid-connect-server,downloaded,Continued,True
+652,Team-bbangbbangs/Edukit-FE,downloaded,Excluded,TEAM-HOUME/HOUME-SERVER,downloaded,Continued,True
+653,athina-ai/athina-evals,downloaded,Continued,kinde-oss/kinde-auth-nextjs,downloaded,Continued,True
+654,conneroisu/dotfiles,deleted or private,,acgetchell/delaunay,downloaded,Continued,False
+655,dkorecko/Ticky,downloaded,Not included,initia-labs/rollytics,downloaded,Excluded,True
+656,docmost/docmost,downloaded,Continued,Code-the-Change-YYC/salvationarmy,downloaded,Excluded,True
+657,holdex/holdex-venture-studio,deleted or private,,gnh1201/welsonjs,downloaded,Continued,False
+658,hugegraph/hugegraph,downloaded,Continued,PATCH-UPGRADE/viper,downloaded,Continued,True
+659,innovateorange/DiscordBot,downloaded,Continued,leynos/cmd-mox,downloaded,Continued,True
+660,leynos/falcon-pachinko,downloaded,Continued,netgrif/application-engine,downloaded,Not included,True
+661,riya-amemiya/UMT,downloaded,Discontinued,suitenumerique/meet,downloaded,Continued,True
+662,sweetmantech/el-nino-map,downloaded,Continued,tegojs/tego,downloaded,Continued,True
+663,unrs/unrs-resolver,downloaded,Not included,unraid/docs,downloaded,Continued,True
+664,vicb/flyXC,downloaded,Continued,MostroP2P/mostro,downloaded,Continued,True
+665,vultisig/plugin-marketplace,downloaded,Continued,RocketChat/Rocket.Chat.Electron,downloaded,Continued,True
+666,Stellar-Rent/stellar-rent,downloaded,Continued,glific/glific-frontend,downloaded,Continued,True
+667,rshade/pulumicost-core,downloaded,Continued,marko-js/marko,downloaded,Continued,True
+668,SCAICT/SCAICT-uwu,downloaded,Not included,plugwise/python-plugwise,downloaded,Continued,True
+669,baptisteArno/typebot.io,downloaded,Continued,dashpay/dash-wallet,downloaded,Continued,True
+670,kirilklein/corebehrt_phair,downloaded,Not included,niklak/dom_smoothie,downloaded,Not included,True
+671,AntonButov/dagger-dsl,downloaded,Not included,tisnik/test-dependabot-no-devs,downloaded,Continued,True
+672,CypherPlay/Vaultis-contract,downloaded,Not included,19leva89/react-ts-next-crypto-dashboard,deleted or private,,False
+673,Learnathon-By-Geeky-Solutions/artisan-forces,downloaded,Not included,un-ts/eslint-plugin-import-x,downloaded,Not included,True
+674,Octav-Labs/sonarwatch-portfolio,deleted or private,,TEAM-ROMROM/RomRom-FE,downloaded,Continued,False
+675,Y-edu/Y-edu-backend,downloaded,Not included,miquido/draive,downloaded,Continued,True
+676,akiojin/unity-mcp-server,downloaded,Not included,armbian/armbian.github.io,downloaded,Continued,True
+677,kiliantyler/kil.dev,downloaded,Not included,codespecs/daikon,downloaded,Continued,True
+678,stardustai/dataset-viewer,downloaded,Not included,lightspeed-core/lightspeed-evaluation,downloaded,Continued,True
+679,txtx/txtx,downloaded,Discontinued,armbian/documentation,downloaded,Continued,True
+680,RoundingWell/care-ops-frontend,downloaded,Continued,MatheMatrix/zstack-vyos,downloaded,Not included,True
+681,JECT-Study/PICK-O-Client,downloaded,Not included,zardoy/minecraft-web-client,downloaded,Continued,True
+682,crytic/slither,downloaded,Not included,shakacode/control-plane-flow,downloaded,Not included,True
+683,matfij/particle-simulator,downloaded,Continued,TEAM-ROMROM/RomRom-BE,downloaded,Continued,True
+684,piotrkantorowicz/Expenso,downloaded,Continued,kashifkhan0771/utils,downloaded,Continued,True
+685,Argus-Labs/world-cli,downloaded,Not included,resilient-tech/india-compliance,downloaded,Continued,True
+686,analogdotnow/Analog,downloaded,Not included,TiendaNube/nimbus-design-system,downloaded,Continued,True
+687,hats-finance/hats,downloaded,Continued,plugwise/plugwise-beta,downloaded,Continued,True
+688,squidit/react-css,downloaded,Continued,krystxf/metro-now,downloaded,Not included,True
+689,devoter-xyz/devoter-app,downloaded,Excluded,OpenCCU/OpenCCU,downloaded,Continued,True
+690,ephemeraHQ/convos-backend,downloaded,Continued,paycrest/aggregator,deleted or private,,False
+691,unclecode/crawl4ai,downloaded,Continued,scsc-init/homepage_init_frontend,downloaded,Continued,True
+692,DevFDev/frontend,downloaded,Not included,rh-ecosystem-edge/nvidia-ci,downloaded,Continued,True
+693,GravityKit/GravityView,deleted or private,,DASDAE/dascore,downloaded,Continued,False
+694,KYVENetwork/chain,downloaded,Not included,starcoinorg/starcoin,downloaded,Continued,True
+695,Kuama-IT/kuama-control-center,downloaded,Not included,DalgoT4D/webapp,downloaded,Continued,True
+696,MahmoudKamel0/rose-app,downloaded,Not included,SMWU-NUDA/nuda-server,downloaded,Not included,True
+697,NikolajKrogh/dong,downloaded,Not included,napzakmarket/Napzak-BE,downloaded,Continued,True
+698,OICAR-07-ePrometna/ePrometna_WebApp,downloaded,Not included,debate-timer/debate-timer-fe,downloaded,Continued,True
+699,PatRogala/eduforge,downloaded,Not included,Altinn/altinn-profile,downloaded,Continued,True
+700,Spherre-Labs/spherre,downloaded,Not included,sashakt-platform/sashakt-portal,downloaded,Continued,True
+701,canopas/cloud-gallery,downloaded,Not included,Oudwins/zog,downloaded,Not included,True
+702,doriansarry47-creator/planning,downloaded,Not included,Forte11Cuba/elcaju,downloaded,Not included,True
+703,juherr/evolve,downloaded,Not included,still-forest/canopy,downloaded,Continued,True
+704,kenjiwilkins/html-playground,downloaded,Not included,BlackBeltTechnology/judo-ui-react-template,downloaded,Continued,True
+705,kohta9521/Go_Backend_Study,downloaded,Not included,shakacode/react_on_rails,downloaded,Continued,True
+706,JR26-P3-MeetlyOmni/meetlyomni-backend,downloaded,Not included,GetStream/stream-chat-flutter,downloaded,Continued,True
+707,OneKeyHQ/firmware-pro,downloaded,Continued,Mdwiki-TD/tdc,downloaded,Not included,True
+708,jetstreamgg/webapp,downloaded,Excluded,it-at-m/swim,downloaded,Continued,True
+709,sparkdotfi/spark-alm-controller,downloaded,Transitional,Lumiwealth/lumibot,downloaded,Continued,True
+710,ExocoreNetwork/exocore-contracts,downloaded,Continued,XRPLF/xrpl.js,downloaded,Continued,True
+711,danielgtaylor/huma,downloaded,Continued,OpenVoiceOS/ovos-installer,downloaded,Continued,True
+712,Team-TicketMate/ticketmate-server,downloaded,Continued,InjectiveLabs/injective-docs,downloaded,Continued,True
+713,ELEVATE-Project/graduation-portal,downloaded,Not included,Chachamaru127/claude-code-harness,downloaded,Continued,True
+714,Learnathon-By-Geeky-Solutions/sketchboard,downloaded,Excluded,guarzo/wanderer,downloaded,Not yet labelled,True
+715,MEXA-TECHUB-PVT-Ltd/WotchaGotcha-WebApp-stagging,downloaded,Not included,ably/ably-java,downloaded,Continued,True
+716,R44VC0RP/inbound,downloaded,Continued,Project-MONAI/MONAI,downloaded,Continued,True
+717,Techeer-Hogwarts/nest,deleted or private,,horsicq/Detect-It-Easy,downloaded,Not included,False
+718,Thomas-Martins/psl-app,downloaded,Continued,jpudysz/react-native-unistyles,downloaded,Continued,True
+719,keertirajmalik/expenser,downloaded,Not included,imua-xyz/imuachain,downloaded,Continued,True
+720,kodadot/nft-gallery,downloaded,Excluded,mheob/config,downloaded,Continued,True
+721,lgdlong/LibraryWeb_PRJ301,downloaded,Not included,jsdelivr/globalping,downloaded,Continued,True
+722,ministation/mini-station-14,downloaded,Continued,weibaohui/k8m,downloaded,Continued,True
+723,open-ibc/vibc-core-smart-contracts,downloaded,Continued,themesberg/flowbite-svelte,downloaded,Continued,True
+724,petabi/review-database,downloaded,Transitional,Kommunicate-io/Kommunicate-Web-SDK,downloaded,Not included,True
+725,polkassembly/app,downloaded,Excluded,yshavit/mdq,downloaded,Transitional,True
+726,pp8817/Chukchuk-haksa_Server,deleted or private,,ita-social-projects/VictoryCenter-Back,downloaded,Continued,False
+727,thangpo/flutter-app,downloaded,Not included,FindMalek/dukkani,downloaded,Continued,True
+728,zerocracy/judges-action,downloaded,Continued,deronek/poe-disenchant-tool,downloaded,Continued,True
+729,CareEvolution/MyDataHelpsUI,downloaded,Continued,5ouma/reproxy,downloaded,Not included,True
+730,Fabio-k/Esportiva,downloaded,Not included,cansadadeserfeliz/desparchado,downloaded,Continued,True
+731,RequestNetwork/requestNetwork,downloaded,Continued,fireproof-storage/fireproof,downloaded,Continued,True
+732,BuildCanada/CanadaSpends,downloaded,Discontinued,dennis-adrian/glitter-nextjs,downloaded,Continued,True
+733,MANTRA-Chain/mantrachain-e2e,downloaded,Not included,BIBSYSDEV/NVA-Frontend,downloaded,Not included,True
+734,NOVUS-X/StarkMate,downloaded,Not included,BoltzExchange/boltz-client,downloaded,Continued,True
+735,RajdeepDs/coordinize,downloaded,Not included,FlipNoteTeam/FlipNote-FE,downloaded,Not included,True
+736,agentuity/cli,downloaded,Continued,kpi-ua/ecampus.kpi.ua,downloaded,Not included,True
+737,atwoz-dev/atwoz_app,deleted or private,,openfga/sdk-generator,downloaded,Continued,False
+738,beaver-lodge/charms,downloaded,Not included,icereed/paperless-gpt,downloaded,Continued,True
+739,bufferings/kori,downloaded,Continued,beenycool/bedwars-level-head,downloaded,Continued,True
+740,defi-wonderland/grants-stack-indexer-v2,downloaded,Not included,Camelcade/Perl5-IDEA,downloaded,Continued,True
+741,devoter-xyz/devoter-contracts,downloaded,Not included,CircuitVerse/CircuitVerseDocs,downloaded,Not included,True
+742,inboundemail/inbound,downloaded,Continued,LuizBertucci/10xdev,deleted or private,,False
+743,nestrilabs/nestri,downloaded,Not included,unkeyed/marketing,downloaded,Continued,True
+744,rollercoaster-dev/openbadges-modular-server,deleted or private,,xchainjs/xchainjs-lib,downloaded,Not included,False
+745,ropl-btc/RunesSwap.app,downloaded,Excluded,arkade-os/ts-sdk,downloaded,Continued,True
+746,salan70/baseball_player_journey,deleted or private,,ls1intum/Hephaestus,downloaded,Continued,False
+747,shapeshift/hdwallet,downloaded,Not included,Blueprints-org/blueprints,downloaded,Continued,True
+748,wingwogus/tribe-api,downloaded,Not included,OpenChemistry/avogadrolibs,downloaded,Not yet labelled,True
+749,talent-connect/connect,downloaded,Not included,PSMRI/FLW-Mobile-App,downloaded,Continued,True
+750,DamienReichhart/BackTrade,downloaded,Not included,JECT-Study/JECT-Official-WebSite-Server,downloaded,Continued,True
+751,MIERUNE/plateau-gis-converter,downloaded,Continued,sofastack/sofa-rpc,downloaded,Not included,True
+752,OICAR-07-ePrometna/ePrometna_Server,downloaded,Not included,novuhq/docs,downloaded,Continued,True
+753,Veloera/Veloera,deleted or private,,nank1ro/flutter-shadcn-ui,downloaded,Continued,False
+754,bandohq/widget,downloaded,Continued,hugegraph/hugegraph-ai,downloaded,Not included,True
+755,shuhuiluo/uniswap-v3-sdk-rs,downloaded,Continued,vechain/vechain-sdk-js,downloaded,Continued,True
+756,tari-project/tari-dan,downloaded,Continued,WJQSERVER-STUDIO/ghproxy,downloaded,Continued,True
+757,unknowIfGuestInDream/javafxTool,downloaded,Continued,zlib-ng/zlib-ng,downloaded,Continued,True
+758,z-korp/zkube,downloaded,Not included,united-manufacturing-hub/benthos-umh,downloaded,Continued,True
+759,RelativeSure/autocopr,downloaded,Continued,cryptomator/cryptomator,downloaded,Continued,True
+760,jcwang587/cgcnn2,downloaded,Excluded,opendatahub-io/kserve,downloaded,Continued,True
+761,21nOrg/tidigit,downloaded,Not included,BSSMEOD/EODIFRONT,downloaded,Not included,True
+762,Explore-Beyond-Innovations/ZeroXBridge_Sequencer,downloaded,Excluded,bigbio/pmultiqc,downloaded,Continued,True
+763,PBH-BTN/pbh-fe,downloaded,Not included,firstBitSportivnaya/PSSL,downloaded,Continued,True
+764,Stadt-Geschichte-Basel/forschung.stadtgeschichtebasel.ch,downloaded,Continued,kinde-oss/kinde-translations,downloaded,Continued,True
+765,Student-Center/3days-oas,downloaded,Not included,XRPLF/xrpl-py,downloaded,Continued,True
+766,Undertone0809/promptulate,downloaded,Continued,arkivanov/Decompose,downloaded,Continued,True
+767,WorqHat/worqhat-docs,downloaded,Not included,crate/cratedb-toolkit,downloaded,Transitional,True
+768,kuromiy/degbox,deleted or private,,EffortlessMetrics/slower-whisper,downloaded,Not included,False
+769,seat-catcher/SeatCatcher-iOS,downloaded,Not included,miquido/haiway,downloaded,Continued,True
+770,vincemano08/SporeFront,downloaded,Not included,Gaby-Station/Gaby-Station,downloaded,Continued,True
+771,yheihei/vlcnp_story,deleted or private,,uakihir0/kbsky,downloaded,Not included,False
+772,JourneyPlanner/JourneyPlanner,downloaded,Excluded,data-mermaid/mermaid-api,downloaded,Not included,True
+773,avelino/awesome-go,downloaded,Continued,snayyar00/accessibility-widget,deleted or private,,False
+774,checkly/checkly-cli,downloaded,Transitional,coralogix/cx-ios-sdk,downloaded,Continued,True
+775,gsainfoteam/groups-fe,downloaded,Continued,flipkart-incubator/varadhi,downloaded,Not included,True
+776,jzallen/fred_simulations,downloaded,Not included,TyRoXx/NonlocalityOS,downloaded,Continued,True
+777,ttoss/ttoss,downloaded,Continued,apibara/typescript-sdk,downloaded,Continued,True
+778,agentuity/sdk-js,downloaded,Continued,Arcadia-Solutions/arcadia,downloaded,Continued,True
+779,ERP-MUJ/ERP-SYS,downloaded,Not included,DeterminateSystems/nix-src,downloaded,Continued,True
+780,EducationalTools/src,downloaded,Continued,OWASP/Nettacker,downloaded,Continued,True
+781,EternalCodeTeam/EternalCore,downloaded,Continued,OlympusDAO/olympus-v3,downloaded,Continued,True
+782,MUTHUSELVAN1708/SOCO_Middleware,deleted or private,,cwchanap/DTXWeb,downloaded,Not included,False
+783,Provable-Games/tournaments,deleted or private,,niklak/dom_query,downloaded,Continued,False
+784,XIVIXMMI/task-management-api,downloaded,Not included,elysiajs/documentation,downloaded,Continued,True
+785,bystrogenomics/bystro,downloaded,Not included,Altinn/altinn-broker,downloaded,Continued,True
+786,expensetrackr/expensetrackr.app,deleted or private,,mpx-ecology/language-tools,downloaded,Continued,False
+787,go-fries/fries,downloaded,Not included,objectionary/eo,downloaded,Continued,True
+788,jmalicki/rust-advanced-heaps,downloaded,Not included,Crustack/NotallyX,downloaded,Continued,True
+789,msplke/goldroad,deleted or private,,GrayGhostDev/ToolboxAI-Solutions,deleted or private,,False
+790,openshift-assisted/assisted-service-mcp,downloaded,Excluded,leynos/chutoro,downloaded,Continued,True
+791,sderickson/saf-2025,downloaded,Not included,rrousselGit/riverpod,downloaded,Continued,True
+792,talmolab/stac-mjx,downloaded,Not included,OpenVoiceOS/ovos-core,downloaded,Continued,True
+793,tekdi/ubi-strapi-provider-mw,downloaded,Continued,pygame-community/pygame-ce,downloaded,Continued,True
+794,vusion-templates/lcap-template,downloaded,Not included,klever-io/kos-rs,downloaded,Continued,True
+795,sofastack/sofa-ark,downloaded,Continued,WMD-group/SMACT,downloaded,Not included,True
+796,tryAGI/ElevenLabs,downloaded,Continued,bootstrap-vue-next/bootstrap-vue-next,downloaded,Continued,True
+797,eukarya-inc/PLATEAU-VIEW-3.0,downloaded,Continued,it-at-m/refarch,downloaded,Continued,True
+798,Fordjour12/startup-connect,downloaded,Excluded,noobaa/noobaa-operator,downloaded,Continued,True
+799,Sejong-Balsamic/Malsami-FE,downloaded,Not included,OpenZeppelin/contracts-wizard,downloaded,Continued,True
+800,bMacroni/MindClear,deleted or private,,logilite/idempiere,downloaded,Not included,False
+801,canopas/splito,deleted or private,,DSM-PICK/PiCK2024_FRONT_V2,downloaded,Excluded,False
+802,elie222/inbox-zero,downloaded,Continued,y-scope/clp-ffi-js,downloaded,Continued,True
+803,konturio/disaster-ninja-be,downloaded,Continued,deepmodeling/dpdata,downloaded,Continued,True
+804,koupleless/docs,downloaded,Continued,hiqdev/hipanel-module-finance,downloaded,Continued,True
+805,tekdi/shiksha-middleware,downloaded,Continued,kimkulling/osre,downloaded,Continued,True
+806,EvolvingLMMs-Lab/lmms-eval,downloaded,Discontinued,DH-Crew/On-Dot-App,deleted or private,,False
+807,Sesante1/Veehive-app,downloaded,Not included,daaain/claude-code-log,downloaded,Continued,True
+808,hideaki1979/myportfoliosite,downloaded,Not included,gabber235/Typewriter,downloaded,Continued,True
+809,hub-datastep/demo-backend,deleted or private,,PublicDataWorks/verdad-frontend,downloaded,Not included,False
+810,hungtran3011/EComBackend,downloaded,Not included,HouseOfAngular/angular-love,downloaded,Continued,True
+811,lychen-lab/lychen,downloaded,Continued,Mentra-Community/MentraOS,downloaded,Not included,True
+812,mazerunner70/housef3,downloaded,Continued,pedroscosta/live-state,downloaded,Continued,True
+813,serabi/organized-glitter,deleted or private,,tryAGI/DeepInfra,downloaded,Continued,False
+814,tari-project/sha-p2pool,downloaded,Not included,tryAGI/Ultravox,downloaded,Continued,True
+815,tekdi/shikshav2.0,downloaded,Not included,wonderwhy-er/DesktopCommanderMCP,downloaded,Continued,True
+816,tryAGI/Cohere,downloaded,Continued,FalkorDB/GraphRAG-SDK,downloaded,Continued,True
+817,tryAGI/LangChain.Providers,downloaded,Continued,easyops-cn/next-basics,downloaded,Continued,True
+818,ukma-cs-ssdm-2025/team-circus,downloaded,Not included,netease-lcap/lcap-template,downloaded,Continued,True
+819,unlimited-excellence/horse-dao,downloaded,Not included,iseruuuuu/food_gram_app,downloaded,Continued,True
+820,yondako/yondako,downloaded,Continued,Kommunicate-io/Kommunicate-Android-Chat-SDK,downloaded,Not yet labelled,True
+821,aurora-is-near/aurora-launchpad-contracts,downloaded,Continued,civictheme/monorepo-drupal,downloaded,Continued,True
+822,teruteru214/instantcard,downloaded,Continued,forntoh/LcdMenu,downloaded,Continued,True
+823,it-at-m/sitzverteilung,downloaded,Continued,COW-dev/ddingdong-fe,downloaded,Not included,True
+824,Modic-2025/modic_backend,downloaded,Excluded,Teton-ai/smith,downloaded,Continued,True
+825,mobile-dev-16/flutter_app,downloaded,Not included,FalkorDB/docs,downloaded,Not included,True
+826,OneKeyHQ/cross-inpage-provider,downloaded,Continued,chain4travel/camino-messenger-bot,downloaded,Continued,True
+827,briansegs/manza-search,downloaded,Continued,OpenSecretCloud/opensecret,downloaded,Continued,True
+828,Alan-Jowett/ebpf-for-windows,downloaded,Not included,sesamyab/sesamy-components,downloaded,Continued,True
+829,BU-Spark/se-adat-louisville,downloaded,Not included,ClayTheMisfit/rhyme-lines,downloaded,Not included,True
+830,BharatSahAIyak/packages,deleted or private,,antoncoding/monarch,downloaded,Continued,False
+831,ByteBuildersLabs/ByteBeastsFrontend,downloaded,Not included,FroloEH/KVsite,downloaded,Continued,True
+832,EscapeFrame/clueBackend,downloaded,Excluded,QATCH-Technologies/nanovisQ,downloaded,Continued,True
+833,Fliplet/fliplet-widget-form-builder,downloaded,Continued,android-sms-gateway/docs-web,downloaded,Continued,True
+834,PayKids/paykids-android,downloaded,Not included,PSMRI/FLW-API,downloaded,Not yet labelled,True
+835,Real-Dev-Squad/discord-service,downloaded,Continued,kazupon/gunshi,downloaded,Continued,True
+836,Student-Center/3days-aos,downloaded,Not included,pdimens/harpy,downloaded,Continued,True
+837,Team-soft-macaron/WellMeet-Backend,deleted or private,,getdokan/storegrowth-sales-booster,downloaded,Continued,False
+838,WillFDA/motivia,deleted or private,,PSMRI/AMRIT-DB,downloaded,Continued,False
+839,inha-capstone-25-2/backend,downloaded,Not included,Hack4Impact-UMD/kfk-gift-registry,downloaded,Continued,True
+840,itizawa/wisblog,downloaded,Not included,alkem-io/test-suites,downloaded,Continued,True
+841,postman-bottler/bottler-be-clean-architecture,downloaded,Not included,nikosalonen/liiga_teletext,downloaded,Not included,True
+842,sleppy-navigators/study-up-backend,downloaded,Not included,rainlanguage/rain.interpreter,downloaded,Continued,True
+843,jellyfin/jellyfin-web,downloaded,Not included,adamsarok/perfume-tracker,downloaded,Not included,True
+844,kubb-labs/kubb,downloaded,Continued,ScoopInstaller/Versions,downloaded,Continued,True
+845,longhorn/longhorn-spdk-engine,downloaded,Not included,michaelcozzolino/flyonui-vue,downloaded,Not included,True
+846,trustbridgecr/dApp-TrustBridge,deleted or private,,indexnetwork/index,downloaded,Continued,False
+847,GreptimeTeam/greptimedb-operator,downloaded,Continued,FalkorDB/code-graph,downloaded,Not yet labelled,True
+848,fulcrumgenomics/prymer,downloaded,Not included,VilnaCRM-Org/website,downloaded,Continued,True
+849,dataquest-dev/DSpace,downloaded,Continued,nodesource/nsolid,downloaded,Not included,True
+850,5152Alotobots/5152_Reefscape,downloaded,Not included,kinde-oss/js-utils,downloaded,Continued,True
+851,ByteBuildersLabs/ByteBeastsBackend,downloaded,Not included,VilnaCRM-Org/website-infrastructure,downloaded,Not included,True
+852,CrimeMoot/Ganimed14,downloaded,Continued,EmplaAI/empla,downloaded,Continued,True
+853,Diplow/hexframe,downloaded,Continued,ForgeRock/ping-javascript-sdk,downloaded,Continued,True
+854,KomodoPlatform/komodo-wallet,downloaded,Not included,YOGIITSU-App/YOGIITSU_back,downloaded,Continued,True
+855,StarNumber12046/starnumber12046.github.io,downloaded,Continued,btcpayserver/btcpayserver-plugin-builder,downloaded,Continued,True
+856,Team-Wable/WABLE-iOS,downloaded,Continued,ixartz/Next-js-Boilerplate,downloaded,Continued,True
+857,Thomas-Martins/psl-api,downloaded,Excluded,YAPP-Github/25th-Web-Team-2-FE,downloaded,Not included,True
+858,WaspBot/waspbot-ts,downloaded,Excluded,OrionFinanceAI/protocol,downloaded,Continued,True
+859,WeMake-AI/mcp,downloaded,Not included,ZSWatch/ZSWatch,downloaded,Continued,True
+860,ardaglobal/arda-poc,downloaded,Not included,craftercms/studio,downloaded,Continued,True
+861,associatedG/pmso-service,deleted or private,,Fridgely/Back-End,downloaded,Continued,False
+862,cozy-mate/cozymate-AOS,downloaded,Continued,konveyor/tackle2-hub,downloaded,Continued,True
+863,deankerr/orchid,deleted or private,,nasa/Common-Metadata-Repository,downloaded,Continued,False
+864,diggerhq/digger,downloaded,Continued,rainlanguage/rain.math.float,downloaded,Continued,True
+865,gigascience/gigadb-website,downloaded,Not included,reportportal/ui-kit,downloaded,Continued,True
+866,konveyor/kai,downloaded,Continued,nix-community/nh,downloaded,Continued,True
+867,leynos/wildside-engine,downloaded,Excluded,konveyor/kantra,downloaded,Continued,True
+868,mateuszJS/magic-render,downloaded,Not included,rxy001/nex-ui,downloaded,Not included,True
+869,montymobile1/devdox-ai-context,downloaded,Continued,aldinokemal/go-whatsapp-web-multidevice,downloaded,Not included,True
+870,nambak/ci-board,deleted or private,,NVIDIA/warp,downloaded,Continued,False
+871,ryu-qqq/CrawlingHub,deleted or private,,KJdotIO/innex1-rover,downloaded,Excluded,False
+872,GrantChain/GrantFox,downloaded,Continued,binbashar/le-tf-infra-aws,downloaded,Continued,True
+873,OneKeyHQ/hardware-js-sdk,downloaded,Continued,OKAMca/stack,downloaded,Continued,True
+874,Promise-of-Blood/umpa-android,deleted or private,,payobills/payobills,downloaded,Excluded,False
+875,Vorkytaka/mini_tools,downloaded,Excluded,thirdweb-dev/insight,downloaded,Continued,True
+876,buku-buku/notiyou,downloaded,Continued,PSMRI/FHIR-API,downloaded,Not included,True
+877,chanheess/calendar,downloaded,Continued,ArkLabsHQ/fulmine,downloaded,Continued,True
+878,kinksn/torimede,downloaded,Not included,david-loe/abrechnung,downloaded,Not included,True
+879,middlewarehq/middleware,downloaded,Not included,RobinTail/express-zod-api,downloaded,Continued,True
+880,DeebotUniverse/client.py,downloaded,Continued,makeplane/helm-charts,downloaded,Continued,True
+881,EntryDSM/Equus-Application,downloaded,Not included,safing/portmaster,downloaded,Not included,True
+882,Kajabi/pine,downloaded,Continued,AllStarLink/app_rpt,downloaded,Continued,True
+883,NaughtyComputer/Naughty-BE-Spring,downloaded,Not included,Altinn/altinn-storage,downloaded,Continued,True
+884,We-are-incomplete/waic-deckbuilder,deleted or private,,DZapIO/sdk,downloaded,Continued,False
+885,danieldwipaska/cashier-app-client,deleted or private,,formancehq/go-libs,downloaded,Continued,False
+886,dbc2201/class-notes,downloaded,Not included,Hiroki-org/Audicle,downloaded,Not included,True
+887,dimagi/commcare-hq,downloaded,Not included,it-at-m/lhm_actions,downloaded,Not included,True
+888,hoprnet/rfc,downloaded,Not included,Stair-Crusher-Club/scc-app,downloaded,Not included,True
+889,isaacsa51/Itinero,downloaded,Not included,TiendaNube/nube-sdk,downloaded,Continued,True
+890,ncc-erp/ncc-erp-project,downloaded,Continued,Synesthesias/PLATEAU-SDK-for-Unity,downloaded,Continued,True
+891,nomo-app/walletkit-dart,downloaded,Not included,nanotaboada/Dotnet.Samples.AspNetCore.WebApi,downloaded,Not included,True
+892,nu-on-web/nu-on-web,downloaded,Not included,opendatahub-io/kubeflow,downloaded,Continued,True
+893,quanphm/hoalu,downloaded,Transitional,few-letter/few-be,downloaded,Continued,True
+894,tari-project/wallet-android,downloaded,Discontinued,berops/claudie,downloaded,Continued,True
+895,tryAGI/Instill-AI,downloaded,Continued,ff14-advanced-market-search/AzerothAuctionAssassin,downloaded,Continued,True
+896,undead2146/Interdisciplinair-Project,downloaded,Not included,community-outpost/GenHub,downloaded,Not yet labelled,True
+897,KomodoPlatform/komodo-defi-sdk-flutter,downloaded,Not included,OasisDEX/summer-earn-protocol,downloaded,Continued,True
+898,MANTRA-Chain/mantra-dex,downloaded,Continued,Mdwiki-TD/Translation-Dashboard,downloaded,Not included,True
+899,StarShopCr/StarShop-Backend,downloaded,Not included,visitscotland/vs-component-library,downloaded,Continued,True
+900,VTuber-Rally/stamp-rally-app,downloaded,Not included,jnsahaj/tweakcn,downloaded,Continued,True
+901,dodona-edu/dodona,deleted or private,,expnt/herald,deleted or private,,False
+902,Argus-Labs/world-engine,downloaded,Continued,kleros/escrow-v2,downloaded,Not included,True
+903,KhooLayHan/human-resource-management,downloaded,Not included,DjedAlliance/StablePay,downloaded,Not included,True
+904,TogetherCrew/hivemind-bot,downloaded,Not included,OliveTin/OliveTin,downloaded,Continued,True
+905,afaulconbridge/camvidlog2,downloaded,Not included,pioarduino/platform-espressif32,downloaded,Not included,True
+906,deepgram/deepgram-js-sdk,downloaded,Continued,openshift/oc,downloaded,Continued,True
+907,focustree/starknet.dart,downloaded,Continued,SeedCompany/cord-field,deleted or private,,False
+908,kdleonard93/creatures-of-habit,downloaded,Continued,y-scope/presto,downloaded,Not included,True
+909,kinde-oss/workflows-runtime,downloaded,Not included,LumexUI/lumexui,downloaded,Not included,True
+910,kleros/cross-chain-realitio-proxy,downloaded,Not included,trueberryless-org/blog,downloaded,Continued,True
+911,prography/10th_4team_LightOn_BE,downloaded,Not included,martin-augment/tokio,downloaded,Continued,True
+912,talmolab/sleap-nn,downloaded,Continued,robusta-dev/robusta,downloaded,Continued,True
+913,vultisig/airdrop-registry,downloaded,Not included,visitscotland/dot-com-brxm,downloaded,Continued,True
+914,GeneralMagicio/QAcc-BE,downloaded,Not included,enviodev/docs,deleted or private,,False
+915,WeatherXM/wxm-ios,downloaded,Continued,metaplex-foundation/cli,downloaded,Not included,True
+916,mareknetusil/exercism-exercises,downloaded,Not included,AbsaOSS/generate-release-notes,downloaded,Not included,True
+917,devoter-xyz/devoter-landing,downloaded,Not included,Texarkanine/devblog,downloaded,Continued,True
+918,Facets-cloud/facets-module-mcp,downloaded,Continued,Puneet-Pal-Singh/career-crew,downloaded,Excluded,True
+919,JNU-econovation/MacMorning-BE,downloaded,Excluded,alauda/aml-docs,downloaded,Continued,True
+920,PheasantDevil/priceComparisonAppForIphone,deleted or private,,android-sms-gateway/server,downloaded,Continued,False
+921,SEP490-LabOdc/odc-server,downloaded,Excluded,1Money-Co/1money-react-ui,deleted or private,,False
+922,Techeer-Hogwarts/frontend,downloaded,Continued,Baneeishaque/attentive-gan-derainnet,downloaded,Continued,True
+923,elimu-ai/launcher,downloaded,Not included,opentiny/tiny-engine-backend-java,downloaded,Continued,True
+924,kcaparas1630/MockMentor-Frontend,downloaded,Not included,kinde-oss/kinde-python-sdk,downloaded,Continued,True
+925,rubenvitt/bluelight-hub,downloaded,Transitional,Provable-Games/summit,downloaded,Excluded,True
+926,totalaudiopromo/totalaud.io,deleted or private,,Asif2902/achswapv3,deleted or private,,False
+927,woowacourse-teams/2025-moaon,downloaded,Not included,alzin/Mac-Hadis,downloaded,Continued,True
+928,MortenChristiansen/Chiaroscuro,downloaded,Excluded,argoproj-labs/argocd-image-updater,downloaded,Continued,True
+929,coze-dev/coze-go,downloaded,Continued,zigcccc/petka-app,downloaded,Not included,True
+930,one-covenant/templar,downloaded,Continued,VilnaCRM-Org/user-service,downloaded,Continued,True
+931,it-at-m/helm-charts,downloaded,Continued,tsinis/sealed_world,downloaded,Continued,True
+932,Arindam200/awesome-ai-apps,downloaded,Continued,FluffyLabs/graypaper-reader,downloaded,Continued,True
+933,AustinKelsay/plebdevs,downloaded,Not included,scanoss/scanoss.py,downloaded,Continued,True
+934,GILLs-Dream/GILLS-iOS,downloaded,Not included,MapsPeople/web-ui,downloaded,Continued,True
+935,HJ0216/TIL,downloaded,Not included,Bhavesh-Solminde/Resumer,downloaded,Not included,True
+936,ably/cli,downloaded,Continued,architecture-building-systems/CityEnergyAnalyst-GUI,downloaded,Continued,True
+937,abo-elleef/award_flutter,downloaded,Not included,NineWorlds/serenity-android,downloaded,Not included,True
+938,corelabbr/corelab-api-challenge,downloaded,Not included,celestiaorg/tastora,downloaded,Continued,True
+939,etalab-ia/evalap,downloaded,Not included,AWeber-Imbi/imbi-api,deleted or private,,False
+940,incmixlabs/utils,downloaded,Not included,svtechnmaa/charts,downloaded,Continued,True
+941,omar-dulaimi/prisma-zod-generator,downloaded,Not included,SeeATheater/CC_Backend,downloaded,Not included,True
+942,tuva-health/tuva,downloaded,Transitional,ryu-qqq/Infrastructure,deleted or private,,False
+943,wirenboard/wb-mqtt-serial,downloaded,Transitional,coollabsio/coolify,downloaded,Not included,True
+944,zeta-chain/localnet,downloaded,Continued,KiiChain/kiichain,downloaded,Continued,True
+945,9hakboiii/coding_test,deleted or private,,StacDev/stac,downloaded,Not yet labelled,False
+946,4CO4CO/4co4co-backend,downloaded,Not included,jsdelivr/globalping-dash,downloaded,Continued,True
+947,PayStell/paystell-backend,downloaded,Not included,una-ui/una-ui,downloaded,Continued,True
+948,Propels-AI/Propels,downloaded,Not included,Noveum/noveum-trace,downloaded,Continued,True
+949,RequestNetwork/easy-invoice,downloaded,Continued,keycloakify/oidc-spa,downloaded,Continued,True
+950,Seddryck/Packata,downloaded,Not included,Super-Protocol/docs,downloaded,Continued,True
+951,TheOrcDev/8bitcn-ui,downloaded,Continued,Altinn/altinn-events,downloaded,Continued,True
+952,bia-technologies/yaxunit-editor,downloaded,Not included,epinowcast/baselinenowcast,downloaded,Continued,True
+953,coderabbit-test/pr-reviewer,downloaded,Continued,YAPP-Github/Reed-Android,downloaded,Continued,True
+954,khg9900/Pventure_BE,downloaded,Not included,Hiroki-org/gittohabu,downloaded,Not included,True
+955,mshdabiola/Synapse,downloaded,Not included,opentiny/tiny-editor,downloaded,Not included,True
+956,seven-technologies-cloud/pythonrest,deleted or private,,data-mermaid/clean-reefs-ui,downloaded,Not included,False
+957,Team-TicketMate/ticketmate-client,downloaded,Continued,mosip/mosip-functional-tests,downloaded,Not included,True
+958,yorkie-team/yorkie-android-sdk,downloaded,Not included,RichieCahill/dotfiles,downloaded,Continued,True
+959,webex/widgets,downloaded,Not included,ctrlplanedev/cli,downloaded,Not included,True
+960,ant-design/ant-design-charts,downloaded,Not included,capcom6/android-sms-gateway,downloaded,Not included,True
+961,keita1899/dev_journal,downloaded,Not included,Brints/unraveldocs-api,downloaded,Not included,True
+962,vdaas/vald-client-java,downloaded,Not included,ktorio/ktor-documentation,downloaded,Continued,True
+963,zoonk/zoonk,downloaded,Continued,Comfy-Org/desktop,downloaded,Continued,True
+964,GreedyKomodoDragon/Kontroler,downloaded,Not included,cowprotocol/docs,downloaded,Continued,True
+965,call-0f-code/COC-Admin,downloaded,Continued,Antonov-S/nodebase,downloaded,Not included,True
+966,kcaparas1630/MockMentor-AI-Service,downloaded,Not included,belgattitude/httpx,downloaded,Continued,True
+967,vishalpalaniappan/automated-system-viewer,downloaded,Not included,MehdiZare/fmp-data,downloaded,Not included,True
+968,Wai-Technologies/raaghu-react,downloaded,Not included,steveiliop56/tinyauth,downloaded,Continued,True
+969,alzin/yum-gott,deleted or private,,TeskaLabs/seacat-auth,downloaded,Continued,False
+970,genzz-dev/QuickClinic,downloaded,Not included,SN-Hermes/hermes-subnet,downloaded,Not included,True
+971,grunny5/roaddogconnect,deleted or private,,maximhq/maxim-js,downloaded,Continued,False
+972,zeta-chain/example-contracts,downloaded,Continued,vkasyan76/multi-serv,deleted or private,,False
