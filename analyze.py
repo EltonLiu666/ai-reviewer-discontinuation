@@ -1,7 +1,8 @@
 """
 analyze.py - COIS-3060H: first RQ1/RQ2 results from the rolling-window samples
 
-Reads samples.csv (rolling.py) and output/<repo>/prs.csv (pilot.py) and writes analysis/:
+Reads samples_codage_pairs.csv (merge_codage.py) and output_codage/<repo>/prs.csv (pilot.py) and writes
+analysis_codage/ by default (the pilot: see Usage):
     rq1_repos.csv              one row per repository: stopped or not, months to the first stop,
                                months observed, switch to another AI reviewer, restart, second reviewer
     rq1_rates.csv              stop rate per CodAGE group and the population-weighted rate
@@ -34,8 +35,8 @@ RQ1 (rates and time to stop), CodAGE samples only (they carry a "group" column):
     prediction point and then leave the risk set (censored), so short observation periods do not
     shorten the estimate. The earliest possible stop is 3 months (one 90-day observation window).
 
-Usage:  python analyze.py
-        python analyze.py --samples samples_codage_pairs.csv --out output_codage --dest analysis_codage
+Usage:  python analyze.py                       # final data: the 780 CodAGE pairs -> analysis_codage/
+        python analyze.py --samples samples.csv --out output --dest analysis_pilot   # 46-repository pilot
 """
 
 import argparse
@@ -286,9 +287,9 @@ def table_text(df):
 # ---------------------------------------------------------------------------
 def main():
     parser = argparse.ArgumentParser(description="RQ1/RQ2 results from rolling-window samples")
-    parser.add_argument("--samples", default="samples.csv")
-    parser.add_argument("--out", default="output", help="pilot.py output folder (for prs.csv)")
-    parser.add_argument("--dest", default="analysis")
+    parser.add_argument("--samples", default="samples_codage_pairs.csv")
+    parser.add_argument("--out", default="output_codage", help="pilot.py output folder (for prs.csv)")
+    parser.add_argument("--dest", default="analysis_codage")
     args = parser.parse_args()
 
     samples = pd.read_csv(args.samples, parse_dates=["window_start", "prediction_point", "outcome_end"])
