@@ -1,16 +1,31 @@
-"""
-test_rolling.py - checks rolling.py on SYNTHETIC (made-up) data, built with test_pilot.py's helpers.
-No internet or token needed.  Run:  python test_rolling.py
-"""
+# Author: Abhijit Pelia, Elton Liu, Thai Phan
+# Purpose:    Check rolling.py on SYNTHETIC (made-up) data, built with test_pilot.py's helpers.
+#             No internet or GitHub token is needed.
+# How-to-run: python test_rolling.py
+# Command line parameters:
+#     none
+# Dependencies (pip install -r requirements.txt):
+#     pilot.py      - builds the PR table
+#     rolling.py    - the script being tested
+#     test_pilot.py - helpers that make synthetic PRs, and check
+
 import pilot
 import rolling
 from test_pilot import CUTOFF, check, make_pr, make_raw
 
 
+# Function: table
+# Purpose:  Build pilot.py's PR table from synthetic PRs.
+#
+# Parameters:
+#     @param prs - PRs made with make_pr
+#
+# @return the PR table
 def table(prs):
     return pilot.build_pr_table(make_raw(prs), "coderabbitai")
 
 
+# Main program -- runs every check and returns True if all of them pass
 def main():
     ok = True
 

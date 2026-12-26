@@ -1,7 +1,19 @@
-"""
-test_merge_codage.py - checks merge_codage.py on SYNTHETIC (made-up) folders.
-No internet or token needed.  Run:  python test_merge_codage.py
-"""
+# Author: Abhijit Pelia, Elton Liu, Thai Phan
+# Purpose:    Check merge_codage.py on SYNTHETIC (made-up) folders: statuses, duplicate names,
+#             complete pairs and renamed repositories. No internet or GitHub token is needed.
+# How-to-run: python test_merge_codage.py
+# Command line parameters:
+#     none
+# Dependencies (pip install -r requirements.txt):
+#     pandas          - data tables
+#     merge_codage.py - the script being tested
+# Standard libraries required:
+#     os              - environment for running the script
+#     subprocess      - runs the script as a user would
+#     sys             - the Python executable
+#     tempfile        - temporary output folders
+#     pathlib         - file paths
+
 import os
 import subprocess
 import sys
@@ -13,25 +25,43 @@ import pandas as pd
 import merge_codage as mc
 
 
+# Function: check
+# Purpose:  Print PASS or FAIL for one check, with the expected and actual values.
+#
+# Parameters:
+#     @param name     - what is being checked
+#     @param got      - the value the code gave
+#     @param expected - the value it should give
+#
+# @return True if got equals expected
 def check(name, got, expected):
     status = "PASS" if got == expected else "FAIL"
     print(f"[{status}] {name}: expected {expected!r}, got {got!r}")
     return got == expected
 
 
+# Function: summary
+# Purpose:  Write a minimal summary.txt for one repository, as pilot.py would.
+#
+# Parameters:
+#     @param out     - output folder
+#     @param repo    - name we asked for (the folder name)
+#     @param current - GitHub's current name of the repository
+#     @param label   - label to write
 def summary(out, repo, current, label):
     d = Path(out) / repo.replace("/", "__", 1)
     d.mkdir(parents=True)
     (d / "summary.txt").write_text(f"Repository:        {current}\nLABEL:             {label}\n", encoding="utf-8")
 
 
+# Main program -- runs every check and returns True if all of them pass
 def main():
     ok = True
     with tempfile.TemporaryDirectory() as tmp:
         out, data = Path(tmp) / "output_codage", Path(tmp) / "data" / "codage"
         out.mkdir()
         data.mkdir(parents=True)
-        # pair 1 complete (stopped one renamed), pair 2 stopped repo deleted, pair 3 active not reached
+        # Pair 1 complete (stopped one renamed), pair 2 stopped repo deleted, pair 3 active not reached
         # before the freeze, pair 4 stopped adoption not reached, pair 5 download error
         summary(out, "s/one", "new/one", "Continued")
         summary(out, "a/one", "a/one", "Continued")
@@ -50,7 +80,7 @@ def main():
             word = ["one", "two", "three", "four", "five"][pair - 1]
             rows += [(f"s/{word}", "DISCONTINUED CANDIDATE", 300, "2025-01-01", pair, "stopped"),
                      (f"a/{word}", "continued candidate", 300, "2025-01-01", pair, "active")]
-        # pairs 6 and 7: CodAGE lists one repository twice (s/six and S/Six), once in each pair
+        # Pairs 6 and 7: CodAGE lists one repository twice (s/six and S/Six), once in each pair
         rows += [("s/six", "DISCONTINUED CANDIDATE", 300, "2025-01-01", 6, "stopped"),
                  ("a/six", "continued candidate", 300, "2025-01-01", 6, "active"),
                  ("s/seven", "DISCONTINUED CANDIDATE", 300, "2025-01-01", 7, "stopped"),

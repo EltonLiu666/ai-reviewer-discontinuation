@@ -27,8 +27,8 @@ python rq3_codage.py        # RQ3 (Section 6.3), a few minutes -> analysis_codag
 python study_overview.py    # Figure 1
 ```
 
-`analyze.py` reads the PR tables in `output_codage/` for Figure 3. These are in
-`output_codage_tables.zip`; unzip it into this folder first.
+`analyze.py` reads the PR tables in `output_codage/<repo>/prs.csv` for Figure 3. They are
+included; the raw downloads (`raw.json`) are not (see below).
 
 To check the code, run the tests: `python test_analyze.py`, and the same for each `test_*.py`
 file. The `test_codage_coderabbit.py` checks need `duckdb`.

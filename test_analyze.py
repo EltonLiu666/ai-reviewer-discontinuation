@@ -1,7 +1,17 @@
-"""
-test_analyze.py - checks analyze.py on SYNTHETIC (made-up) data.
-No internet or token needed.  Run:  python test_analyze.py
-"""
+# Author: Abhijit Pelia, Elton Liu, Thai Phan
+# Purpose:    Check analyze.py on SYNTHETIC (made-up) data: ranks, the rank-sum test, the
+#             repository table, stop rates, Kaplan-Meier and the renamed-folder lookup. No internet
+#             or GitHub token is needed.
+# How-to-run: python test_analyze.py
+# Command line parameters:
+#     none
+# Dependencies (pip install -r requirements.txt):
+#     pandas     - data tables
+#     analyze.py - the script being tested
+# Standard libraries required:
+#     tempfile   - temporary folders for the renamed-repository check
+#     pathlib    - file paths
+
 import tempfile
 from pathlib import Path
 
@@ -10,12 +20,34 @@ import pandas as pd
 import analyze
 
 
+# Function: check
+# Purpose:  Print PASS or FAIL for one check, with the expected and actual values.
+#
+# Parameters:
+#     @param name     - what is being checked
+#     @param got      - the value the code gave
+#     @param expected - the value it should give
+#
+# @return True if got equals expected
 def check(name, got, expected):
     status = "PASS" if got == expected else "FAIL"
     print(f"[{status}] {name}: expected {expected!r}, got {got!r}")
     return got == expected
 
 
+# Function: window
+# Purpose:  Make one rolling-window row that starts on the first day of a 2025 month, with every
+#           feature set to 1.0 except review_coverage.
+#
+# Parameters:
+#     @param repo     - repository name
+#     @param month    - month of 2025 the window starts in
+#     @param label    - window label
+#     @param reason   - label reason
+#     @param coverage - review_coverage of the window
+#     @param switched - 1 if another AI reviewer became active
+#
+# @return a dict with the window's columns
 def window(repo, month, label, reason="", coverage=0.9, switched=0):
     start = pd.Timestamp(f"2025-{month:02d}-01", tz="UTC")
     return {"repo": repo, "window_start": start, "prediction_point": start + pd.Timedelta(days=90),
@@ -24,6 +56,7 @@ def window(repo, month, label, reason="", coverage=0.9, switched=0):
             **{f: 1.0 for f in analyze.FEATURES}, "review_coverage": coverage}
 
 
+# Main program -- runs every check and returns True if all of them pass
 def main():
     ok = True
 

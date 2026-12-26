@@ -1,7 +1,18 @@
-"""
-test_candidates_codage.py - checks candidates_codage.py on SYNTHETIC (made-up) monthly data.
-No internet needed.  Run:  python test_candidates_codage.py
-"""
+# Author: Abhijit Pelia, Elton Liu, Thai Phan
+# Purpose:    Check candidates_codage.py on SYNTHETIC (made-up) monthly data: sustained use,
+#             the groups, matching and the saved file. No internet is needed.
+# How-to-run: python test_candidates_codage.py
+# Command line parameters:
+#     none
+# Dependencies (pip install -r requirements.txt):
+#     pandas               - data tables
+#     candidates_codage.py - the script being tested
+# Standard libraries required:
+#     subprocess           - runs the script as a user would
+#     sys                  - the Python executable
+#     tempfile             - a temporary data folder
+#     pathlib              - file paths
+
 import subprocess
 import sys
 import tempfile
@@ -12,18 +23,36 @@ import pandas as pd
 import candidates_codage as cand
 
 
+# Function: check
+# Purpose:  Print PASS or FAIL for one check, with the expected and actual values.
+#
+# Parameters:
+#     @param name     - what is being checked
+#     @param got      - the value the code gave
+#     @param expected - the value it should give
+#
+# @return True if got equals expected
 def check(name, got, expected):
     status = "PASS" if got == expected else "FAIL"
     print(f"[{status}] {name}: expected {expected!r}, got {got!r}")
     return got == expected
 
 
+# Function: months
+# Purpose:  Make consecutive monthly rows for one repository, one per count.
+#
+# Parameters:
+#     @param repo   - repository name
+#     @param start  - first month, such as "2025-01"
+#     @param counts - reviewed PRs in each month
+#
+# @return a list of (repo, month, reviewed PRs)
 def months(repo, start, counts):
-    """Consecutive monthly rows from start ('2025-01'), one per count."""
     first = cand.month_index(start)
     return [(repo, cand.month_text(first + i), n) for i, n in enumerate(counts)]
 
 
+# Main program -- runs every check and returns True if all of them pass
 def main():
     ok = True
     rows = (

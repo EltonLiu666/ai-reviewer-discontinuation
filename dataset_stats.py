@@ -1,18 +1,23 @@
-"""
-dataset_stats.py - COIS-3060H: the numbers in the report that the other scripts do not print
-
-Every number in the final report comes from a file in this repository. Most are printed by
-analyze.py (RQ1, RQ2) and rq3_codage.py (RQ3). This script prints the rest: the dataset numbers in
-Section 4 and a few RQ1 details in Section 6.1. Each line names the report section it belongs to.
-
-Reads only files that are in the repository (no download, no output_codage/ needed):
-    data/codage/coderabbit_repos.csv, coderabbit_monthly.csv, candidates_codage.csv
-    pairs_codage.csv, labels_codage.csv, samples_codage_pairs.csv
-    analysis_codage/rq1_repos.csv, rq1_survival.csv   (from analyze.py: run that first)
-Writes analysis_codage/dataset_stats.md with the same lines.
-
-Usage:  python dataset_stats.py
-"""
+# Author: Abhijit Pelia, Elton Liu, Thai Phan
+# Purpose:    Print the numbers in the report that the other scripts do not print. Most numbers
+#             are printed by analyze.py (RQ1, RQ2) and rq3_codage.py (RQ3); this script prints the
+#             rest: the dataset numbers in Section 4 and a few RQ1 details in Sections 5.1 and 6.1.
+#             Each line names the report section it belongs to.
+# How-to-run: python dataset_stats.py
+#             Run analyze.py first, because this script reads two of its output files.
+# Command line parameters:
+#     none
+# Input files (all in the repository, no download and no output_codage/ needed):
+#     data/codage/coderabbit_repos.csv, coderabbit_monthly.csv, candidates_codage.csv
+#     pairs_codage.csv, labels_codage.csv, samples_codage_pairs.csv
+#     analysis_codage/rq1_repos.csv, rq1_survival.csv (from analyze.py)
+# Output files:
+#     analysis_codage/dataset_stats.md - the same lines that are printed
+# Dependencies (pip install -r requirements.txt):
+#     pandas            - data tables
+#     candidates_codage - this repository's script, for the sustained-use groups
+# Standard libraries required:
+#     pathlib           - file paths
 
 from pathlib import Path
 
@@ -20,15 +25,24 @@ import pandas as pd
 
 import candidates_codage
 
+# Labels that count as a labelled window, and the day CodAGE ends
 LABELLED = ["Continued", "Discontinued", "Transitional"]
 CODAGE_END = pd.Timestamp("2026-04-15", tz="UTC")
 
 
-# ---------------------------------------------------------------------------
-# Pure functions (one per group of numbers), tested in test_dataset_stats.py
-# ---------------------------------------------------------------------------
+# Pure functions -- one per group of numbers, tested in test_dataset_stats.py
+
+
+# Function: pair_losses
+# Purpose:  Count the repositories in the pairs, how each one ended up (downloaded, deleted or
+#           private, and so on), the complete pairs, and the usable repositories dropped because
+#           their partner was lost.
+#
+# Parameters:
+#     @param pairs - pairs_codage.csv: one row per pair, with a status for each side
+#
+# @return a dict of the counts
 def pair_losses(pairs):
-    """Repository counts from pairs_codage.csv: one row per pair, a status per side."""
     status = pd.concat([pairs["stopped_status"], pairs["active_status"]])
     incomplete = pairs[~pairs["complete"]]
     usable_side = pd.concat([incomplete["stopped_status"], incomplete["active_status"]])
@@ -38,13 +52,20 @@ def pair_losses(pairs):
         "complete_pairs": int(pairs["complete"].sum()),
         "complete_repositories": 2 * int(pairs["complete"].sum()),
         "by_status": status.value_counts().to_dict(),
-        # downloaded and usable, but dropped because the partner was lost
+        # Downloaded and usable, but dropped because the partner was lost
         "partner_lost": int((usable_side == "downloaded").sum()),
     }
 
 
+# Function: download_totals
+# Purpose:  Total the downloaded, eligible and reviewed pull requests, count the repositories
+#           downloaded again without a date limit, and list the download dates.
+#
+# Parameters:
+#     @param labels - labels_codage.csv: one row per downloaded repository
+#
+# @return a dict of the totals and dates
 def download_totals(labels):
-    """Pull request counts and download dates from labels_codage.csv (one row per downloaded repo)."""
     since = pd.to_datetime(labels["since"], errors="coerce")
     return {
         "downloaded_repositories": len(labels),
@@ -57,8 +78,16 @@ def download_totals(labels):
     }
 
 
+# Function: window_counts
+# Purpose:  Count the windows and labels, the repositories with and without a labelled window,
+#           and the analysed repositories in each CodAGE group.
+#
+# Parameters:
+#     @param samples               - samples_codage_pairs.csv: one row per rolling window
+#     @param complete_repositories - number of repositories in the complete pairs
+#
+# @return a dict of the counts
 def window_counts(samples, complete_repositories):
-    """Windows, labels and repositories from samples_codage_pairs.csv."""
     labelled = samples[samples["label"].isin(LABELLED)]
     with_window = samples["repo"].nunique()
     analysed = labelled["repo"].nunique()
@@ -78,8 +107,18 @@ def window_counts(samples, complete_repositories):
     }
 
 
+# Function: rq1_details
+# Purpose:  Compute the RQ1 numbers used in Sections 5.1 and 6.1 that analyze.py does not print:
+#           the range of months observed, stops within 6 months, stops at the first possible
+#           point, and CodAGE-active repositories that stopped after CodAGE ended.
+#
+# Parameters:
+#     @param repos    - analysis_codage/rq1_repos.csv from analyze.py
+#     @param survival - analysis_codage/rq1_survival.csv from analyze.py
+#     @param samples  - samples_codage_pairs.csv: one row per rolling window
+#
+# @return a dict of the numbers
 def rq1_details(repos, survival, samples):
-    """RQ1 numbers used in Sections 5.1 and 6.1 that analyze.py does not print."""
     stopped = repos[repos["group"] == "stopped"]
     disc = samples[samples["label"] == "Discontinued"]
     first_disc = disc.groupby(["repo", "group"])["prediction_point"].min().reset_index()
@@ -95,8 +134,9 @@ def rq1_details(repos, survival, samples):
     }
 
 
-# ---------------------------------------------------------------------------
+# Main program
 def main():
+    # Load the CodAGE tables and the candidates
     data = Path("data/codage")
     monthly = pd.read_csv(data / "coderabbit_monthly.csv")
     totals = pd.read_csv(data / "coderabbit_repos.csv")
@@ -104,6 +144,7 @@ def main():
     groups = candidates_codage.classify(monthly)["group"].value_counts()
     sizes = cands.groupby("group")["prs_per_month"].median()
 
+    # Compute each group of numbers
     p = pair_losses(pd.read_csv("pairs_codage.csv"))
     d = download_totals(pd.read_csv("labels_codage.csv"))
     samples = pd.read_csv("samples_codage_pairs.csv", parse_dates=["prediction_point"])
@@ -112,6 +153,7 @@ def main():
                     pd.read_csv("analysis_codage/rq1_survival.csv"), samples)
     s = p["by_status"]
 
+    # One line per number, grouped by report section
     lines = [
         "# Dataset and RQ1 numbers used in the report (dataset_stats.py)",
         "",
@@ -158,6 +200,7 @@ def main():
         f"- CodAGE active repositories that stopped: {r['active_group_stops']}, "
         f"of which after CodAGE ended: {r['active_stops_after_codage']}",
     ]
+    # Save and print
     text = "\n".join(lines) + "\n"
     Path("analysis_codage/dataset_stats.md").write_text(text)
     print(text)

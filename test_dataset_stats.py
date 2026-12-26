@@ -1,9 +1,19 @@
-"""Checks for dataset_stats.py on small hand-made tables. Run: python test_dataset_stats.py"""
+# Author: Abhijit Pelia, Elton Liu, Thai Phan
+# Purpose:    Check dataset_stats.py's counting functions on small hand-made tables.
+# How-to-run: python test_dataset_stats.py
+# Command line parameters:
+#     none
+# Dependencies (pip install -r requirements.txt):
+#     pandas           - data tables
+#     dataset_stats.py - the script being tested
+
 import pandas as pd
 
 import dataset_stats as ds
 
 
+# Function: test_pair_losses
+# Purpose:  Check the pair counts and the repositories dropped because their partner was lost.
 def test_pair_losses():
     pairs = pd.DataFrame({
         "stopped_status": ["downloaded", "deleted or private", "downloaded"],
@@ -15,6 +25,8 @@ def test_pair_losses():
     assert out["by_status"]["downloaded"] == 4
 
 
+# Function: test_download_totals
+# Purpose:  Check the PR totals, the full-history count and the download dates.
 def test_download_totals():
     labels = pd.DataFrame({"since": ["2025-01-01", None, "2024-06-01"],
                            "prs_downloaded": [10, 20, 30], "eligible_prs": [5, 10, 15],
@@ -25,6 +37,8 @@ def test_download_totals():
     assert out["download_dates"] == ["2026-12-19", "2026-12-20"]
 
 
+# Function: test_window_counts
+# Purpose:  Check the window, label and repository counts.
 def test_window_counts():
     samples = pd.DataFrame({
         "repo": ["a", "a", "b", "c"], "group": ["stopped", "stopped", "active", "active"],
@@ -38,6 +52,9 @@ def test_window_counts():
     assert out["unlabelled_windows_too_few_prs"] == "100%"
 
 
+# Function: test_rq1_details
+# Purpose:  Check the RQ1 details: stops within 6 months, stops at the first point, stops after
+#           CodAGE ended, and the range of months observed.
 def test_rq1_details():
     repos = pd.DataFrame({"group": ["stopped", "stopped", "active"],
                           "months_to_first_stop": [3.0, 8.0, None], "months_observed": [3.0, 12.0, 20.0]})
@@ -52,6 +69,7 @@ def test_rq1_details():
     assert (out["observed_months_min"], out["observed_months_max"]) == (3.0, 20.0)
 
 
+# Main program -- runs every test_ function, stopping at the first failed check
 if __name__ == "__main__":
     tests = [v for k, v in dict(globals()).items() if k.startswith("test_")]
     for t in tests:

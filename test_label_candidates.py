@@ -1,7 +1,16 @@
-"""
-test_label_candidates.py - checks label_candidates.py on SYNTHETIC (made-up) data.
-No internet or token needed.  Run:  python test_label_candidates.py
-"""
+# Author: Abhijit Pelia, Elton Liu, Thai Phan
+# Purpose:    Check label_candidates.py on SYNTHETIC (made-up) data: the plan, retries, output
+#             paths, reading summary.txt and collecting labels. No internet or GitHub token is needed.
+# How-to-run: python test_label_candidates.py
+# Command line parameters:
+#     none
+# Dependencies (pip install -r requirements.txt):
+#     pandas              - data tables
+#     label_candidates.py - the script being tested
+# Standard libraries required:
+#     tempfile            - temporary output folders
+#     pathlib             - file paths
+
 import tempfile
 from pathlib import Path
 
@@ -9,6 +18,7 @@ import pandas as pd
 
 import label_candidates as lc
 
+# A summary.txt as pilot.py writes it
 SUMMARY = """Repository:        test/synthetic
 Reviewer:          coderabbitai (CodeRabbit)
 Data cut-off:      2026-11-23
@@ -31,12 +41,22 @@ Observation-window features (Section 4.c):
 """
 
 
+# Function: check
+# Purpose:  Print PASS or FAIL for one check, with the expected and actual values.
+#
+# Parameters:
+#     @param name     - what is being checked
+#     @param got      - the value the code gave
+#     @param expected - the value it should give
+#
+# @return True if got equals expected
 def check(name, got, expected):
     status = "PASS" if got == expected else "FAIL"
     print(f"[{status}] {name}: expected {expected!r}, got {got!r}")
     return got == expected
 
 
+# Main program -- runs every check and returns True if all of them pass
 def main():
     ok = True
 

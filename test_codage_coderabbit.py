@@ -1,7 +1,19 @@
-"""
-test_codage_coderabbit.py - checks codage_coderabbit.py on SYNTHETIC (made-up) data shaped like CodAGE.
-No internet needed.  Run:  python test_codage_coderabbit.py
-"""
+# Author: Abhijit Pelia, Elton Liu, Thai Phan
+# Purpose:    Check codage_coderabbit.py on SYNTHETIC (made-up) data shaped like CodAGE:
+#             extraction, the monthly table and the summary per repository. No internet is needed.
+# How-to-run: python test_codage_coderabbit.py
+# Command line parameters:
+#     none
+# Dependencies (pip install -r requirements.txt):
+#     duckdb               - writes the synthetic Parquet files
+#     pandas               - data tables
+#     codage_coderabbit.py - the script being tested
+# Standard libraries required:
+#     subprocess           - runs the script as a user would
+#     sys                  - the Python executable
+#     tempfile             - a temporary data folder
+#     pathlib              - file paths
+
 import subprocess
 import sys
 import tempfile
@@ -13,20 +25,37 @@ import pandas as pd
 import codage_coderabbit as cc
 
 
+# Function: check
+# Purpose:  Print PASS or FAIL for one check, with the expected and actual values.
+#
+# Parameters:
+#     @param name     - what is being checked
+#     @param got      - the value the code gave
+#     @param expected - the value it should give
+#
+# @return True if got equals expected
 def check(name, got, expected):
     status = "PASS" if got == expected else "FAIL"
     print(f"[{status}] {name}: expected {expected!r}, got {got!r}")
     return got == expected
 
 
+# Function: write
+# Purpose:  Save rows as a Parquet file with CodAGE's dotted column names.
+#
+# Parameters:
+#     @param con        - DuckDB connection
+#     @param path       - Parquet file to write
+#     @param rows       - rows of (repo_name, created_at, actor_login, PR number)
+#     @param number_col - name of the PR number column for this event type
 def write(con, path, rows, number_col):
-    """Save rows as a Parquet file with CodAGE's dotted column names."""
     df = pd.DataFrame(rows, columns=["repo_name", "created_at", "actor_login", number_col])
     con.register("rows", df)
     con.sql(f"COPY (SELECT * FROM rows) TO '{path}' (FORMAT parquet)")
     con.unregister("rows")
 
 
+# Main program -- runs every check and returns True if all of them pass
 def main():
     ok = True
     con = duckdb.connect()
@@ -35,7 +64,7 @@ def main():
         src.mkdir()
         cr, old, human = "coderabbitai[bot]", "coderabbit[bot]", "copilot-pull-request-reviewer[bot]"
         # A repository named like a GitHub token. Built from pieces so this file never contains a
-        # token-shaped string itself (GitHub's push protection would block the test file too).
+        # token-shaped string itself (GitHub's push protection would block the test file too)
         token_repo = "someone/" + "gh" + "p_" + "A1" * 18
         # a/active: reviews PR 1 twice and PR 2 in Jan 2026, PR 3 in Apr 2026 (still active at the end)
         # b/stopped: reviewed PR 7 in Jan 2025 by the old login, then silent

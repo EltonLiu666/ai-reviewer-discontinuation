@@ -1,7 +1,17 @@
-"""
-test_split_codage.py - checks split_codage.py on SYNTHETIC (made-up) pairs.
-No internet or token needed.  Run:  python test_split_codage.py
-"""
+# Author: Abhijit Pelia, Elton Liu, Thai Phan
+# Purpose:    Check split_codage.py on SYNTHETIC (made-up) pairs: balanced parts, pairs kept
+#             together, and the format label_candidates.py reads. No internet or GitHub token is needed.
+# How-to-run: python test_split_codage.py
+# Command line parameters:
+#     none
+# Dependencies (pip install -r requirements.txt):
+#     pandas              - data tables
+#     label_candidates.py - the status names
+#     split_codage.py     - the script being tested
+# Standard libraries required:
+#     tempfile            - a temporary folder
+#     pathlib             - file paths
+
 import tempfile
 from pathlib import Path
 
@@ -11,12 +21,22 @@ import label_candidates as lc
 import split_codage as sc
 
 
+# Function: check
+# Purpose:  Print PASS or FAIL for one check, with the expected and actual values.
+#
+# Parameters:
+#     @param name     - what is being checked
+#     @param got      - the value the code gave
+#     @param expected - the value it should give
+#
+# @return True if got equals expected
 def check(name, got, expected):
     status = "PASS" if got == expected else "FAIL"
     print(f"[{status}] {name}: expected {expected!r}, got {got!r}")
     return got == expected
 
 
+# Main program -- runs every check and returns True if all of them pass
 def main():
     ok = True
     sizes = [50, 400, 1200, 90, 3000, 160, 700, 220, 80, 950]       # reviewed PRs of each stopped repo

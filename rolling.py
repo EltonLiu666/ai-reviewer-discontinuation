@@ -1,28 +1,41 @@
-"""
-rolling.py - COIS-3060H: rolling prediction points (design change after the batch labelling run)
-
-pilot.py gives each repository ONE observation/outcome pair, placed at the start of sustained use.
-The batch run showed why that is not enough: all 7 labelled Discontinued candidates (e.g. cosmos-sdk,
-ethereum-optimism) were "Continued" in their first 6 months and stopped using CodeRabbit later.
-
-This script slides the same window pair forward through each repository's history, every --step
-days (default 30), starting at the beginning of sustained use, until the outcome window would end
-after the data cut-off. Every position is labelled with pilot.py's own rules (label_window) and gets
-pilot.py's observation-window features, so a later discontinuation becomes a Discontinued sample.
-
-Works OFFLINE on the data pilot.py already downloaded (output/<repo>/raw.json or raw.json.gz).
-No token, no downloads.
-
-Important for the analysis (see docs/USAGE.md, "Rolling prediction points"):
-  - samples from the same repository overlap and are NOT independent; evaluate models with
-    repositories (not samples) split between training and testing
-  - one stop usually gives 1-2 Discontinued samples (neighbouring start dates see the same stop)
-
-Usage:
-    python rolling.py                       # every repository in output/
-    python rolling.py --repos novuhq/novu   # only these
-Output: output/<repo>/rolling.csv (one row per window position) and samples.csv (all repositories).
-"""
+# Author: Abhijit Pelia, Elton Liu, Thai Phan
+# Purpose:    Build the rolling prediction points (a design change after the batch labelling run).
+#             pilot.py gives each repository ONE observation/outcome pair, placed at the start of
+#             sustained use. The batch run showed why that is not enough: all 7 labelled
+#             Discontinued candidates (e.g. cosmos-sdk, ethereum-optimism) were "Continued" in
+#             their first 6 months and stopped using CodeRabbit later. This script slides the same
+#             window pair forward through each repository's history, every --step days, starting
+#             at the beginning of sustained use, until the outcome window would end after the data
+#             cut-off. Every position is labelled with pilot.py's own rules (label_window) and gets
+#             pilot.py's observation-window features, so a later discontinuation becomes a
+#             Discontinued sample. Works OFFLINE on the data pilot.py already downloaded
+#             (<out>/<repo>/raw.json or raw.json.gz): no token, no downloads.
+# How-to-run: python rolling.py                        every repository in output/
+#             python rolling.py --repos novuhq/novu    only these
+#             python rolling.py --out output_codage --samples samples_codage.csv    the CodAGE data
+# Command line parameters:
+#     --out      - pilot.py output folder (default output)
+#     --repos    - only these owner/name repositories
+#     --step     - days between window start dates (default 30)
+#     --reviewer - reviewer login without [bot] (default coderabbitai)
+#     --samples  - output file with every repository's windows (default samples.csv)
+# Output files:
+#     <out>/<repo>/rolling.csv - one row per window position
+#     samples.csv (--samples)  - the windows of all repositories
+# Notes:
+#     Important for the analysis (see docs/USAGE.md, "Rolling prediction points"): samples from the
+#     same repository overlap and are NOT independent, so evaluate models with repositories (not
+#     samples) split between training and testing. One stop usually gives 1-2 Discontinued samples
+#     (neighbouring start dates see the same stop).
+# Dependencies (pip install -r requirements.txt):
+#     pandas   - data tables
+#     pilot.py - this repository's script, for the PR table, labelling rules and features
+# Standard libraries required:
+#     argparse - command line parameters
+#     gzip     - reads a compressed raw.json.gz
+#     json     - reads raw.json
+#     datetime - window start dates
+#     pathlib  - file paths
 
 import argparse
 import gzip
@@ -37,6 +50,13 @@ import pilot
 LABELLED = ["Continued", "Discontinued", "Transitional"]   # the classes used for RQ2/RQ3
 
 
+# Function: load_raw
+# Purpose:  Load a repository's saved download, raw.json or the compressed raw.json.gz.
+#
+# Parameters:
+#     @param repo_dir - the repository's folder in the pilot.py output folder
+#
+# @return the downloaded data, or None when neither file exists
 def load_raw(repo_dir):
     raw_path, gz_path = repo_dir / "raw.json", repo_dir / "raw.json.gz"
     if raw_path.exists():
@@ -47,27 +67,44 @@ def load_raw(repo_dir):
     return None
 
 
+# Function: rolling_start
+# Purpose:  Decide where the first window starts, and whether that is the true start of
+#           sustained use. Unlike label_pair, a capped download whose first month already shows
+#           sustained use is NOT discarded: the rolling windows start at the first complete
+#           downloaded month instead. No feature depends on the time since adoption, so this only
+#           loses the earliest windows, and adoption_known=False records it.
+#
+# Parameters:
+#     @param df      - the PR table from pilot.build_pr_table
+#     @param hit_cap - True if the download stopped before the start of the history
+#
+# @return a tuple (start, adoption_known), or (None, reason) when there is no sustained use
 def rolling_start(df, hit_cap):
-    """Where the first window starts, and whether that is the true start of sustained use.
-
-    Returns (start, adoption_known) or (None, reason). Unlike label_pair, a capped download whose
-    first month already shows sustained use is NOT discarded: the rolling windows start at the first
-    complete downloaded month instead. No feature depends on the time since adoption, so this only
-    loses the earliest windows, and adoption_known=False records it."""
     if df.empty or not df["reviewed"].any():
         return None, "The reviewer never reviewed a PR in the downloaded data."
     month, first_month = pilot.sustained_start(df)
     if month is None:
         return None, "The reviewer never reached sustained use."
     if hit_cap and month == first_month:
-        # the oldest month is only partly downloaded: start at the first complete month
+        # The oldest month is only partly downloaded: start at the first complete month
         start = (first_month + 1).start_time.tz_localize("UTC")
         return start, False
     return pilot.first_review_in(df, month), True
 
 
+# Function: rolling_samples
+# Purpose:  Label every window position, step_days apart, from the start of sustained use until
+#           the outcome window passes the data cut-off. Pure function (no files), tested in
+#           test_rolling.py.
+#
+# Parameters:
+#     @param df        - the PR table from pilot.build_pr_table
+#     @param cutoff    - data cut-off (the download time)
+#     @param hit_cap   - True if the download stopped before the start of the history
+#     @param step_days - days between window start dates
+#
+# @return a tuple (DataFrame with one row per window position, note explaining an empty result)
 def rolling_samples(df, cutoff, hit_cap, step_days=30):
-    """One row per window position. Pure function (no files), tested in test_rolling.py."""
     start, info = rolling_start(df, hit_cap)
     if start is None:
         return pd.DataFrame(), info
@@ -87,7 +124,9 @@ def rolling_samples(df, cutoff, hit_cap, step_days=30):
     return pd.DataFrame(rows), ""
 
 
+# Main program
 def main():
+    # Parse command line arguments
     parser = argparse.ArgumentParser(description="Rolling prediction points over downloaded repositories")
     parser.add_argument("--out", default="output", help="pilot.py output folder")
     parser.add_argument("--repos", nargs="+", help="only these owner/name repositories")
@@ -96,11 +135,13 @@ def main():
     parser.add_argument("--samples", default="samples.csv")
     args = parser.parse_args()
 
+    # Repository folders to process
     dirs = sorted(d for d in Path(args.out).iterdir() if d.is_dir())
     if args.repos:
         wanted = {r.replace("/", "__") for r in args.repos}
         dirs = [d for d in dirs if d.name in wanted]
 
+    # Windows of each repository
     all_samples, overview = [], []
     for repo_dir in dirs:
         raw = load_raw(repo_dir)
@@ -118,6 +159,7 @@ def main():
             samples.to_csv(repo_dir / "rolling.csv", index=False)
             all_samples.append(samples.assign(repo=repo))
 
+    # Save all windows in one file and report the labels
     if all_samples:
         out = pd.concat(all_samples)
         out = out[["repo"] + [c for c in out.columns if c != "repo"]]
